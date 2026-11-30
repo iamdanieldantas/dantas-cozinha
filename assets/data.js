@@ -4572,6 +4572,15 @@ window.DANTAS_DATA = {
       "url": "https://www.youtube.com/watch?v=V5Mql_hrRS0",
       "platform": "YouTube · Panelinha",
       "verifiedAt": "2026-11-10"
+    },
+    {
+      "id": "panelinha-ceia-ano-novo-2020",
+      "title": "Ceia de Ano Novo com Rita Lobo",
+      "topic": "Planejamento e festas",
+      "description": "Vídeo do canal verificado Panelinha com ideias de ceia à base de grãos, incluindo lentilha, homus de ervilha e canjica.",
+      "url": "https://www.youtube.com/watch?v=yeh1uYfXp3Q",
+      "platform": "YouTube · Panelinha",
+      "verifiedAt": "2026-11-30"
     }
   ],
   "curatedQueue": [
@@ -4616,6 +4625,68 @@ window.DANTAS_DATA = {
       "curationStatus": "fonte-editorial-verificada",
       "status": "aguardando-ficha-completa-imagem-e-licenca",
       "notes": "Não publicar como receita até existir versão independente completa e imagem do prato com licença verificada."
+    },
+    {
+      "id": "selecao-2026-11-30-salada-lentilha-cenoura",
+      "title": "Salada de lentilha com cenoura assada na Air Fryer",
+      "category": "entrada",
+      "author": "Panelinha",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/receita/salada-de-lentilha-com-cenoura-assada-na-air-fryer",
+      "mainIngredients": [
+        "lentilha",
+        "cenoura",
+        "mostarda",
+        "azeite",
+        "mel",
+        "coentro"
+      ],
+      "verifiedAt": "2026-11-30",
+      "createdAt": "2026-11-30",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Fonte e autoria conferidas na página original; sem versão independente ou imagem licenciada confirmada. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-11-30-escondidinho-lentilha-polenta",
+      "title": "Escondidinho de lentilha e polenta com abóbora",
+      "category": "principal",
+      "author": "Panelinha",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/receita/escondidinho-de-lentilha-e-polenta-com-abobora",
+      "mainIngredients": [
+        "lentilha",
+        "abóbora japonesa",
+        "polenta",
+        "tomate",
+        "parmesão"
+      ],
+      "verifiedAt": "2026-11-30",
+      "createdAt": "2026-11-30",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Fonte e autoria conferidas na página original; sem versão independente ou imagem licenciada confirmada. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-11-30-pavlova-frutas",
+      "title": "Pavlova com frutas da estação",
+      "category": "sobremesa",
+      "author": "Rodrigo Hilbert",
+      "sourceName": "Receitas Globo — Bem Juntinhos",
+      "sourceUrl": "https://receitas.globo.com/receitas-da-tv/bem-juntinhos/pavlova-com-frutas-da-estacao-gnt.ghtml",
+      "mainIngredients": [
+        "claras",
+        "açúcar",
+        "pêssego",
+        "carambola",
+        "laranja",
+        "limão"
+      ],
+      "verifiedAt": "2026-11-30",
+      "createdAt": "2026-11-30",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Fonte e autoria conferidas na página original; sem versão independente ou imagem licenciada confirmada. Não publicar no catálogo."
     }
   ],
   "releaseHistory": [
