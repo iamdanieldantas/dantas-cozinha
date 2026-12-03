@@ -3225,6 +3225,92 @@
         "torta basca"
       ],
       "emoji": "🍰"
+    },
+    {
+      "id": "torta-limao-merengue",
+      "title": "Torta de Limão com Merengue",
+      "category": "sobremesa",
+      "description": "Massa amanteigada crocante, recheio cremoso de limão e cobertura de merengue suíço.",
+      "minutes": 90,
+      "minutesLabel": "90 min estimados + 4h de geladeira",
+      "difficulty": "Intermediário",
+      "servings": 10,
+      "servingsLabel": "1 torta de 24 cm (10 fatias estimadas)",
+      "emoji": "🍋",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon_Meringue_Pie.jpg?width=940",
+      "imageCredit": "Scott Akerman / Wikimedia Commons (CC BY 2.0; imagem ilustrativa redimensionada)",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_Meringue_Pie.jpg",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "ingredients": [
+        {
+          "quantity": 130,
+          "unit": "g",
+          "name": "manteiga para a massa"
+        },
+        {
+          "quantity": 100,
+          "unit": "g",
+          "name": "açúcar para a massa"
+        },
+        {
+          "quantity": 1,
+          "unit": "unidade",
+          "name": "ovo para a massa"
+        },
+        {
+          "quantity": 250,
+          "unit": "g",
+          "name": "farinha de trigo"
+        },
+        {
+          "quantity": 790,
+          "unit": "g",
+          "name": "leite condensado (2 latas)"
+        },
+        {
+          "quantity": 5,
+          "unit": "unidades",
+          "name": "gemas"
+        },
+        {
+          "quantity": 250,
+          "unit": "g",
+          "name": "suco de limão"
+        },
+        {
+          "quantity": 3,
+          "unit": "unidades",
+          "name": "claras para a cobertura"
+        },
+        {
+          "quantity": 200,
+          "unit": "g",
+          "name": "açúcar para a cobertura"
+        }
+      ],
+      "steps": [
+        "Massa: misture a manteiga amolecida e os 100 g de açúcar até formar um creme. Incorpore o ovo e depois a farinha, sem sovar.",
+        "Achate a massa, cubra e refrigere por 30 minutos. Abra com cerca de 3 mm de espessura e forre uma forma de fundo removível de 24 cm. Refrigere novamente por 15 minutos.",
+        "Fure o fundo, cubra com papel-manteiga e pesos próprios para assar. Asse a 180 °C por 15 minutos, retire os pesos e asse por mais 10 a 15 minutos, até dourar levemente.",
+        "Recheio: misture o leite condensado e as gemas sem incorporar muito ar. Adicione aos poucos o suco de limão.",
+        "Despeje na base pré-assada e leve ao forno a 160 °C por cerca de 20 a 30 minutos, até firmar nas bordas e atingir pelo menos 71 °C no centro. O centro pode oscilar levemente.",
+        "Deixe amornar e refrigere por pelo menos 4 horas.",
+        "Cobertura: misture as claras e os 200 g de açúcar em tigela resistente ao calor. Aqueça em banho-maria, mexendo continuamente, até dissolver o açúcar e atingir 71 °C.",
+        "Bata imediatamente na batedeira até obter picos firmes e brilhantes e a tigela esfriar.",
+        "Distribua o merengue sobre a torta fria, cobrindo todo o recheio. Doure com maçarico, se desejar, e mantenha refrigerada até servir."
+      ],
+      "tip": "Use tigela sem gordura, dissolva completamente o açúcar e aplique o merengue sobre o recheio frio e sem condensação visível. Finalize próximo de servir para reduzir a liberação de água.",
+      "tags": [
+        "confeitaria",
+        "limão",
+        "merengue",
+        "torta"
+      ],
+      "createdAt": "2026-12-03",
+      "source": "@felipekoiff — ingredientes da versão profissional em captura de tela fornecida pelo usuário; link do vídeo não informado.",
+      "sourceName": "@felipekoiff",
+      "verifiedTestClaim": "Adaptação não testada independentemente pelo Dantas Cozinha.",
+      "recipeVersion": "Quantidades transcritas da captura. Técnica de massa, cozimento do recheio, merengue suíço, tempos, temperaturas e rendimento são sugestões editoriais, não confirmadas no vídeo original."
     }
   ]
 }
