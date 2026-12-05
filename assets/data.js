@@ -3317,6 +3317,76 @@ window.DANTAS_DATA = {
   ],
   "techniques": [
     {
+      "id": "escola-geleia-confit-coulis",
+      "title": "Geleia, confit e coulis: frutas na confeitaria",
+      "category": "Panificação e confeitaria",
+      "summary": "Compare textura, açúcar, pectina, técnicas e aplicações de três preparações de frutas.",
+      "why": "Escolher a consistência adequada evita recheios que escorrem e coberturas excessivamente firmes.",
+      "practice": "Divida morangos em três porções e compare as preparações frias sobre um prato inclinado. Registre fluidez, brilho, acidez e estabilidade.",
+      "createdAt": "2026-12-05",
+      "lesson": [
+        {
+          "heading": "Geleia: estrutura e concentração",
+          "body": "A geleia resulta da cocção de fruta ou suco com açúcar, com formação de gel pela pectina natural ou adicionada. Acidez, açúcar e tipo de pectina influenciam a estrutura. Para um exercício caseiro, cozinhe 200 g de morangos picados com 100 g de açúcar e 10 g de suco de limão até concentrar. Teste uma gota em prato frio: deve engrossar ao esfriar. Morango tem pouca pectina; a consistência pode variar e não há garantia de gel firme. Use em torradas, bolos e coberturas."
+        },
+        {
+          "heading": "Confit: fruta em destaque",
+          "body": "Na confeitaria contemporânea, confit pode ser um purê de fruta estruturado com pectina NH, com ou sem pedaços. Não exige cocção lenta: há fórmulas profissionais de fervura breve. Para estudar a técnica, consulte a fórmula de morango da École Valrhona indicada nas referências. Misture a pectina ao açúcar antes de dispersar no purê, siga as temperaturas da fórmula e avalie o gel frio. Use como inserto de entremets ou camada de torta. O termo também designa frutas conservadas em calda e, na cozinha salgada, preparações cozidas em gordura."
+        },
+        {
+          "heading": "Coulis: fluidez e acabamento",
+          "body": "Coulis é um molho de fruta triturada, frequentemente peneirado. Pode ser cru ou cozido e não precisa formar gel. Para um exercício caseiro, bata 200 g de morangos com 20 g de açúcar e 5 g de suco de limão, peneire e ajuste a fluidez com um pouco de água se necessário. Deve escorrer da colher e permitir traços no prato. Sirva com panna cotta, cheesecake ou sorvete."
+        },
+        {
+          "heading": "A ciência da pectina",
+          "body": "Pectinas convencionais de alto teor de metoxilação geralmente precisam de concentração adequada de açúcar e acidez; pectinas de baixo teor dependem mais de cálcio. Pectina NH é uma formulação usada em confeitaria para géis de fruta frequentemente termorreversíveis. Não substitua tipos na mesma proporção sem consultar o fabricante. Açúcar também afeta sabor, água disponível e textura."
+        },
+        {
+          "heading": "Ponto e conservação",
+          "body": "Avalie as três preparações frias: geleia deve ser espalhável, confit deve sustentar a camada pretendida e coulis deve fluir. Resfrie prontamente, mantenha em recipiente limpo fechado na geladeira a até 4 °C e consuma em até dois dias como orientação conservadora para estes exercícios. Não são fórmulas validadas para conserva em temperatura ambiente."
+        },
+        {
+          "heading": "Referências e limites",
+          "body": "École Valrhona, Strawberry Confit: https://essentials.valrhona.com/essential/80 — fórmula profissional e conservação. Valrhona, Ciflo, Nicolas Riveau: https://www.valrhona.com/en/inspiring-you/recipes/all-our-recipes/ciflo — exemplo de confit liso combinado com fruta em cubos. Valrhona Essentials, Fruit: https://essentials.valrhona.com/category/6 — classificação de coulis, compotas e confits. Os exercícios caseiros são propostas didáticas editoriais, não receitas testadas nem fórmulas de conservação."
+        }
+      ],
+      "mistakes": [
+        "Confundir confit com compota obrigatoriamente em pedaços.",
+        "Avaliar o gel apenas quente.",
+        "Adicionar pectina diretamente ao líquido sem dispersar.",
+        "Usar coulis fluido como recheio estrutural sem adaptação.",
+        "Guardar preparações caseiras fora da geladeira."
+      ],
+      "deepDive": "Compare a mesma fruta em três preparações: concentração por evaporação na geleia, estrutura controlada por pectina no confit moderno e fluidez no coulis. As fronteiras variam conforme a tradição e a fórmula; escolha pela função desejada.",
+      "contentBlocks": [
+        {
+          "type": "bullets",
+          "title": "Qual escolher?",
+          "items": [
+            "Geleia — espalhar ou rechear quando a consistência permitir.",
+            "Confit — camada ou inserto com estrutura controlada.",
+            "Coulis — molho fluido para finalizar e empratar."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Atenção à pectina",
+          "text": "Pectina NH e pectina comum não são intercambiáveis automaticamente. Siga a ficha técnica do fabricante."
+        },
+        {
+          "type": "workflow",
+          "title": "Experimento comparativo",
+          "items": [
+            "Prepare as três versões",
+            "Resfrie",
+            "Teste em prato inclinado",
+            "Compare textura e sabor",
+            "Escolha a aplicação"
+          ]
+        }
+      ]
+    },
+    {
       "id": "escola-brigada-pracas-funcionamento",
       "title": "Por dentro da cozinha profissional: cargos, praças e serviço",
       "category": "Organização e cultura gastronômica",
