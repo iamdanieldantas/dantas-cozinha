@@ -10,20 +10,101 @@
       "createdAt": "2026-12-05",
       "lesson": [
         {
+          "heading": "As três texturas em um olhar",
+          "body": "Compare a geleia espalhável, o confit estruturado e o coulis fluido. São exemplos esquemáticos: a consistência real varia com a fórmula.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-frutas-comparacao.svg",
+              "alt": "Três pratos ilustrando geleia espalhável, confit em bloco e coulis fluido",
+              "caption": "Comparação visual de textura, técnica e aplicação.",
+              "credit": "Ilustração esquemática editorial Dantas Cozinha"
+            }
+          ]
+        },
+        {
           "heading": "Geleia: estrutura e concentração",
-          "body": "A geleia resulta da cocção de fruta ou suco com açúcar, com formação de gel pela pectina natural ou adicionada. Acidez, açúcar e tipo de pectina influenciam a estrutura. Para um exercício caseiro, cozinhe 200 g de morangos picados com 100 g de açúcar e 10 g de suco de limão até concentrar. Teste uma gota em prato frio: deve engrossar ao esfriar. Morango tem pouca pectina; a consistência pode variar e não há garantia de gel firme. Use em torradas, bolos e coberturas."
+          "body": "A geleia resulta da cocção de fruta ou suco com açúcar, com formação de gel pela pectina natural ou adicionada. Acidez, açúcar e tipo de pectina influenciam a estrutura. Para um exercício caseiro, cozinhe 200 g de morangos picados com 100 g de açúcar e 10 g de suco de limão até concentrar. Teste uma gota em prato frio: deve engrossar ao esfriar. Morango tem pouca pectina; a consistência pode variar e não há garantia de gel firme. Use em torradas, bolos e coberturas.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-frutas-geleia.svg",
+              "alt": "Geleia: Espalhável",
+              "caption": "Concentração + pectina · Torradas e bolos",
+              "credit": "Ilustração esquemática editorial Dantas Cozinha"
+            },
+            {
+              "type": "workflow",
+              "title": "Etapas principais",
+              "items": [
+                "🍓 Preparar fruta",
+                "⚖️ Adicionar açúcar e limão",
+                "♨️ Concentrar",
+                "❄️ Testar a frio"
+              ]
+            }
+          ]
         },
         {
           "heading": "Confit: fruta em destaque",
-          "body": "Na confeitaria contemporânea, confit pode ser um purê de fruta estruturado com pectina NH, com ou sem pedaços. Não exige cocção lenta: há fórmulas profissionais de fervura breve. Para estudar a técnica, consulte a fórmula de morango da École Valrhona indicada nas referências. Misture a pectina ao açúcar antes de dispersar no purê, siga as temperaturas da fórmula e avalie o gel frio. Use como inserto de entremets ou camada de torta. O termo também designa frutas conservadas em calda e, na cozinha salgada, preparações cozidas em gordura."
+          "body": "Na confeitaria contemporânea, confit pode ser um purê de fruta estruturado com pectina NH, com ou sem pedaços. Não exige cocção lenta: há fórmulas profissionais de fervura breve. Para estudar a técnica, consulte a fórmula de morango da École Valrhona indicada nas referências. Misture a pectina ao açúcar antes de dispersar no purê, siga as temperaturas da fórmula e avalie o gel frio. Use como inserto de entremets ou camada de torta. O termo também designa frutas conservadas em calda e, na cozinha salgada, preparações cozidas em gordura.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-frutas-confit.svg",
+              "alt": "Confit: Estruturado",
+              "caption": "Gel de fruta · Insertos e camadas",
+              "credit": "Ilustração esquemática editorial Dantas Cozinha"
+            },
+            {
+              "type": "workflow",
+              "title": "Etapas principais",
+              "items": [
+                "🍓 Preparar purê",
+                "⚖️ Dispersar pectina no açúcar",
+                "♨️ Aquecer conforme fórmula",
+                "❄️ Resfriar e avaliar"
+              ]
+            }
+          ]
         },
         {
           "heading": "Coulis: fluidez e acabamento",
-          "body": "Coulis é um molho de fruta triturada, frequentemente peneirado. Pode ser cru ou cozido e não precisa formar gel. Para um exercício caseiro, bata 200 g de morangos com 20 g de açúcar e 5 g de suco de limão, peneire e ajuste a fluidez com um pouco de água se necessário. Deve escorrer da colher e permitir traços no prato. Sirva com panna cotta, cheesecake ou sorvete."
+          "body": "Coulis é um molho de fruta triturada, frequentemente peneirado. Pode ser cru ou cozido e não precisa formar gel. Para um exercício caseiro, bata 200 g de morangos com 20 g de açúcar e 5 g de suco de limão, peneire e ajuste a fluidez com um pouco de água se necessário. Deve escorrer da colher e permitir traços no prato. Sirva com panna cotta, cheesecake ou sorvete.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-frutas-coulis.svg",
+              "alt": "Coulis: Fluido",
+              "caption": "Triturar e peneirar · Molhos e decoração",
+              "credit": "Ilustração esquemática editorial Dantas Cozinha"
+            },
+            {
+              "type": "workflow",
+              "title": "Etapas principais",
+              "items": [
+                "🍓 Preparar fruta",
+                "⚙️ Triturar",
+                "🥄 Peneirar",
+                "🍽️ Finalizar"
+              ]
+            }
+          ]
         },
         {
           "heading": "A ciência da pectina",
-          "body": "Pectinas convencionais de alto teor de metoxilação geralmente precisam de concentração adequada de açúcar e acidez; pectinas de baixo teor dependem mais de cálcio. Pectina NH é uma formulação usada em confeitaria para géis de fruta frequentemente termorreversíveis. Não substitua tipos na mesma proporção sem consultar o fabricante. Açúcar também afeta sabor, água disponível e textura."
+          "body": "Pectinas convencionais de alto teor de metoxilação geralmente precisam de concentração adequada de açúcar e acidez; pectinas de baixo teor dependem mais de cálcio. Pectina NH é uma formulação usada em confeitaria para géis de fruta frequentemente termorreversíveis. Não substitua tipos na mesma proporção sem consultar o fabricante. Açúcar também afeta sabor, água disponível e textura.",
+          "blocks": [
+            {
+              "type": "bullets",
+              "title": "Três fatores que controlam a textura",
+              "items": [
+                "⚖️ Açúcar: sabor e concentração",
+                "🍋 Acidez: influencia a gelificação",
+                "🧪 Pectina: forma a rede do gel"
+              ]
+            }
+          ]
         },
         {
           "heading": "Ponto e conservação",
