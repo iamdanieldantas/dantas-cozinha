@@ -4753,6 +4753,54 @@ window.DANTAS_DATA = {
       "tag": "Encontro gastronômico · Grátis",
       "eventDate": "2026-11-29",
       "verifiedAt": "2026-11-10"
+    },
+    {
+      "id": "junta-indiana-2026-12-10",
+      "name": "Cozinha indiana — 10/12",
+      "neighborhood": "Vila Clementino",
+      "address": "Rua Gandavo, 363 — São Paulo, SP",
+      "description": "10/12/2026, 19h–23h. Pakora, butter chicken e arroz basmati. R$ 305 + R$ 7,63 de taxa; vagas não confirmadas.",
+      "url": "https://www.juntacozinha.com.br/event-details/aula-de-cozinha-indiana-10-12",
+      "instagram": null,
+      "tag": "Aula prática · R$ 305 + taxa",
+      "eventDate": "2026-12-10",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "junta-risoto-2026-12-14",
+      "name": "Risotos — 14/12",
+      "neighborhood": "Vila Clementino",
+      "address": "Rua Gandavo, 363 — São Paulo, SP",
+      "description": "14/12/2026, 19h–23h. Risotos de ossobuco, tomate e pera com queijo azul. R$ 320 + R$ 8,00 de taxa; vagas não confirmadas.",
+      "url": "https://www.juntacozinha.com.br/event-details/aula-de-risoto-14-12",
+      "instagram": null,
+      "tag": "Aula prática · R$ 320 + taxa",
+      "eventDate": "2026-12-14",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "junta-sushi-coreano-2026-12-15",
+      "name": "Cozinha coreana com Yumi Wada — 15/12",
+      "neighborhood": "Vila Clementino",
+      "address": "Rua Gandavo, 363 — São Paulo, SP",
+      "description": "15/12/2026, 19h–23h. Gimbap, hoe e gim rolls. Venda anunciada até 08/12 às 15h. R$ 360 + R$ 9,00 de taxa; vagas não confirmadas.",
+      "url": "https://www.juntacozinha.com.br/event-details/aula-de-sushi-coreano-com-yumi-wada-15-12",
+      "instagram": null,
+      "tag": "Aula prática · R$ 360 + taxa",
+      "eventDate": "2026-12-15",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "junta-massa-fresca-2026-12-16",
+      "name": "Massa fresca — 16/12",
+      "neighborhood": "Vila Clementino",
+      "address": "Rua Gandavo, 363 — São Paulo, SP",
+      "description": "16/12/2026, 19h–23h. Raviolo, talharim e cavatelli. R$ 330 + R$ 8,25 de taxa; vagas não confirmadas.",
+      "url": "https://www.juntacozinha.com.br/event-details/aula-de-massa-fresca-16-12",
+      "instagram": null,
+      "tag": "Aula prática · R$ 330 + taxa",
+      "eventDate": "2026-12-16",
+      "verifiedAt": "2026-12-07"
     }
   ],
   "videos": [
@@ -4818,6 +4866,15 @@ window.DANTAS_DATA = {
       "url": "https://www.youtube.com/watch?v=yeh1uYfXp3Q",
       "platform": "YouTube · Panelinha",
       "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "panelinha-farofa-figo-2023",
+      "title": "Farofa de cebola, castanha e figo",
+      "topic": "Acompanhamentos de Natal",
+      "description": "Demonstração de acompanhamento natalino com Rita Lobo, publicada no canal oficial Panelinha em 20/12/2023.",
+      "url": "https://www.youtube.com/watch?v=eF-tOm5wNOY",
+      "platform": "YouTube · Panelinha",
+      "verifiedAt": "2026-12-07"
     }
   ],
   "curatedQueue": [
@@ -4924,6 +4981,60 @@ window.DANTAS_DATA = {
       "curationStatus": "fonte-editorial-verificada",
       "status": "aguardando-ficha-completa-imagem-e-licenca",
       "notes": "Fonte e autoria conferidas na página original; sem versão independente ou imagem licenciada confirmada. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-12-07-salada-fradinho-roma",
+      "title": "Salada de feijão-fradinho com cenoura e romã",
+      "category": "entrada",
+      "author": "Panelinha",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/receita/salada-de-feijao-fradinho-com-cenoura-e-roma",
+      "mainIngredients": [
+        "feijão-fradinho",
+        "cenoura",
+        "romã"
+      ],
+      "verifiedAt": "2026-12-07",
+      "createdAt": "2026-12-07",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Seleção interna; versão independente e imagem licenciada ainda não confirmadas. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-12-07-pave-doce-leite",
+      "title": "Pavê de doce de leite",
+      "category": "sobremesa",
+      "author": "Panelinha",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/receita/pave-de-doce-de-leite",
+      "mainIngredients": [
+        "doce de leite",
+        "nata",
+        "farinha de trigo"
+      ],
+      "verifiedAt": "2026-12-07",
+      "createdAt": "2026-12-07",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Seleção interna; versão independente e imagem licenciada ainda não confirmadas. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-12-07-farofa-banana-castanha",
+      "title": "Farofa de castanha-de-caju e banana-passa",
+      "category": "entrada",
+      "author": "Rita Lobo",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/blog/ritalobo/post/farofa-de-castanha-de-caju-e-banana-passa",
+      "mainIngredients": [
+        "farinha de mandioca",
+        "castanha-de-caju",
+        "banana-passa"
+      ],
+      "verifiedAt": "2026-12-07",
+      "createdAt": "2026-12-07",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Seleção interna; versão independente e imagem licenciada ainda não confirmadas. Não publicar no catálogo."
     }
   ],
   "releaseHistory": [
