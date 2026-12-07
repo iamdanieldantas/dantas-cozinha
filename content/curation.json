@@ -103,6 +103,60 @@
       "curationStatus": "fonte-editorial-verificada",
       "status": "aguardando-ficha-completa-imagem-e-licenca",
       "notes": "Fonte e autoria conferidas na página original; sem versão independente ou imagem licenciada confirmada. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-12-07-salada-fradinho-roma",
+      "title": "Salada de feijão-fradinho com cenoura e romã",
+      "category": "entrada",
+      "author": "Panelinha",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/receita/salada-de-feijao-fradinho-com-cenoura-e-roma",
+      "mainIngredients": [
+        "feijão-fradinho",
+        "cenoura",
+        "romã"
+      ],
+      "verifiedAt": "2026-12-07",
+      "createdAt": "2026-12-07",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Seleção interna; versão independente e imagem licenciada ainda não confirmadas. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-12-07-pave-doce-leite",
+      "title": "Pavê de doce de leite",
+      "category": "sobremesa",
+      "author": "Panelinha",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/receita/pave-de-doce-de-leite",
+      "mainIngredients": [
+        "doce de leite",
+        "nata",
+        "farinha de trigo"
+      ],
+      "verifiedAt": "2026-12-07",
+      "createdAt": "2026-12-07",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Seleção interna; versão independente e imagem licenciada ainda não confirmadas. Não publicar no catálogo."
+    },
+    {
+      "id": "selecao-2026-12-07-farofa-banana-castanha",
+      "title": "Farofa de castanha-de-caju e banana-passa",
+      "category": "entrada",
+      "author": "Rita Lobo",
+      "sourceName": "Panelinha",
+      "sourceUrl": "https://panelinha.com.br/blog/ritalobo/post/farofa-de-castanha-de-caju-e-banana-passa",
+      "mainIngredients": [
+        "farinha de mandioca",
+        "castanha-de-caju",
+        "banana-passa"
+      ],
+      "verifiedAt": "2026-12-07",
+      "createdAt": "2026-12-07",
+      "curationStatus": "fonte-editorial-verificada",
+      "status": "aguardando-ficha-completa-imagem-e-licenca",
+      "notes": "Seleção interna; versão independente e imagem licenciada ainda não confirmadas. Não publicar no catálogo."
     }
   ],
   "releaseHistory": [
