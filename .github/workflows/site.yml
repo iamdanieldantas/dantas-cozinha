@@ -29,13 +29,23 @@ jobs:
       - name: Preparar Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Instalar navegador para testes
         run: |
           python -m pip install --disable-pip-version-check playwright==1.56.0
           python -m playwright install --with-deps chromium
+      - name: Instalar dependências Angular fixadas
+        run: npm ci --prefix angular --no-audit --no-fund
       - name: Harness — bloquear publicação em caso de falha
         run: python -m harness.runner --mode release --browser
+      - name: Preservar exatamente o site Angular validado
+        uses: actions/upload-artifact@v4
+        with:
+          name: angular-site-${{ github.run_id }}
+          path: angular/dist/browser
+          include-hidden-files: true
+          if-no-files-found: error
+          overwrite: true
       - name: Preservar logs mesmo com falha
         if: always()
         uses: actions/upload-artifact@v4
@@ -54,19 +64,15 @@ jobs:
     steps:
       - name: Obter projeto aprovado pelo harness
         uses: actions/checkout@v4
-      - name: Preparar diretório estático
-        run: |
-          mkdir -p _site/assets
-          cp index.html _site/index.html
-          cp assets/*.js assets/*.css assets/*.svg _site/assets/
-          cp manifest.webmanifest sw.js robots.txt _site/
-          touch _site/.nojekyll
-      - name: Preparar Python para páginas estáticas
+      - name: Recuperar exatamente o build aprovado pelo harness
+        uses: actions/download-artifact@v4
+        with:
+          name: angular-site-${{ github.run_id }}
+          path: _site
+      - name: Preparar Python para verificar a publicação
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Gerar páginas individuais de receitas e sitemap
-        run: python scripts/build_recipe_pages.py --out _site
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
       - name: Enviar artefato validado
@@ -102,7 +108,7 @@ jobs:
       - name: Verificar site público e integridade dos assets
         env:
           PUBLISHED_URL: ${{ steps.deployment.outputs.page_url }}
-        run: python scripts/verify_deployment.py --url "$PUBLISHED_URL"
+        run: python scripts/verify_deployment.py --url "$PUBLISHED_URL" --directory _site
       - name: Registrar URL de publicação
         run: |
           echo "### Publicação concluída e verificada" >> "$GITHUB_STEP_SUMMARY"

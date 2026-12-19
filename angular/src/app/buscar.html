@@ -1,0 +1,10 @@
+<section data-view="buscar" class="page active" aria-labelledby="search-page-title">
+ <div class="shell unified-search-page">
+  <div class="section-heading"><span class="eyebrow">ENCONTRE NO ACERVO</span><h1 id="search-page-title">Buscar na cozinha</h1><p>Encontre receitas e aulas da Escola em um só lugar.</p></div>
+  <label for="unified-search" class="unified-search-label">O que você quer cozinhar ou aprender?</label>
+  <input id="unified-search" (input)="query.set($any($event.target).value)" class="unified-search-input" type="search" autocomplete="off" placeholder="Ex.: risoto, massa, técnicas..." aria-controls="unified-results">
+  <div id="unified-filters" class="unified-filters" role="group" aria-label="Filtrar tipo de conteúdo">@for(f of filters;track f[0]){<button type="button" class="chip" [class.selected]="kind()===f[0]" [attr.data-search-kind]="f[0]" [attr.aria-pressed]="kind()===f[0]" (click)="kind.set(f[0])">{{f[1]}}</button>}</div>
+  <p id="unified-count" role="status" aria-live="polite">{{matches().length}} resultados encontrados</p>
+  <div id="unified-results" class="unified-results">@for(r of matches();track r.kind+r.id){<article class="unified-result"><span class="tech-pill">{{r.kind==='receita'?'Receita':'Aula da Escola'}}</span><h2>{{r.title}}</h2><p>{{r.description}}</p><button type="button" class="btn-outline" [attr.data-unified-open]="r.id" [attr.data-unified-type]="r.kind" [routerLink]="['/'+r.kind,r.id]" [attr.aria-label]="'Abrir '+r.kind+': '+r.title">Abrir {{r.kind}}</button></article>} @empty {<p class="empty-state">Nenhum resultado encontrado. Experimente outra palavra ou filtro.</p>}</div>
+ </div>
+</section>

@@ -1,5 +1,7 @@
 # Dantas Cozinha 🍲
 
+> Migração Angular: consulte [angular/README.md](angular/README.md) para desenvolvimento, build, arquitetura, compatibilidade e publicação. O frontend estático descrito abaixo é mantido temporariamente como referência de rollback e compatibilidade editorial; o workflow de Pages desta branch publica o artefato Angular somente após revisão humana e validação.
+
 Portal pessoal de culinária, com visual acolhedor e **22 fichas editoriais de receitas com fontes identificadas**, técnicas, vídeos oficiais, oficinas gastronômicas na Zona Sul de São Paulo, favoritos, notas e planejamento semanal. As fichas referenciam as receitas completas nas páginas dos autores; não reproduzem integralmente o preparo nem alegam testes independentes. A lista de compras funciona apenas para receitas com quantidades completas cadastradas.
 
 ## Testar agora

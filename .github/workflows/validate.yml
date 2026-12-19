@@ -23,11 +23,13 @@ jobs:
       - name: Preparar Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Instalar navegador para testes
         run: |
           python -m pip install --disable-pip-version-check playwright==1.56.0
           python -m playwright install --with-deps chromium
+      - name: Instalar dependências Angular fixadas
+        run: npm ci --prefix angular --no-audit --no-fund
       - name: Agente QA — contrato, testes, JavaScript e navegador
         run: python -m harness.runner --mode review --browser
       - name: Anexar relatório do harness

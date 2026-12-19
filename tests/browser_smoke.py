@@ -1,11 +1,15 @@
 """Smoke tests desktop/mobile baseados nos dados reais, sem números fixos."""
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 import os
+import json
+import sys
+from functools import partial
+from urllib.parse import unquote
 from pathlib import Path
 import threading
 from urllib.parse import quote
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
@@ -16,28 +20,38 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
-def run():
-    server = ThreadingHTTPServer(("127.0.0.1", 0), QuietHandler)
+def run(angular=False):
+    directory = ROOT / 'angular/dist/browser' if angular else ROOT
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(directory)))
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     base = f"http://127.0.0.1:{server.server_port}/index.html"
     try:
         with sync_playwright() as playwright:
-            browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"])
+            browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"], executable_path=os.environ.get("PLAYWRIGHT_CHROMIUM_EXECUTABLE") or None)
             errors = []
             desktop = browser.new_page(viewport={"width": 1440, "height": 900})
             desktop.on("pageerror", lambda err: errors.append(str(err)))
             desktop.route("https://**/*", lambda route: route.abort())
-            desktop.goto(base + "#receitas", wait_until="domcontentloaded")
+            def go(page, url):
+                page.goto(url, wait_until="domcontentloaded")
+                if angular:
+                    section = unquote(url.split("#")[-1]).lstrip("/").split("/")[0] if "#" in url else "inicio"
+                    page.locator(f'[data-view="{section}"]').wait_for()
+            go(desktop, base + "#receitas")
             desktop.locator("#recipe-list .recipe-card").first.wait_for()
-            data = desktop.evaluate("window.DANTAS_DATA")
+            data = (json.loads((ROOT / "content/recipes.json").read_text()) | json.loads((ROOT / "content/school.json").read_text()) | json.loads((ROOT / "content/curation.json").read_text()) | json.loads((ROOT / "content/discovery.json").read_text())) if angular else desktop.evaluate("window.DANTAS_DATA")
             recipes = data["recipes"]
             discoveries = data["curatedDiscoveries"]
             techniques = data["techniques"]
             assert recipes, "O catálogo de receitas está vazio"
             assert techniques, "A Escola está vazia"
 
+            if angular:
+                go(desktop, base + "#inicio")
             assert desktop.locator("#home-recipes .recipe-card").count() == min(3, len(recipes))
+            if angular:
+                go(desktop, base + "#receitas")
             assert desktop.locator("#recipe-list .recipe-card").count() == len(recipes)
             assert desktop.locator("#recipe-list .curated-card").count() == 0
             latest_recipe = sorted(recipes, key=lambda item: item.get("createdAt", ""), reverse=True)[0]
@@ -57,6 +71,7 @@ def run():
             desktop.locator(
                 f"#recipe-list button.inline-link[data-recipe='{example['id']}']"
             ).click()
+            desktop.locator('[data-view="receita"]').wait_for()
             assert desktop.locator('[data-view="receita"]').is_visible()
             assert desktop.locator("#recipe-detail h1").inner_text() == example["title"]
             assert desktop.locator("#ingredients-list .ingredient-entry").count() == len(example["ingredients"])
@@ -64,17 +79,18 @@ def run():
             servings = int(example["servings"])
             assert desktop.locator("#serving-number").inner_text() == str(servings)
             desktop.locator("#serving-plus").click()
-            assert desktop.locator("#serving-number").inner_text() == str(min(40, servings + 1))
+            expect(desktop.locator("#serving-number")).to_have_text(str(min(40, servings + 1)))
             desktop.locator("#recipe-note").fill("Teste de persistência e navegação.")
             desktop.locator(".detail-back").click()
+            desktop.locator('[data-view="receitas"]').wait_for()
             assert desktop.locator('[data-view="receitas"]').is_visible()
-            desktop.goto(base + "#receita/" + quote(example["id"]), wait_until="domcontentloaded")
+            go(desktop, base + "#receita/" + quote(example["id"]))
             assert desktop.locator("#recipe-detail h1").inner_text() == example["title"]
-            assert desktop.locator("#recipe-note").input_value() == "Teste de persistência e navegação."
+            expect(desktop.locator("#recipe-note")).to_have_value("Teste de persistência e navegação.")
 
-            desktop.goto(base + "#inicio", wait_until="domcontentloaded")
+            go(desktop, base + "#inicio")
             assert desktop.locator("#home-learning-progress").inner_text()
-            desktop.goto(base + "#buscar", wait_until="domcontentloaded")
+            go(desktop, base + "#buscar")
             desktop.locator("#unified-search").fill(example["title"].split()[0])
             assert desktop.locator("#unified-results .unified-result").count() >= 1
             # Search must open the standalone lesson, not the former inline accordion.
@@ -86,8 +102,8 @@ def run():
             desktop.locator("#school-lesson-detail h1").wait_for()
             assert desktop.locator('[data-view="aula"]').is_visible()
             assert desktop.locator("#school-lesson-detail h1").inner_text() == techniques[0]["title"]
-            assert desktop.evaluate("location.hash") == "#aula/" + techniques[0]["id"]
-            desktop.goto(base + "#tecnicas", wait_until="domcontentloaded")
+            assert desktop.evaluate("location.hash").replace("#/", "#", 1) == "#aula/" + techniques[0]["id"]
+            go(desktop, base + "#tecnicas")
             assert desktop.locator("#school-progress-bar").get_attribute("aria-valuenow") is not None
             categories = list(dict.fromkeys(item["category"] for item in techniques))
             assert desktop.locator("#school-filters .school-module-card").count() == len(categories)
@@ -113,9 +129,10 @@ def run():
             assert desktop.locator("#school-lesson-detail h1").inner_text() == techniques[0]["title"]
             assert desktop.locator("#school-lesson-detail .tech-lesson").count() >= 3
             desktop.locator("[data-lesson-complete]").click()
-            assert desktop.locator("[data-lesson-complete]").get_attribute("aria-pressed") == "true"
+            expect(desktop.locator("[data-lesson-complete]")).to_have_attribute("aria-pressed", "true")
             desktop.reload(wait_until="domcontentloaded")
-            assert desktop.locator("[data-lesson-complete]").get_attribute("aria-pressed") == "true"
+            desktop.locator("[data-lesson-complete]").wait_for()
+            expect(desktop.locator("[data-lesson-complete]")).to_have_attribute("aria-pressed", "true")
             desktop.locator("[data-lesson-complete]").click()
             desktop.go_back(wait_until="domcontentloaded")
             desktop.locator("#tech-grid .school-lesson-link").first.wait_for()
@@ -125,7 +142,7 @@ def run():
             desktop.locator("#school-filters .school-module-card").first.wait_for()
             # All lessons use the same hierarchy and sibling actions at both ends.
             for lesson in techniques:
-                desktop.goto(base + "#aula/" + lesson["id"], wait_until="domcontentloaded")
+                go(desktop, base + "#aula/" + lesson["id"])
                 desktop.locator("#school-lesson-detail h1").wait_for()
                 top = desktop.locator('[data-school-nav="top"]')
                 bottom = desktop.locator('[data-school-nav="bottom"]')
@@ -137,10 +154,10 @@ def run():
                     assert nav.locator("[data-school-prev]").count() == int(index > 0)
                     assert nav.locator("[data-school-next]").count() == int(index < len(module_lessons) - 1)
                     assert nav.locator(".school-nav-dropdown, .school-breadcrumb, details").count() == 0
-                    assert nav.locator('a[href="#tecnicas"]').count() == 0
+                    assert nav.locator('a[href="#tecnicas"],a[href="#/tecnicas"]').count() == 0
                     parent = nav.locator("[data-school-parent].school-return-primary")
                     assert parent.count() == 1
-                    assert parent.get_attribute("href").startswith("#tecnicas/modulo/")
+                    assert parent.get_attribute("href").replace("#/", "#", 1).startswith("#tecnicas/modulo/")
                     assert parent.evaluate("el => getComputedStyle(el).backgroundColor") != "rgba(0, 0, 0, 0)"
                     for sibling in nav.locator(".school-nav-siblings a").all():
                         assert sibling.evaluate("el => getComputedStyle(el).backgroundColor") == "rgba(0, 0, 0, 0)"
@@ -157,7 +174,7 @@ def run():
             desktop.locator("#school-search").fill("")
             desktop.locator("#school-next-lesson").click()
             desktop.locator("#school-lesson-detail h1").wait_for()
-            desktop.goto(base + "#tecnicas/todas", wait_until="domcontentloaded")
+            go(desktop, base + "#tecnicas/todas")
             desktop.locator("#tech-grid .school-lesson-link").first.wait_for()
             assert desktop.locator("#tech-grid .school-lesson-link").count() == len(techniques)
             for topic in ("Antipasto, entrada, couvert e aperitivo",
@@ -168,30 +185,30 @@ def run():
                 lesson.click()
                 desktop.locator("#school-lesson-detail h1").wait_for()
                 assert desktop.locator("#school-lesson-detail h1").inner_text() == topic
-                desktop.goto(base + "#tecnicas/todas", wait_until="domcontentloaded")
+                go(desktop, base + "#tecnicas/todas")
                 desktop.locator("#tech-grid .school-lesson-link").first.wait_for()
 
-            desktop.goto(base + "#aula/escola-facas-cortes", wait_until="domcontentloaded")
+            go(desktop, base + "#aula/escola-facas-cortes")
             visual_lesson = desktop.locator("#escola-escola-facas-cortes")
             visual_lesson.wait_for()
             for image in visual_lesson.locator("img[src^='assets/school-']").all():
                 image.evaluate("img => img.loading = 'eager'")
                 image.evaluate("img => img.decode()")
                 assert image.evaluate("img => img.naturalWidth") > 0
-            desktop.goto(base + "#aula/escola-molhos-derivados", wait_until="domcontentloaded")
+            go(desktop, base + "#aula/escola-molhos-derivados")
             family_lesson = desktop.locator("#escola-escola-molhos-derivados")
             family_lesson.wait_for()
             family = family_lesson.locator("[data-school-family]").filter(has_text="Holandês")
-            assert family.get_attribute("aria-expanded") == "false"
+            expect(family).to_have_attribute("aria-expanded", "false")
             family.click()
-            assert family.get_attribute("aria-expanded") == "true"
-            assert family_lesson.get_by_text("Béarnaise", exact=True).first.is_visible()
+            expect(family).to_have_attribute("aria-expanded", "true")
+            expect(family_lesson.get_by_text("Béarnaise", exact=True).first).to_be_visible()
             other = family_lesson.locator("[data-school-family]").first
             other.click()
-            assert other.get_attribute("aria-expanded") == "true"
-            assert family.get_attribute("aria-expanded") == "false"
+            expect(other).to_have_attribute("aria-expanded", "true")
+            expect(family).to_have_attribute("aria-expanded", "false")
             other.click()
-            assert other.get_attribute("aria-expanded") == "false"
+            expect(other).to_have_attribute("aria-expanded", "false")
 
             mobile = browser.new_page(
                 viewport={"width": 390, "height": 844}, device_scale_factor=1,
@@ -199,29 +216,28 @@ def run():
             )
             mobile.on("pageerror", lambda err: errors.append("mobile: " + str(err)))
             mobile.route("https://**/*", lambda route: route.abort())
-            mobile.goto(base + "#receitas", wait_until="domcontentloaded")
+            go(mobile, base + "#receitas")
             assert mobile.locator("#recipe-list .recipe-card").count() == len(recipes)
             assert mobile.locator("#recipe-list .curated-card").count() == 0
             assert mobile.locator("#curation-list .curation-card").count() == len(discoveries)
-            mobile.goto(base + "#workshops", wait_until="domcontentloaded")
-            expected = mobile.evaluate("""() => {
-              const today = new Date();
-              const ymd = [today.getFullYear(), String(today.getMonth()+1).padStart(2,'0'),
-                String(today.getDate()).padStart(2,'0')].join('-');
+            go(mobile, base + "#workshops")
+            expected = sum(not w.get("eventDate") or w["eventDate"] >= mobile.evaluate("new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'})") for w in data["workshops"]) if angular else mobile.evaluate("""() => {
+              const ymd = new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'});
               return window.DANTAS_DATA.workshops.filter(w => !w.eventDate || w.eventDate >= ymd).length;
             }""")
             assert mobile.locator("#workshop-list .workshop-card").count() == expected, (
                 "Oficinas visíveis divergem da filtragem de datas"
             )
-            mobile.goto(base + "#receitas", wait_until="domcontentloaded")
+            go(mobile, base + "#receitas")
             mobile.locator(
                 f"#recipe-list button.inline-link[data-recipe='{example['id']}']"
             ).click()
+            mobile.locator("#recipe-detail h1").wait_for()
             assert mobile.locator("#recipe-detail h1").inner_text() == example["title"]
             assert mobile.locator("#ingredients-list .ingredient-entry").count() == len(example["ingredients"])
             assert mobile.locator("#recipe-detail .detail-steps li").count() == len(example["steps"])
             assert mobile.locator("#recipe-detail").is_visible()
-            mobile.goto(base + "#tecnicas", wait_until="domcontentloaded")
+            go(mobile, base + "#tecnicas")
             assert mobile.locator("#school-filters .school-module-card").count() == len(categories)
             mobile.locator("#school-filters .school-module-card").first.click()
             mobile.locator("#tech-grid .school-lesson-link").first.wait_for()
@@ -236,7 +252,7 @@ def run():
             assert top.inner_text() == bottom.inner_text()
             for nav in (top, bottom):
                 assert nav.locator(".school-nav-dropdown, .school-breadcrumb, details").count() == 0
-                assert nav.locator('a[href="#tecnicas"]').count() == 0
+                assert nav.locator('a[href="#tecnicas"],a[href="#/tecnicas"]').count() == 0
                 assert nav.locator("[data-school-parent].school-return-primary").count() == 1
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth")
             bottom.locator("[data-school-parent]").click()
@@ -255,4 +271,4 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    run("--angular" in sys.argv)

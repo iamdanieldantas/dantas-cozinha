@@ -71,9 +71,12 @@ def main() -> int:
             ("python-agents-syntax", [sys.executable, "-m", "compileall", "-q", "harness"], 45),
             ("javascript-app", ["node", "--check", "assets/app.js"], 45),
             ("javascript-data", ["node", "--check", "assets/data.js"], 45),
+            ("angular-build", [sys.executable, "scripts/build_angular_site.py"], 180),
         ]
         if args.browser:
             plan.append(("browser-smoke", [sys.executable, "tests/browser_smoke.py"], 240))
+            plan.append(("angular-browser-smoke", [sys.executable, "tests/browser_smoke.py", "--angular"], 240))
+            plan.append(("angular-interactions", [sys.executable, "tests/angular_interactions.py"], 120))
         for name, command, timeout in plan:
             result = execute_step(name, command, timeout)
             report["steps"].append(result)

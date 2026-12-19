@@ -55,9 +55,24 @@ def verify(url):
     print("PASS: public HTML references current assets; all three match this commit")
 
 
+def verify_angular(url, directory):
+    """Compare precisely the previously validated Angular Pages artifact."""
+    files = [p for p in directory.rglob("*") if p.is_file() and not p.name.startswith(".")]
+    required = {"index.html", "sw.js", "manifest.webmanifest", "sitemap.xml"}
+    if not required.issubset({p.name for p in files}) or not list(directory.glob("main-*.js")):
+        raise RuntimeError("Incomplete Angular release artifact")
+    for path in sorted(files):
+        relative = path.relative_to(directory).as_posix()
+        actual = fetch(urljoin(url, relative))
+        if hashlib.sha256(actual).digest() != hashlib.sha256(path.read_bytes()).digest():
+            raise RuntimeError(f"Published file differs from validated Angular artifact: {relative}")
+    print(f"PASS: all {len(files)} public Angular files match the validated release artifact")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", required=True)
+    parser.add_argument("--directory", type=Path, help="Verify the validated Angular artifact instead of legacy assets")
     parser.add_argument("--attempts", type=int, default=8)
     parser.add_argument("--delay", type=int, default=10)
     args = parser.parse_args()
@@ -65,7 +80,10 @@ def main():
         parser.error("--url must use HTTPS")
     for attempt in range(1, args.attempts + 1):
         try:
-            verify(args.url)
+            if args.directory:
+                verify_angular(args.url, args.directory)
+            else:
+                verify(args.url)
             return
         except Exception as exc:
             print(f"Attempt {attempt}/{args.attempts}: {exc}", flush=True)

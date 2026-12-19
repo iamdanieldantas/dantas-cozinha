@@ -37,7 +37,14 @@ class ConsolidatedTests(unittest.TestCase):
         self.assertIn("origin!==self.location.origin",sw)
         self.assertIn("caches.keys()",sw)
         workflow=(ROOT/".github/workflows/site.yml").read_text(encoding="utf-8")
-        self.assertIn("cp manifest.webmanifest sw.js robots.txt _site/",workflow)
+        angular=(ROOT/"angular/src/sw.template.js").read_text(encoding="utf-8")
+        self.assertIn("request.method!=='GET'",angular)
+        self.assertIn("origin!==self.location.origin",angular)
+        self.assertIn("caches.keys()",angular)
+        self.assertIn('path: angular/dist/browser',workflow)
+        self.assertIn('actions/download-artifact@v4',workflow)
+        self.assertIn('path: _site',workflow)
+        self.assertIn('rel="manifest"',(ROOT/"angular/src/index.html").read_text(encoding="utf-8"))
         self.assertIn('rel="manifest"',(ROOT/"index.html").read_text(encoding="utf-8"))
 
 if __name__=="__main__":
