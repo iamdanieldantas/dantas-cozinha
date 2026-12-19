@@ -2,6 +2,7 @@
 
 Frontend Angular 22.3.4 / CLI 22.3.2, TypeScript 6, standalone components,
 signals, Angular Router with lazy-loaded views and hash routing suitable for GitHub Pages.
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the feature hierarchy, dependency rules and state ownership.
 The previous static frontend remains in the repository temporarily as an explicit
 rollback reference; it is not copied to the Angular release artifact.
 

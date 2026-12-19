@@ -1,0 +1,15 @@
+<section data-view="aula" class="page active school-reading-page" aria-label="Aula da Escola"><div id="school-lesson-detail" class="shell">
+@if(lesson();as t){<article class="school-reading" [id]="'escola-'+t.id">
+<dantas-lesson-nav position="top" [parent]="parent()" [prev]="prev()" [next]="next()"/>
+<header class="school-reading-header"><span class="school-kicker">AULA {{index()+1}} DE {{module().length}}</span><h1 tabindex="-1">{{t.title}}</h1><p>{{t.summary}}</p></header>
+<div class="tech-lesson school-why"><h2>Por que importa</h2>@for(p of paragraphs(t.why);track $index){<p>{{p}}</p>}</div>
+<details class="school-contents"><summary>Nesta aula</summary><ol>@for(s of t.lesson;track $index){<li><a [href]="'#aula-'+t.id+'-'+$index" [attr.data-school-anchor]="'aula-'+t.id+'-'+$index" (click)="anchor($event,'aula-'+t.id+'-'+$index)">{{s.heading}}</a></li>}</ol></details>
+@for(s of t.lesson;track $index;let sectionIndex=$index){<section class="tech-lesson" [id]="'aula-'+t.id+'-'+sectionIndex"><h2><span class="school-section-number">{{number(sectionIndex+1)}}</span> {{s.heading}}</h2>@for(p of paragraphs(s.body);track $index){<p>{{p}}</p>}@for(b of s.blocks||[];track $index){<dantas-school-block [block]="b" [key]="'section-'+sectionIndex+'-'+$index" [expanded]="expanded()" (toggle)="toggle($event)"/>}</section>}
+@for(b of t.contentBlocks||[];track $index){<dantas-school-block [block]="b" [key]="'content-'+$index" [expanded]="expanded()" (toggle)="toggle($event)"/>}
+@if(t.deepDive){<details class="tech-lesson school-deep-dive"><summary>Para aprofundar</summary>@for(p of paragraphs(t.deepDive);track $index){<p>{{p}}</p>}</details>}
+<div class="tech-lesson tech-practice"><h2>✦ Experimente na cozinha</h2>@for(p of paragraphs(t.practice);track $index){<p>{{p}}</p>}</div>
+@if(t.mistakes?.length){<div class="tech-lesson school-mistakes"><h2>Erros comuns</h2><ul>@for(m of t.mistakes;track $index){<li>{{m}}</li>}</ul></div>}
+@if(t.sourceUrl){<p class="school-source">Referência: <a [href]="external(t.sourceUrl)" target="_blank" rel="noopener noreferrer">{{t.sourceName||t.sourceUrl}}</a></p>}
+<footer class="school-reading-footer"><button type="button" class="btn primary school-complete" [attr.data-lesson-complete]="t.id" [attr.aria-pressed]="learning.completed().includes(t.id)" (click)="learning.complete(t.id)">{{learning.completed().includes(t.id)?'✓ Aula concluída':'Marcar aula como concluída'}}</button><dantas-lesson-nav position="bottom" [parent]="parent()" [prev]="prev()" [next]="next()"/></footer>
+</article>}@else{<p>Aula não encontrada. <a routerLink="/tecnicas">Voltar à Escola</a></p>}
+</div></section>

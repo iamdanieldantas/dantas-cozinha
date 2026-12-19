@@ -71,6 +71,7 @@ def main() -> int:
             ("python-agents-syntax", [sys.executable, "-m", "compileall", "-q", "harness"], 45),
             ("javascript-app", ["node", "--check", "assets/app.js"], 45),
             ("javascript-data", ["node", "--check", "assets/data.js"], 45),
+            ("angular-domain-unit", ["npm", "--prefix", "angular", "run", "test:domain"], 45),
             ("angular-build", [sys.executable, "scripts/build_angular_site.py"], 180),
         ]
         if args.browser:
