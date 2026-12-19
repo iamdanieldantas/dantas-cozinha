@@ -43,11 +43,13 @@ jobs:
           python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Criar branch de trabalho
         run: git switch -c "$TARGET_BRANCH"
       - name: Agent IA — gerar somente proposta textual
         run: python -m harness.ai_propose --kind "$ENTITY_KIND" --id "$ENTITY_ID" --instruction "$EDIT_INSTRUCTION"
+      - name: Instalar dependências Angular fixadas
+        run: npm ci --prefix angular --no-audit --no-fund
       - name: Harness — validar proposta antes de abrir PR
         run: python -m harness.runner --mode review
       - name: Criar PR em rascunho, sem integrar

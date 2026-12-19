@@ -10,3 +10,11 @@ node_modules/
 playwright-report/
 test-results/
 _site/
+
+angular/public/data/
+angular/dist/
+angular/.angular/
+angular/out-tsc/
+angular/public/assets/
+angular/public/manifest.webmanifest
+angular/public/robots.txt

@@ -1,0 +1,20 @@
+<section data-view="inicio" class="page active">
+ <div class="hero"><div class="shell hero-grid"><div class="hero-copy">
+   <span class="eyebrow light">O SEU CADERNO DE SABORES</span>
+   <h1>A vida fica mais gostosa <i>quando a gente cozinha.</i></h1>
+   <p>Receitas que abraçam, técnicas para aprender de verdade e novas experiências para descobrir por São Paulo.</p>
+   <div class="hero-actions"><button class="btn primary" data-goto="receitas" routerLink="/receitas">Explorar receitas <span>↗</span></button><button class="btn ghost" data-goto="planejamento" routerLink="/planejamento">Planejar a semana</button></div>
+   <div class="hero-small"><span class="avatars">🍋 🥘 🍓</span> Seu espaço para guardar tudo o que dá vontade de cozinhar.</div>
+ </div><div class="hero-visual" aria-label="Comida caseira em uma mesa acolhedora"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=78" alt="Ingredientes frescos e comida caseira" loading="eager" fetchpriority="high" decoding="async" width="900" height="675" (error)="$any($event.target).style.display='none'"><span class="hero-fallback">🍅<br><small>feito com carinho</small></span></div><div class="hero-sticker">feito em casa <span>♥</span></div></div></div></div>
+ <div class="shell home-content">
+  <div class="quick-intro"><div><span class="eyebrow">O QUE VAMOS COZINHAR?</span><h2>Escolha por onde começar.</h2></div><p>Ideias para dias corridos e para aqueles em que você quer passar mais tempo na cozinha.</p></div>
+  <div class="category-grid">
+   <button class="category-card cat-entrada" data-category-go="entrada" (click)="category('entrada')"><span class="category-art">🥗</span><span class="category-number">01 — COMEÇAR BEM</span><strong>Entradas</strong><span>Pequenos pratos, grandes começos <b>↗</b></span></button>
+   <button class="category-card cat-principal" data-category-go="principal" (click)="category('principal')"><span class="category-art">🍝</span><span class="category-number">02 — O PROTAGONISTA</span><strong>Pratos principais</strong><span>Para fazer da mesa um encontro <b>↗</b></span></button>
+   <button class="category-card cat-sobremesa" data-category-go="sobremesa" (click)="category('sobremesa')"><span class="category-art">🍰</span><span class="category-number">03 — FINAL FELIZ</span><strong>Sobremesas</strong><span>Porque sempre cabe um docinho <b>↗</b></span></button>
+  </div>
+  <div class="section-heading with-action"><div><span class="eyebrow">SELEÇÃO DA CASA</span><h2>Para se inspirar hoje</h2></div><button class="text-button" data-goto="receitas" routerLink="/receitas">Ver todas as receitas <span>→</span></button></div>
+  <div id="home-recipes" class="recipe-grid">@for(r of catalog.recipes().slice(0,3);track r.id){<article dantasRecipeCard [recipe]="r"></article>}</div><div class="home-learning-prompt" aria-label="Continue aprendendo"><div><span class="eyebrow">SUA JORNADA NA COZINHA</span><h2>Aprenda, pratique e registre.</h2><p id="home-learning-progress">{{progress()}}</p></div><button class="btn primary" data-goto="tecnicas" routerLink="/tecnicas">Continuar aprendendo</button></div>
+  <div class="editorial-grid"><div class="editorial-feature"><span class="eyebrow light">APRENDA NA PRÁTICA</span><h2>Mais que seguir receitas: <i>entender a cozinha.</i></h2><p>Conheça técnicas, princípios e pequenos truques que fazem toda a diferença no preparo.</p><button class="btn cream" data-goto="tecnicas" routerLink="/tecnicas">Entrar na escola ↗</button></div><div class="editorial-mini"><span class="decorative">✺</span><span class="eyebrow">EXPERIÊNCIAS PERTO DE VOCÊ</span><h3>Workshops na Zona Sul de São Paulo</h3><p>Descubra escolas e aulas práticas em Moema, Vila Mariana e Santo Amaro.</p><button class="text-button" data-goto="workshops" routerLink="/workshops">Conhecer escolas →</button></div></div>
+ </div>
+</section>

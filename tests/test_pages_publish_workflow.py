@@ -30,6 +30,13 @@ class PagesArtifactContractTests(unittest.TestCase):
         self.assertEqual(upload.group(1).strip(), expected)
         self.assertEqual(deploy.group(1).strip(), expected)
 
+    def test_release_downloads_validated_angular_build(self):
+        text = WORKFLOW.read_text(encoding="utf-8")
+        self.assertIn("path: angular/dist/browser", text)
+        self.assertEqual(text.count("name: angular-site-${{ github.run_id }}"), 2)
+        self.assertIn("actions/download-artifact@v4", text)
+        self.assertIn('--directory _site', text)
+
     def test_publish_requires_release_validation(self):
         text = WORKFLOW.read_text(encoding="utf-8")
         self.assertRegex(text, r"(?m)^\s+needs:\s*validar-release\s*$")

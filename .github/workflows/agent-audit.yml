@@ -28,7 +28,9 @@ jobs:
           python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
+      - name: Instalar dependências Angular fixadas
+        run: npm ci --prefix angular --no-audit --no-fund
       - name: Validar contrato e testes básicos
         run: python -m harness.runner --mode review
       - name: Auditoria IA opcional
