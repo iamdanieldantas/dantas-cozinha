@@ -37,6 +37,9 @@ class RecipePagesTests(unittest.TestCase):
                 self.assertEqual(html.count('class="recipe-step-photo"'),len(refs))
                 self.assertNotIn('Fonte da foto',html)
                 self.assertNotIn('<summary>Fotos da etapa',html)
+                self.assertNotIn('<summary>Modo de preparo',html)
+                self.assertIn('<section class="panel prep-panel" aria-labelledby="prep-title">',html)
+                self.assertNotIn('<details class="panel prep-panel"',html)
                 self.assertIn('../../licencas-de-imagens/',html)
                 for key in refs:
                     photo=data["assets"][key]

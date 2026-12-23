@@ -99,7 +99,7 @@ def generate(destination: Path) -> int:
 <article><h1>{title}</h1><p class="intro">{description}</p>{image_html}
 <p>Rendimento: {escape(str(recipe.get("servingsLabel") or str(recipe.get("servings", "Não informado")) + " porções"))}</p>
 <details class="panel" open><summary>Ingredientes</summary><ul>{ingredient_html}</ul></details>
-<details class="panel prep-panel" open><summary>Modo de preparo</summary><ol>{instructions}</ol></details>
+<section class="panel prep-panel" aria-labelledby="prep-title"><h2 id="prep-title">Modo de preparo</h2><ol>{instructions}</ol></section>
 <p><a href="{app_url}">Abrir versão interativa: ajustar porções, salvar favoritos e planejar</a></p>
 {source_link}</article><footer><small><a href="../../licencas-de-imagens/">Licenças de imagens</a></small></footer></main></body></html>"""
         target = destination / "receitas" / slug / "index.html"
