@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 
 export type PublicDomain =
-  'recipes' | 'school' | 'discovery' | 'site' | 'curation' | 'recipe-learning';
+  'recipes' | 'school' | 'discovery' | 'site' | 'curation' | 'recipe-learning' | `recipe-photos/${string}`;
 
 /** One cached request per generated public document; failed requests can retry. */
 @Injectable({ providedIn: 'root' })

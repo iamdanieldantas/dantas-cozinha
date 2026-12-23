@@ -1,5 +1,7 @@
 import { inject } from '@angular/core';
-import { Routes } from '@angular/router';
+import { Routes, ActivatedRouteSnapshot } from '@angular/router';
+import { PublicDataLoader } from '@core/data/public-data-loader.service';
+import type { StepPhoto } from '@features/recipes/domain/recipe-learning';
 import { RecipeLearning } from '@features/recipes/data-access/recipe-learning.service';
 import { RecipeCatalog } from '@features/recipes/data-access/recipe-catalog.service';
 import { SchoolCatalog } from '@features/school/data-access/school-catalog.service';
@@ -36,7 +38,7 @@ export const routes: Routes = [
       import('@features/recipes/recipe-pages').then(
         (m) => m.RecipeDetail,
       ),
-    resolve: { recipes, recipeLearning, school },
+    resolve: { recipes, recipeLearning, school, photos: (route:ActivatedRouteSnapshot)=>{const id=route.paramMap.get('id')||'';return /^[a-z0-9-]+$/.test(id)?inject(PublicDataLoader).load<Record<string,StepPhoto[]>>('recipe-photos/'+id as `recipe-photos/${string}`).catch(()=>({})):{};} },
   },
   {
     path: 'buscar',

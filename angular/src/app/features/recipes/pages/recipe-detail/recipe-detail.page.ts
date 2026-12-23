@@ -12,6 +12,7 @@ import { quantity } from '@shared/utils/format';
 import { CookingTimer } from '@features/recipes/ui/cooking-timer/cooking-timer.component';
 import { RecipeLearning } from '@features/recipes/data-access/recipe-learning.service';
 import { RecipeStep } from '@features/recipes/ui/recipe-step/recipe-step.component';
+import type { StepPhoto } from '@features/recipes/domain/recipe-learning';
 import { Ingredient } from '@features/recipes/domain/recipe.model';
 @Component({
   imports: [RouterLink, RecipeCard, CookingTimer, RecipeStep],
@@ -28,6 +29,7 @@ export class RecipeDetail {
   readonly title = inject(Title);
   readonly meta = inject(Meta);
   readonly id = signal('');
+  readonly photos=signal<Record<string,StepPhoto[]>>({});
   readonly recipe = computed(() =>
     this.catalog.recipes().find((r) => r.id === this.id()),
   );
@@ -37,6 +39,7 @@ export class RecipeDetail {
   readonly external = external;
   constructor() {
     const destroy = inject(DestroyRef);
+    this.route.data.pipe(takeUntilDestroyed(destroy)).subscribe(d=>this.photos.set(d['photos']??{}));
     this.route.paramMap.pipe(takeUntilDestroyed(destroy)).subscribe((p) => {
       this.id.set(p.get('id') ?? '');
       const r = this.recipe();

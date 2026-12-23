@@ -2,7 +2,7 @@
   "categories": [
     {
       "id": "entrada",
-      "label": "Entradas",
+      "label": "Entrada",
       "subcategories": [
         "Entradas frias",
         "Entradas quentes",
@@ -13,7 +13,7 @@
     },
     {
       "id": "principal",
-      "label": "Pratos principais",
+      "label": "Prato principal",
       "subcategories": [
         "Aves",
         "Carnes bovinas",
@@ -26,18 +26,8 @@
       ]
     },
     {
-      "id": "acompanhamento",
-      "label": "Acompanhamentos",
-      "subcategories": [
-        "Arroz e grãos",
-        "Batatas",
-        "Legumes",
-        "Purês"
-      ]
-    },
-    {
       "id": "sobremesa",
-      "label": "Sobremesas",
+      "label": "Sobremesa",
       "subcategories": [
         "Bolos",
         "Brownies",
@@ -47,17 +37,6 @@
         "Pudins",
         "Sobremesas geladas",
         "Doces"
-      ]
-    },
-    {
-      "id": "base",
-      "label": "Preparações básicas",
-      "subcategories": [
-        "Molhos",
-        "Caldos e fundos",
-        "Massas básicas",
-        "Recheios",
-        "Coberturas"
       ]
     }
   ],
@@ -325,14 +304,7 @@
         "step": 1,
         "point": "Creme uniforme, sem grandes pedaços de manteiga.",
         "mistake": "Manteiga derretida em vez de macia.",
-        "correction": "Use manteiga macia, conforme a etapa; misture até uniformizar.",
-        "media": {
-          "type": "image",
-          "src": "assets/recipe-guides/cookie-mistura.webp",
-          "alt": "Tigela com creme claro e homogêneo de manteiga e açúcares.",
-          "credit": "Ilustração editorial original Dantas Cozinha",
-          "rights": "Arte original criada para o portal; não é fotografia de teste."
-        }
+        "correction": "Use manteiga macia, conforme a etapa; misture até uniformizar."
       },
       {
         "step": 3,
@@ -344,28 +316,13 @@
         "step": 5,
         "point": "Porções separadas, sem achatar demais.",
         "mistake": "Porções muito próximas na assadeira.",
-        "correction": "Redistribua as porções com espaço entre elas.",
-        "media": {
-          "type": "image",
-          "src": "assets/recipe-guides/cookie-modelagem.webp",
-          "alt": "Porções arredondadas de massa com gotas de chocolate, espaçadas em uma assadeira.",
-          "credit": "Ilustração editorial original Dantas Cozinha",
-          "rights": "Arte original criada para o portal; não é fotografia de teste."
-        }
+        "correction": "Redistribua as porções com espaço entre elas."
       },
       {
         "step": 6,
         "point": "Bordas douradas e centro ainda macio. A aparência não confirma sozinha a cocção interna.",
         "mistake": "Esperar o centro ficar totalmente rígido no forno.",
-        "correction": "Acompanhe o tempo e o ponto da receita; o centro firma durante o repouso.",
-        "media": {
-          "type": "video",
-          "src": "assets/recipe-guides/cookie-coccao.mp4",
-          "alt": "Comparação animada do formato do cookie antes e após assar.",
-          "credit": "Animação editorial original Dantas Cozinha",
-          "rights": "Arte original criada para o portal; demonstração esquemática.",
-          "transcript": "Antes de assar: porção arredondada. Após assar: bordas douradas e centro macio. Deixe repousar conforme a receita; aparência isolada não confirma cocção interna."
-        }
+        "correction": "Acompanhe o tempo e o ponto da receita; o centro firma durante o repouso."
       },
       {
         "step": 7,
@@ -397,14 +354,7 @@
         "step": 8,
         "point": "Picos firmes e brilhantes, tigela resfriada.",
         "mistake": "Parar antes de formar picos firmes.",
-        "correction": "Continue batendo conforme a etapa.",
-        "media": {
-          "type": "image",
-          "src": "assets/recipe-guides/merengue-pico.webp",
-          "alt": "Esquema de merengue com pico firme que mantém sua forma.",
-          "credit": "Ilustração editorial original Dantas Cozinha",
-          "rights": "Arte original criada para o portal; não é fotografia de teste."
-        }
+        "correction": "Continue batendo conforme a etapa."
       }
     ],
     "curadoria-brownie": [

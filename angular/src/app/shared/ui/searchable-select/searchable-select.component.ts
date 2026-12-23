@@ -9,6 +9,7 @@ export interface SelectOption { value: string; label: string }
 export class SearchableSelect {
   readonly id=input.required<string>();
   readonly label=input.required<string>();
+  readonly categoryRow=input(false);
   readonly allLabel=input('Todas');
   readonly options=input.required<SelectOption[]>();
   readonly value=input('');

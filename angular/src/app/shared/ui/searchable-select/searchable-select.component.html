@@ -1,6 +1,6 @@
-<label [attr.for]="id()">{{label()}}</label>
+@if(!categoryRow()){<label [attr.for]="id()">{{label()}}</label>}
 <button type="button" class="select-trigger" [id]="id()" [attr.aria-expanded]="open()" [attr.aria-controls]="open()?id()+'-options':null" [attr.aria-label]="label()+': '+current()" (click)="toggle()">
-  <span>{{current()}}</span><span aria-hidden="true">{{open()?'⌃':'⌄'}}</span>
+  <span>{{categoryRow()?label()+(value()?' · '+current():''):current()}}</span><span aria-hidden="true">{{open()?'⌃':'⌄'}}</span>
 </button>
 @if(open()){
   <div class="select-panel" [id]="id()+'-options'">
