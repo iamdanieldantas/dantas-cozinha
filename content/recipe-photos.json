@@ -200,16 +200,6 @@
       "width": 330,
       "height": 247
     },
-    "P5": {
-      "caption": "Base de torta após pré-assar",
-      "author": "Annie Mole",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ABake_it_blind.jpg",
-      "src": "assets/recipe-photos/p5.webp",
-      "width": 330,
-      "height": 247
-    },
     "N1": {
       "caption": "Massa fina sendo despejada na frigideira",
       "author": "Didriks (Nathan Brescia)",
@@ -239,16 +229,6 @@
       "src": "assets/recipe-photos/h1.webp",
       "width": 500,
       "height": 667
-    },
-    "H2": {
-      "caption": "Ganache lisa e brilhante escorrendo",
-      "author": "Luisa Contreras",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3A00_Ganach%C3%A9_de_chocolate.jpg",
-      "src": "assets/recipe-photos/h2.webp",
-      "width": 330,
-      "height": 247
     },
     "B1": {
       "caption": "Manteiga derretida sendo combinada ao chocolate",
@@ -290,16 +270,6 @@
       "width": 330,
       "height": 247
     },
-    "B5": {
-      "caption": "Brownie recém-assado na forma, superfície craquelada",
-      "author": "Cloud2225",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AFreshly_baked_brownie.jpg",
-      "src": "assets/recipe-photos/b5.webp",
-      "width": 500,
-      "height": 667
-    },
     "C1": {
       "caption": "Creme obtido ao misturar manteiga e açúcar",
       "author": "F_A",
@@ -320,16 +290,6 @@
       "width": 330,
       "height": 220
     },
-    "C3": {
-      "caption": "Porções de massa de cookie espaçadas na assadeira",
-      "author": "Sarah Fleming",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACookie_sheet_with_balls_of_chocolate_chip_cookie_dough_ready_for_baking%2C_March_2008.jpg",
-      "src": "assets/recipe-photos/c3.webp",
-      "width": 330,
-      "height": 235
-    },
     "C4": {
       "caption": "Assadeira de cookies sendo colocada no forno",
       "author": "Mateus S. Figueiredo",
@@ -339,16 +299,6 @@
       "src": "assets/recipe-photos/c4.webp",
       "width": 330,
       "height": 220
-    },
-    "C5": {
-      "caption": "Cookies recém-assados descansando sobre papel-manteiga",
-      "author": "a little tune",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AChocolate_chip_coooookies_on_parchment_paper%2C_cooling%2C_May_2009.jpg",
-      "src": "assets/recipe-photos/c5.webp",
-      "width": 760,
-      "height": 507
     },
     "Q1": {
       "caption": "Pães de queijo recém-saídos do forno",
@@ -439,6 +389,294 @@
       "src": "assets/recipe-photos/ca2.webp",
       "width": 330,
       "height": 247
+    },
+    "IAA1": {
+      "caption": "Nhoques de mandioquinha dourados na frigideira",
+      "src": "assets/recipe-photos/iaa1.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA2": {
+      "caption": "Fatias de pão douradas e crocantes",
+      "src": "assets/recipe-photos/iaa2.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA3": {
+      "caption": "Tomate e muçarela cortados em rodelas",
+      "src": "assets/recipe-photos/iaa3.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA4": {
+      "caption": "Montagem da caprese com tomate, muçarela e manjericão",
+      "src": "assets/recipe-photos/iaa4.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA5": {
+      "caption": "Abacate amassado com garfo, ainda com pedaços",
+      "src": "assets/recipe-photos/iaa5.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA6": {
+      "caption": "Camadas de molho, grão-de-bico, frango, cenoura e cebola",
+      "src": "assets/recipe-photos/iaa6.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA7": {
+      "caption": "Frango e cogumelos envolvidos pelo molho cremoso",
+      "src": "assets/recipe-photos/iaa7.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA8": {
+      "caption": "Purê de mandioca com textura cremosa",
+      "src": "assets/recipe-photos/iaa8.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAA9": {
+      "caption": "Superfície do escondidinho dourada e gratinada",
+      "src": "assets/recipe-photos/iaa9.webp",
+      "width": 300,
+      "height": 210,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB1": {
+      "caption": "Brigadeiro brilhante, soltando do fundo da panela",
+      "src": "assets/recipe-photos/iab1.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB2": {
+      "caption": "Bolinhas de brigadeiro cobertas de granulado",
+      "src": "assets/recipe-photos/iab2.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB3": {
+      "caption": "Calda de açúcar no tom âmbar",
+      "src": "assets/recipe-photos/iab3.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB4": {
+      "caption": "Pudim desenformado com calda e pequenos furinhos",
+      "src": "assets/recipe-photos/iab4.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB5": {
+      "caption": "Bolinhas de pão de queijo espaçadas na assadeira",
+      "src": "assets/recipe-photos/iab5.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB6": {
+      "caption": "Macarrão, tomate e líquido na panela ainda destampada",
+      "src": "assets/recipe-photos/iab6.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB7": {
+      "caption": "Macarrão envolvido em molho de tomate, manjericão e parmesão",
+      "src": "assets/recipe-photos/iab7.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB8": {
+      "caption": "Massa de fubá incorporada com espátula",
+      "src": "assets/recipe-photos/iab8.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAB9": {
+      "caption": "Bolo de fubá dourado desenformado sobre grade",
+      "src": "assets/recipe-photos/iab9.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC1": {
+      "caption": "Mini-hambúrgueres dourados com queijo derretido",
+      "src": "assets/recipe-photos/iac1.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC2": {
+      "caption": "Salada de batatas com maionese, picles e cebolinha",
+      "src": "assets/recipe-photos/iac2.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC3": {
+      "caption": "Massa de focaccia fermentada, com bolhas visíveis",
+      "src": "assets/recipe-photos/iac3.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC4": {
+      "caption": "Cavidades feitas com as pontas dos dedos na massa",
+      "src": "assets/recipe-photos/iac4.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC5": {
+      "caption": "Focaccia assada com superfície dourada",
+      "src": "assets/recipe-photos/iac5.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC6": {
+      "caption": "Cobertura de iogurte espalhada sobre o carrot cake",
+      "src": "assets/recipe-photos/iac6.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC7": {
+      "caption": "Massa lisa da torta basca na forma forrada",
+      "src": "assets/recipe-photos/iac7.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC8": {
+      "caption": "Torta basca com topo caramelizado e interior cremoso",
+      "src": "assets/recipe-photos/iac8.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAC9": {
+      "caption": "Base de torta pré-assada e levemente dourada",
+      "src": "assets/recipe-photos/iac9.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD1": {
+      "caption": "Recheio liso de leite condensado, gemas e limão",
+      "src": "assets/recipe-photos/iad1.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD2": {
+      "caption": "Torta de limão assada, antes da cobertura",
+      "src": "assets/recipe-photos/iad2.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD3": {
+      "caption": "Merengue brilhante formando pico firme",
+      "src": "assets/recipe-photos/iad3.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD4": {
+      "caption": "Merengue distribuído sobre a torta e dourado",
+      "src": "assets/recipe-photos/iad4.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD5": {
+      "caption": "Brownie assado com superfície fina e craquelada",
+      "src": "assets/recipe-photos/iad5.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD6": {
+      "caption": "Porções de massa de cookie espaçadas na assadeira",
+      "src": "assets/recipe-photos/iad6.webp",
+      "width": 508,
+      "height": 338,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD7": {
+      "caption": "Cookies assados sobre a assadeira, com bordas douradas",
+      "src": "assets/recipe-photos/iad7.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD8": {
+      "caption": "Torta de frango com tampa de massa dourada",
+      "src": "assets/recipe-photos/iad8.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "IAD9": {
+      "caption": "Ganache de chocolate lisa e brilhante",
+      "src": "assets/recipe-photos/iad9.webp",
+      "width": 508,
+      "height": 337,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
     }
   },
   "recipes": {
@@ -451,7 +689,9 @@
       {
         "step": 3,
         "target": "Crosta dos nhoques dourados, sem fervura",
-        "photos": []
+        "photos": [
+          "IAA1"
+        ]
       },
       {
         "step": 4,
@@ -544,7 +784,9 @@
       {
         "step": 2,
         "target": "Pão tostado dos dois lados",
-        "photos": []
+        "photos": [
+          "IAA2"
+        ]
       },
       {
         "step": 3,
@@ -561,19 +803,25 @@
       {
         "step": 2,
         "target": "Tomate e muçarela em rodelas equivalentes",
-        "photos": []
+        "photos": [
+          "IAA3"
+        ]
       },
       {
         "step": 3,
         "target": "Intercalar fatias durante a montagem",
-        "photos": []
+        "photos": [
+          "IAA4"
+        ]
       }
     ],
     "curadoria-guacamole": [
       {
         "step": 2,
         "target": "Polpa amassada parcialmente, mantendo pedaços",
-        "photos": []
+        "photos": [
+          "IAA5"
+        ]
       },
       {
         "step": 3,
@@ -599,7 +847,9 @@
       {
         "step": 4,
         "target": "Molho e ingredientes dispostos em camadas no pote",
-        "photos": []
+        "photos": [
+          "IAA6"
+        ]
       },
       {
         "step": 5,
@@ -661,7 +911,9 @@
       {
         "step": 5,
         "target": "Incorporação do creme, consistência do molho",
-        "photos": []
+        "photos": [
+          "IAA7"
+        ]
       }
     ],
     "curadoria-risoto-de-funghi": [
@@ -700,7 +952,9 @@
       {
         "step": 2,
         "target": "Purê cremoso de mandioca",
-        "photos": []
+        "photos": [
+          "IAA8"
+        ]
       },
       {
         "step": 3,
@@ -715,7 +969,9 @@
       {
         "step": 7,
         "target": "Queijo gratinando",
-        "photos": []
+        "photos": [
+          "IAA9"
+        ]
       }
     ],
     "curadoria-torta-de-frango-classica": [
@@ -755,7 +1011,9 @@
       {
         "step": 7,
         "target": "Superfície assada",
-        "photos": []
+        "photos": [
+          "IAD8"
+        ]
       }
     ],
     "curadoria-panqueca-de-carne-com-molho-branco": [
@@ -816,7 +1074,7 @@
         "target": "Ganache lisa",
         "photos": [
           "H1",
-          "H2"
+          "IAD9"
         ]
       },
       {
@@ -858,7 +1116,7 @@
         "step": 6,
         "target": "Brownie recém-assado: superfície e bordas",
         "photos": [
-          "B5"
+          "IAD5"
         ]
       }
     ],
@@ -876,19 +1134,25 @@
       {
         "step": 3,
         "target": "Massa se soltando do fundo em bloco",
-        "photos": []
+        "photos": [
+          "IAB1"
+        ]
       },
       {
         "step": 5,
         "target": "Enrolar e passar no granulado",
-        "photos": []
+        "photos": [
+          "IAB2"
+        ]
       }
     ],
     "curadoria-pudim-de-leite": [
       {
         "step": 1,
         "target": "Calda de açúcar no ponto âmbar",
-        "photos": []
+        "photos": [
+          "IAB3"
+        ]
       },
       {
         "step": 2,
@@ -908,7 +1172,9 @@
       {
         "step": 6,
         "target": "Desenformar depois de refrigerar",
-        "photos": []
+        "photos": [
+          "IAB4"
+        ]
       }
     ],
     "curadoria-bolo-classico-de-chocolate": [
@@ -932,7 +1198,7 @@
         "target": "Ganache de chocolate",
         "photos": [
           "H1",
-          "H2"
+          "IAD9"
         ]
       },
       {
@@ -960,7 +1226,7 @@
         "step": 5,
         "target": "Porções espaçadas na assadeira",
         "photos": [
-          "C3"
+          "IAD6"
         ]
       },
       {
@@ -972,9 +1238,9 @@
       },
       {
         "step": 7,
-        "target": "Repouso dos cookies na assadeira (foto própria do repouso em papel)",
+        "target": "Repouso dos cookies na assadeira",
         "photos": [
-          "C5"
+          "IAD7"
         ]
       }
     ],
@@ -1028,7 +1294,9 @@
       {
         "step": 6,
         "target": "Modelar bolinhas",
-        "photos": []
+        "photos": [
+          "IAB5"
+        ]
       },
       {
         "step": 7,
@@ -1083,7 +1351,9 @@
       {
         "step": 3,
         "target": "Macarrão coberto pelo líquido antes de tampar",
-        "photos": []
+        "photos": [
+          "IAB6"
+        ]
       },
       {
         "step": 5,
@@ -1093,7 +1363,9 @@
       {
         "step": 6,
         "target": "Textura do molho final",
-        "photos": []
+        "photos": [
+          "IAB7"
+        ]
       }
     ],
     "curadoria-brownie-chocolate-queijo-flavio-federico": [
@@ -1142,7 +1414,9 @@
       {
         "step": 3,
         "target": "Incorporação do fubá e farinha",
-        "photos": []
+        "photos": [
+          "IAB8"
+        ]
       },
       {
         "step": 5,
@@ -1151,8 +1425,10 @@
       },
       {
         "step": 6,
-        "target": "Desenformar após amornar",
-        "photos": []
+        "target": "Bolo dourado desenformado após amornar",
+        "photos": [
+          "IAB9"
+        ]
       }
     ],
     "aula-cantinho-mini-burger": [
@@ -1166,7 +1442,9 @@
       {
         "step": 3,
         "target": "Formação da crosta e adição de queijo",
-        "photos": []
+        "photos": [
+          "IAC1"
+        ]
       },
       {
         "step": 4,
@@ -1205,7 +1483,9 @@
       {
         "step": 6,
         "target": "Maionese emulsionada",
-        "photos": []
+        "photos": [
+          "IAC2"
+        ]
       },
       {
         "step": 7,
@@ -1281,9 +1561,9 @@
       },
       {
         "step": 7,
-        "target": "Superfície de brownie recém-assado (referência, não aferição do centro)",
+        "target": "Superfície craquelada de brownie (referência visual, não aferição do centro)",
         "photos": [
-          "B5"
+          "IAD5"
         ]
       }
     ],
@@ -1336,7 +1616,9 @@
       {
         "step": 2,
         "target": "Massa após fermentação: volume e bolhas",
-        "photos": []
+        "photos": [
+          "IAC3"
+        ]
       },
       {
         "step": 4,
@@ -1346,12 +1628,16 @@
       {
         "step": 5,
         "target": "Dedos formando cavidades com azeite",
-        "photos": []
+        "photos": [
+          "IAC4"
+        ]
       },
       {
         "step": 6,
         "target": "Focaccia recém-assada e dourada",
-        "photos": []
+        "photos": [
+          "IAC5"
+        ]
       }
     ],
     "selecao-2026-11-09-risoto-cogumelos-salsinha": [
@@ -1414,7 +1700,9 @@
       {
         "step": 7,
         "target": "Cobertura de iogurte drenado",
-        "photos": []
+        "photos": [
+          "IAC6"
+        ]
       }
     ],
     "torta-basca-cremosa": [
@@ -1436,7 +1724,9 @@
       {
         "step": 7,
         "target": "Massa lisa na forma",
-        "photos": []
+        "photos": [
+          "IAC7"
+        ]
       },
       {
         "step": 8,
@@ -1446,7 +1736,9 @@
       {
         "step": 10,
         "target": "Interior cremoso após refrigeração",
-        "photos": []
+        "photos": [
+          "IAC8"
+        ]
       }
     ],
     "torta-limao-merengue": [
@@ -1470,18 +1762,22 @@
         "step": 3,
         "target": "Base pré-assada, dourado leve",
         "photos": [
-          "P5"
+          "IAC9"
         ]
       },
       {
         "step": 4,
         "target": "Recheio de leite condensado, gemas e limão liso",
-        "photos": []
+        "photos": [
+          "IAD1"
+        ]
       },
       {
         "step": 5,
         "target": "Recheio assado, bordas firmes",
-        "photos": []
+        "photos": [
+          "IAD2"
+        ]
       },
       {
         "step": 7,
@@ -1490,15 +1786,18 @@
       },
       {
         "step": 8,
-        "target": "Merengue durante o batimento; falta imagem de pico firme",
+        "target": "Merengue brilhante durante o batimento e imagem demonstrativa de pico firme",
         "photos": [
-          "ME1"
+          "ME1",
+          "IAD3"
         ]
       },
       {
         "step": 9,
         "target": "Merengue sobre recheio frio, antes e depois do maçarico",
-        "photos": []
+        "photos": [
+          "IAD4"
+        ]
       }
     ]
   }

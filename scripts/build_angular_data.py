@@ -37,6 +37,7 @@ if __name__=='__main__':
     css=re.sub(r'([^{}]+)\{([^{}]*)\}',lambda m: '' if all(re.search(legacy,v) for v in m[1].split(',')) else m[0],css)
     (public/'assets/styles.css').write_text(css,encoding='utf-8')
     shutil.rmtree(public/'assets/recipe-guides',ignore_errors=True)
-    shutil.copytree(ROOT/'assets/recipe-photos',public/'assets/recipe-photos',dirs_exist_ok=True)
+    shutil.rmtree(public/'assets/recipe-photos',ignore_errors=True)
+    shutil.copytree(ROOT/'assets/recipe-photos',public/'assets/recipe-photos')
     for name in ('manifest.webmanifest','robots.txt'):
         shutil.copy2(ROOT/name,public/name)

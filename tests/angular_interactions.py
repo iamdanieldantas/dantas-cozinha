@@ -116,19 +116,38 @@ def run():
                 expect(page.locator('.step-guide')).to_have_count(5)
                 expect(page.locator('.step-photo-list img')).to_have_count(5)
                 expect(page.locator('.step-photo-list img').first).to_have_attribute('loading','lazy')
-                disclosure=page.locator('.step-photo-list').first
-                disclosure.locator('> summary').click()
-                expect(disclosure.locator('img').first).to_be_hidden()
-                disclosure.locator('> summary').click()
-                expect(disclosure.locator('img').first).to_be_visible()
+                expect(page.locator('details.step-photo-list')).to_have_count(0)
+                expect(page.locator('.step-photo-list summary')).to_have_count(0)
+                expect(page.locator('.step-photo-list img').first).to_be_visible()
                 expect(page.locator('.step-guide video')).to_have_count(0)
-                expect(page.locator('.step-photo-list figcaption a').first).to_have_attribute('href',__import__('re').compile('https://commons.wikimedia.org/'))
+                expect(page.locator('.step-photo-list figcaption a')).to_have_count(0)
+                expect(page.locator('.step-photo-list .generated-label')).to_have_count(2)
+                expect(page.locator('.detail-photo figcaption')).to_have_count(0)
+                expect(page.locator('a.image-rights-link')).to_have_attribute('href','licencas-de-imagens/')
+                assert 'CC BY 2.0' in page.request.get(base+'licencas-de-imagens/').text()
                 expect(page.locator('.detail-source a[href*="aula/tec-5"]')).to_be_visible()
                 # Verify local media bytes and navigation under the Pages base path.
                 media=page.locator('.step-photo-list img').first
                 media.scroll_into_view_if_needed()
                 page.wait_for_function("document.querySelector('.step-photo-list img').naturalWidth > 0")
                 assert page.request.get(base+'assets/recipe-photos/c1.webp').ok
+                # The step number must not reserve a blank left column or hide photos.
+                for width in (320,390,768,1280):
+                    page.set_viewport_size({'width':width,'height':844})
+                    li=page.locator('.detail-steps ol li').filter(has=page.locator('.step-photo-list')).first
+                    photo=li.locator('img').first
+                    guide=li.locator('.step-photo-list')
+                    step_box, image_box, guide_box=li.bounding_box(),photo.bounding_box(),guide.bounding_box()
+                    assert step_box and image_box and guide_box
+                    assert abs(step_box['x']-guide_box['x'])<=2,(width,step_box,guide_box)
+                    assert abs(step_box['x']-image_box['x'])<=2,(width,step_box,image_box)
+                    assert image_box['width']>=step_box['width']*.95,(width,step_box,image_box)
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+                # Generated recipe imagery loads without external dependencies.
+                page.goto(base+'#receita/curadoria-salada-caprese-classica')
+                expect(page.locator('.step-photo-list img')).to_have_count(2)
+                expect(page.locator('.generated-label')).to_have_count(2)
+                page.goto(base+'#receita/'+cookie['id'])
                 page.locator('.detail-source a[href*="aula/tec-5"]').click()
                 expect(page.locator('[data-lesson-complete]')).to_be_visible()
                 page.goto(base+'#receitas')

@@ -66,6 +66,5 @@ export class RecipeDetail {
   scale(delta: number) {
     this.servings.update((v) => Math.max(1, Math.min(40, v + delta)));
   }
-  readonly photoCredit=(credit?:string)=>credit?.replace(/(?:imagem|foto|fotografia) ilustrativa/gi,"foto de referência");
   readonly fallback = fallbackRecipeImage;
 }

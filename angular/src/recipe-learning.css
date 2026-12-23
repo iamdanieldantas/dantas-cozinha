@@ -31,16 +31,36 @@ dantas-searchable-select button,dantas-searchable-select input{font:inherit}
 .extra-filters summary{cursor:pointer;color:var(--forest);font-weight:650;min-height:44px;padding:12px 4px}
 .extra-filters .advanced-filters{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));padding:8px 0}
 .active-filter-notice{color:var(--muted)}
-.step-photo-list{display:grid;gap:10px}
-.step-photo-list .step-media{margin:8px 0}
-.step-photo-list .step-media img{aspect-ratio:auto;width:100%;max-height:440px;object-fit:contain}
+.step-photo-list{display:grid;gap:12px;margin-top:14px;min-width:0}
+.step-photo-list .step-media{margin:0;min-width:0}
+.step-photo-list .step-media img{aspect-ratio:auto;width:100%;object-fit:contain}
 .recipe-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none}
 .recipe-disclosure>summary h2{margin:0}
 .recipe-disclosure>summary::after{content:"+";font-size:22px;color:var(--forest)}
 .recipe-disclosure[open]>summary::after{content:"−"}
 .recipe-disclosure>summary::-webkit-details-marker{display:none}
-.step-guide>summary,.step-photo-list>summary,.recipe-source>summary,.photo-source>summary{cursor:pointer;color:var(--forest)}
-.step-guide>summary,.step-photo-list>summary{font-weight:650;font-size:13px;min-height:38px;padding:8px 0}
-.photo-source,.recipe-source{font-size:12px;color:var(--muted)}
+.step-guide>summary,.recipe-source>summary{cursor:pointer;color:var(--forest)}
+.step-guide>summary{font-weight:650;font-size:13px;min-height:38px;padding:8px 0}
+.recipe-source{font-size:12px;color:var(--muted)}
 .recipe-source{margin:18px 0}
-.photo-source p{margin:4px 0}
+
+
+/* Step marker shares only the first text line: guides and media start at the
+   full content edge, without a permanent numbering gutter. */
+.recipe-detail-page .detail-content{grid-template-columns:minmax(0,1fr);gap:28px}
+.recipe-detail-page .detail-steps li{padding:0 0 20px;min-width:0}
+.recipe-detail-page .detail-steps li::before{position:static;display:inline-grid;vertical-align:middle;margin:0 9px 3px 0;width:30px;height:30px}
+.recipe-detail-page .step-instruction{overflow-wrap:anywhere}
+.step-photo-list .step-media img{display:block;width:100%;height:auto;aspect-ratio:auto}
+.generated-label{display:block;font-size:11px;color:#68685f;font-weight:400}
+.image-rights-link{color:inherit;text-decoration:underline}
+@media(max-width:660px){
+  .recipe-detail-page .detail-shell{padding-inline:10px}
+  .recipe-detail-page .detail-content{padding:18px 12px;gap:18px}
+  .recipe-detail-page .detail-steps li{font-size:15px}
+  .recipe-detail-page .detail-breadcrumb{flex-wrap:wrap}
+}
+@media(min-width:900px){
+  .recipe-detail-page .detail-content{max-width:980px;margin-inline:auto}
+  .step-photo-list:has(>figure:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+}

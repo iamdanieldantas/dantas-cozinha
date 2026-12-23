@@ -8,4 +8,4 @@ export interface LearningData {
   guides: Record<string, StepGuide[]>;
 }
 
-export interface StepPhoto { src:string;caption:string;author:string;license:string;url:string;licenseUrl:string;width:number;height:number }
+export interface StepPhoto { src:string;caption:string;kind?:'generated'|'photo';origin?:string;author?:string;license?:string;url?:string;licenseUrl?:string;width:number;height:number }
