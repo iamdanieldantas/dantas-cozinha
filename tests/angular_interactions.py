@@ -130,7 +130,7 @@ def run():
                 page.locator('.step-guide summary').first.click()
                 expect(page.locator('.step-guide video')).to_have_count(0)
                 expect(page.locator('.step-photo-list figcaption a')).to_have_count(0)
-                expect(page.locator('.step-photo-list .generated-label')).to_have_count(2)
+                expect(page.locator('.step-photo-list .generated-label')).to_have_count(sum(photo.get('kind')=='generated' for photo in cookie_photos))
                 expect(page.locator('.detail-photo figcaption')).to_have_count(0)
                 expect(page.locator('a.image-rights-link, a[href*="licencas-de-imagens"]')).to_have_count(0)
                 assert not (ROOT/'angular/dist/browser/licencas-de-imagens/index.html').exists()
@@ -153,10 +153,28 @@ def run():
                     assert abs(step_box['x']-image_box['x'])<=2,(width,step_box,image_box)
                     assert image_box['width']>=step_box['width']*.95,(width,step_box,image_box)
                     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
-                # Generated recipe imagery loads without external dependencies.
-                page.goto(base+'#receita/curadoria-salada-caprese-classica')
-                expect(page.locator('.step-photo-list img')).to_have_count(2)
-                expect(page.locator('.generated-label')).to_have_count(2)
+                # Verify the exact manifest sequence, including generated and stock
+                # photos, without fixing the editorial photo count in the test.
+                caprese_id='curadoria-salada-caprese-classica'
+                caprese_photos=[manifest['assets'][key] for entry in manifest['recipes'][caprese_id] for key in entry['photos']]
+                assert len(caprese_photos)>=2
+                page.goto(base+'#receita/'+caprese_id)
+                images=page.locator('.step-photo-list img')
+                expect(images).to_have_count(len(caprese_photos))
+                expect(page.locator('.step-photo-list .generated-label')).to_have_count(sum(photo.get('kind')=='generated' for photo in caprese_photos))
+                for index,photo in enumerate(caprese_photos):
+                    image=images.nth(index)
+                    expect(image).to_have_attribute('src',photo['src'])
+                    expect(image).to_have_attribute('alt',photo['caption'])
+                    expect(image).to_have_attribute('loading','lazy')
+                    image.scroll_into_view_if_needed()
+                    expect(image).to_be_visible()
+                    page.wait_for_function(
+                        "(src) => Array.from(document.querySelectorAll('.step-photo-list img')).some(img => img.getAttribute('src') === src && img.complete && img.naturalWidth > 0)",
+                        arg=photo['src'])
+                    assert page.request.get(base+photo['src']).ok,photo['src']
+                expect(page.locator('details:has(.step-photo-list img)')).to_have_count(0)
+                expect(page.locator('.step-photo-list figcaption a')).to_have_count(0)
                 page.goto(base+'#receita/'+cookie['id'])
                 page.locator('.detail-source a[href*="aula/tec-5"]').click()
                 expect(page.locator('[data-lesson-complete]')).to_be_visible()
