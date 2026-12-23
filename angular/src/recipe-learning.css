@@ -53,7 +53,6 @@ dantas-searchable-select button,dantas-searchable-select input{font:inherit}
 .recipe-detail-page .step-instruction{overflow-wrap:anywhere}
 .step-photo-list .step-media img{display:block;width:100%;height:auto;aspect-ratio:auto}
 .generated-label{display:block;font-size:11px;color:#68685f;font-weight:400}
-.image-rights-link{color:inherit;text-decoration:underline}
 @media(max-width:660px){
   .recipe-detail-page .detail-shell{padding-inline:10px}
   .recipe-detail-page .detail-content{padding:18px 12px;gap:18px}

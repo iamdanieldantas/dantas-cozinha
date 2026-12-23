@@ -1309,7 +1309,7 @@
       "difficulty": "Intermediário",
       "servings": 12,
       "emoji": "🍰",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Bolo_de_Cenoura_%28diagonal%29%2C_08-12-2020.jpg",
+      "image": "https://images.pexels.com/photos/37711037/pexels-photo-37711037.jpeg?auto=compress&cs=tinysrgb&w=940",
       "ingredients": [
         {
           "quantity": 250,
@@ -1377,9 +1377,9 @@
       "verifiedTestClaim": "Versão não testada independentemente pelo Dantas Cozinha.",
       "minutesLabel": "65 min (aprox.)",
       "recipeVersion": "Versão culinária independente elaborada para o Dantas Cozinha. A publicação citada é referência de inspiração, não fonte das quantidades ou do preparo desta versão.",
-      "imageCredit": "Pedro Toniazzo Terres / Wikimedia Commons · CC BY-SA 4.0 (imagem ilustrativa; sem alterações)",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bolo_de_Cenoura_(diagonal),_08-12-2020.jpg",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "imageCredit": "Caio Niceas / Pexels",
+      "imageSourceUrl": "https://www.pexels.com/photo/delicious-brazilian-carrot-cake-with-chocolate-drizzle-37711037/",
+      "imageLicenseUrl": "https://www.pexels.com/license/"
     },
     {
       "id": "curadoria-brownie",
@@ -3160,10 +3160,10 @@
       "difficulty": "Intermediário",
       "servings": 8,
       "servingsLabel": "1 torta de 20 cm (8 fatias estimadas)",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Basque-cheesecake.jpg?width=940",
-      "imageCredit": "The-Wuje / Wikimedia Commons (CC BY-SA 4.0; imagem ilustrativa redimensionada)",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Basque-cheesecake.jpg",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image": "https://images.pexels.com/photos/38648017/pexels-photo-38648017.jpeg?auto=compress&cs=tinysrgb&w=940",
+      "imageCredit": "emmanuel Lozano / Pexels",
+      "imageSourceUrl": "https://www.pexels.com/photo/basque-burnt-cheesecake-on-metal-table-38648017/",
+      "imageLicenseUrl": "https://www.pexels.com/license/",
       "ingredients": [
         {
           "quantity": 600,
@@ -3237,10 +3237,10 @@
       "servings": 10,
       "servingsLabel": "1 torta de 24 cm (10 fatias estimadas)",
       "emoji": "🍋",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon_Meringue_Pie.jpg?width=940",
-      "imageCredit": "Scott Akerman / Wikimedia Commons (CC BY 2.0; imagem ilustrativa redimensionada)",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_Meringue_Pie.jpg",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "image": "https://images.pexels.com/photos/37174473/pexels-photo-37174473.jpeg?auto=compress&cs=tinysrgb&w=940",
+      "imageCredit": "Unaizat Abdulgamidova / Pexels",
+      "imageSourceUrl": "https://www.pexels.com/photo/lemon-meringue-pie-with-sliced-lemons-37174473/",
+      "imageLicenseUrl": "https://www.pexels.com/license/",
       "ingredients": [
         {
           "quantity": 130,

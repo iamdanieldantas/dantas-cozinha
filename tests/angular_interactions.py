@@ -116,7 +116,10 @@ def run():
                 expect(page.locator('#recipe-list .recipe-card')).to_have_count(1)
                 page.locator('#recipe-list button.inline-link').click()
                 expect(page.locator('.step-guide')).to_have_count(5)
-                expect(page.locator('.step-photo-list img')).to_have_count(5)
+                manifest=json.loads((ROOT/'content/recipe-photos.json').read_text())
+                cookie_photos=[manifest['assets'][key] for entry in manifest['recipes'][cookie['id']] for key in entry['photos']]
+                assert len(cookie_photos)>=2
+                expect(page.locator('.step-photo-list img')).to_have_count(len(cookie_photos))
                 expect(page.locator('.step-photo-list img').first).to_have_attribute('loading','lazy')
                 expect(page.locator('details.step-photo-list')).to_have_count(0)
                 expect(page.locator('.step-photo-list summary')).to_have_count(0)
@@ -129,14 +132,15 @@ def run():
                 expect(page.locator('.step-photo-list figcaption a')).to_have_count(0)
                 expect(page.locator('.step-photo-list .generated-label')).to_have_count(2)
                 expect(page.locator('.detail-photo figcaption')).to_have_count(0)
-                expect(page.locator('a.image-rights-link')).to_have_attribute('href','licencas-de-imagens/')
-                assert 'CC BY 2.0' in page.request.get(base+'licencas-de-imagens/').text()
+                expect(page.locator('a.image-rights-link, a[href*="licencas-de-imagens"]')).to_have_count(0)
+                assert not (ROOT/'angular/dist/browser/licencas-de-imagens/index.html').exists()
                 expect(page.locator('.detail-source a[href*="aula/tec-5"]')).to_be_visible()
                 # Verify local media bytes and navigation under the Pages base path.
                 media=page.locator('.step-photo-list img').first
                 media.scroll_into_view_if_needed()
                 page.wait_for_function("document.querySelector('.step-photo-list img').naturalWidth > 0")
-                assert page.request.get(base+'assets/recipe-photos/c1.webp').ok
+                for photo in cookie_photos:
+                    assert page.request.get(base+photo['src']).ok
                 # The step number must not reserve a blank left column or hide photos.
                 for width in (320,390,768,1280):
                     page.set_viewport_size({'width':width,'height':844})

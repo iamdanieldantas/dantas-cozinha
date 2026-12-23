@@ -62,6 +62,7 @@ def main() -> int:
                                 "stderr_tail": "Release permitido somente em refs/heads/main."})
     else:
         plan = [
+            ("prepare-stock-photos", [sys.executable, "scripts/prepare_stock_photos.py"], 180),
             ("content-contract", [sys.executable, "-m", "harness.validate_content"], 45),
             ("dataset-sources-sync", [sys.executable, "scripts/build_dataset.py", "--check"], 45),
             ("asset-budget", [sys.executable, "scripts/audit_asset_budget.py"], 45),

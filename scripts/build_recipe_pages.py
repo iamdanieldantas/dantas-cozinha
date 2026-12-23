@@ -11,7 +11,7 @@ from xml.etree.ElementTree import Element, SubElement, ElementTree
 
 from build_dataset import assemble
 from validate_recipe_photos import load_photos
-from build_image_licenses import generate_image_licenses
+from prepare_stock_photos import prepare_all
 
 BASE = "https://iamdanieldantas.github.io/dantas-cozinha/"
 
@@ -101,12 +101,11 @@ def generate(destination: Path) -> int:
 <details class="panel" open><summary>Ingredientes</summary><ul>{ingredient_html}</ul></details>
 <section class="panel prep-panel" aria-labelledby="prep-title"><h2 id="prep-title">Modo de preparo</h2><ol>{instructions}</ol></section>
 <p><a href="{app_url}">Abrir versão interativa: ajustar porções, salvar favoritos e planejar</a></p>
-{source_link}</article><footer><small><a href="../../licencas-de-imagens/">Licenças de imagens</a></small></footer></main></body></html>"""
+{source_link}</article></main></body></html>"""
         target = destination / "receitas" / slug / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page, encoding="utf-8")
         SubElement(SubElement(sitemap, "url"), "loc").text = url
-    generate_image_licenses(destination, recipes, photo_data)
     ElementTree(sitemap).write(destination / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     return len(seen)
 
@@ -115,6 +114,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
+    prepare_all()
     count = generate(args.out)
     print(f"Generated {count} recipe pages and sitemap at {args.out}")
     return 0

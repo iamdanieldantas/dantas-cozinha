@@ -23,19 +23,22 @@ class RecipeEditorialTests(unittest.TestCase):
         for recipe in recipes:
             self.assertIn(recipe["title"],markdown)
 
-    def test_recipe_page_labels_illustrative_photographs(self):
+    def test_recipe_page_does_not_display_image_provenance(self):
         app=(ROOT/"assets/app.js").read_text(encoding="utf-8")
-        self.assertIn("function imageAttribution",app)
-        self.assertIn("A apresentação pode ser diferente",app)
-        self.assertIn("imageAttribution(r)",app)
-        self.assertIn("imageLicenseUrl",app)
-        self.assertIn("licença",app)
+        self.assertNotIn("function imageAttribution",app)
+        self.assertNotIn("imageAttribution(r)",app)
+        footer=(ROOT/"angular/src/app/layout/site-footer/site-footer.component.html").read_text(encoding="utf-8")
+        self.assertNotIn("licencas-de-imagens",footer)
 
-    def test_static_recipe_pages_render_image_license_attribution(self):
-        builder=(ROOT/"scripts"/"build_image_licenses.py").read_text(encoding="utf-8")
-        self.assertIn("imageLicenseUrl",builder)
-        self.assertIn("imageSourceUrl",builder)
-        self.assertIn("licencas-de-imagens",builder)
+    def test_image_rights_remain_in_editorial_source(self):
+        import json
+        data=json.loads((ROOT/"content/recipe-photos.json").read_text(encoding="utf-8"))
+        for photo in data["assets"].values():
+            if photo.get("kind")!="generated":
+                self.assertIn(photo["license"],("Pexels","CC0 1.0","Domínio público"))
+                self.assertTrue(photo["author"])
+                self.assertTrue(photo["url"].startswith("https://"))
+                self.assertTrue(photo["licenseUrl"].startswith("https://"))
 
 if __name__=="__main__":
     unittest.main()

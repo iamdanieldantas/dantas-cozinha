@@ -24,7 +24,7 @@ class RecipePagesTests(unittest.TestCase):
             self.assertEqual(len(locs),len(recipes)+1)
             self.assertIn(BASE,locs)
             data=load_photos(assemble())
-            licenses=(out/"licencas-de-imagens"/"index.html").read_text(encoding="utf-8")
+            self.assertFalse((out/"licencas-de-imagens"/"index.html").exists())
             for recipe in recipes:
                 page=out/"receitas"/recipe["id"]/"index.html"
                 self.assertTrue(page.is_file())
@@ -40,16 +40,18 @@ class RecipePagesTests(unittest.TestCase):
                 self.assertNotIn('<summary>Modo de preparo',html)
                 self.assertIn('<section class="panel prep-panel" aria-labelledby="prep-title">',html)
                 self.assertNotIn('<details class="panel prep-panel"',html)
-                self.assertIn('../../licencas-de-imagens/',html)
+                self.assertNotIn('licencas-de-imagens/',html)
+                self.assertNotIn('Licenças de imagens',html)
                 for key in refs:
                     photo=data["assets"][key]
                     self.assertIn(photo["src"],html)
                     if photo.get("kind")=="generated":
                         self.assertIn("Imagem demonstrativa gerada por IA",html)
-                    elif photo["license"].startswith("CC BY"):
-                        self.assertIn(photo["url"],licenses)
-                        self.assertIn(photo["licenseUrl"],licenses)
+                    else:
+                        self.assertIn(photo["license"],('Pexels','CC0 1.0','Domínio público'))
                         self.assertNotIn(photo["url"],html)
+                        self.assertNotIn(photo["licenseUrl"],html)
+                        self.assertNotIn(photo["author"],html)
 
 if __name__=="__main__":
     unittest.main()

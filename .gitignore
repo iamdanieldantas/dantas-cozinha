@@ -18,3 +18,6 @@ angular/out-tsc/
 angular/public/assets/
 angular/public/manifest.webmanifest
 angular/public/robots.txt
+
+# Cache local das fotografias selecionadas, gerado pelo preflight
+/assets/recipe-photos/stock*.webp

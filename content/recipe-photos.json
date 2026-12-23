@@ -1,94 +1,76 @@
 {
   "assets": {
-    "G1": {
-      "caption": "Farinha sendo incorporada à batata",
-      "author": "Joy",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9365324541.jpg",
-      "src": "assets/recipe-photos/g1.webp",
-      "width": 250,
-      "height": 249
-    },
     "G2": {
-      "caption": "Massa de nhoque reunida em bola",
-      "author": "Joy",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9368107230.jpg",
-      "src": "assets/recipe-photos/g2.webp",
-      "width": 250,
-      "height": 249
+      "src": "assets/recipe-photos/stock7233290.webp",
+      "caption": "Massa de nhoque em superfície enfarinhada",
+      "kind": "photo",
+      "author": "Eva Bronzini",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/white-dough-on-brown-wooden-chopping-board-7233290/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 7233290,
+      "width": 480,
+      "height": 720
     },
     "G3": {
-      "caption": "Nhoques modelados antes da cocção",
-      "author": "Joy",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9365329849.jpg",
-      "src": "assets/recipe-photos/g3.webp",
-      "width": 250,
-      "height": 250
-    },
-    "G4": {
-      "caption": "Nhoques durante a cocção em água",
-      "author": "Joy",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9368120372.jpg",
-      "src": "assets/recipe-photos/g4.webp",
-      "width": 250,
-      "height": 250
+      "src": "assets/recipe-photos/stock5451005.webp",
+      "caption": "Nhoques modelados, prontos para cozinhar",
+      "kind": "photo",
+      "author": "Erna Daalman",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/close-up-of-ingredients-for-cooking-5451005/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 5451005,
+      "width": 640,
+      "height": 480
     },
     "M1": {
-      "caption": "Cogumelos salteados na frigideira",
-      "author": "Cheryl (EraPhernalia Vintage)",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ABaby_bella_mushrooms_being_saut%C3%A9ed.jpg",
-      "src": "assets/recipe-photos/m1.webp",
-      "width": 330,
-      "height": 247
-    },
-    "T1": {
-      "caption": "Creme sendo misturado com espátula",
-      "author": "胡蘿蔔",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_Tiramis%C3%B9_at_home_01.jpg",
-      "src": "assets/recipe-photos/t1.webp",
-      "width": 250,
-      "height": 247
+      "src": "assets/recipe-photos/stock4661880.webp",
+      "caption": "Cogumelos fatiados sendo salteados na frigideira",
+      "kind": "photo",
+      "author": "Marina Utrabo",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/photo-of-mushroom-cooking-in-frying-pan-4661880/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 4661880,
+      "width": 480,
+      "height": 720
     },
     "T2": {
-      "caption": "Camada de creme sobre biscoitos em travessa (referência de montagem)",
-      "author": "胡蘿蔔",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_Tiramis%C3%B9_at_home_11.jpg",
-      "src": "assets/recipe-photos/t2.webp",
-      "width": 330,
-      "height": 186
+      "src": "assets/recipe-photos/stock30566393.webp",
+      "caption": "Montagem das camadas de biscoitos e creme em travessa",
+      "kind": "photo",
+      "author": "Aysgul",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/preparing-tiramisu-with-ladyfingers-and-cream-30566393/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 30566393,
+      "width": 420,
+      "height": 746
     },
     "T3": {
-      "caption": "Cacau sendo peneirado sobre o creme em travessa",
-      "author": "胡蘿蔔",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_Tiramis%C3%B9_at_home_07.jpg",
-      "src": "assets/recipe-photos/t3.webp",
-      "width": 330,
-      "height": 304
+      "src": "assets/recipe-photos/stock32405030.webp",
+      "caption": "Cacau sendo aplicado sobre o tiramisù",
+      "kind": "photo",
+      "author": "Philippe Alamazani",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/close-up-of-tiramisu-preparation-in-kitchen-32405030/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 32405030,
+      "width": 640,
+      "height": 480
     },
     "D1": {
-      "caption": "Tomate picado em cubos na tábua",
-      "author": "Robert Loescher",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ADiced_tomatoes.jpg",
-      "src": "assets/recipe-photos/d1.webp",
-      "width": 330,
-      "height": 186
+      "src": "assets/recipe-photos/stock3560586.webp",
+      "caption": "Tomate e cebola sendo picados na tábua",
+      "kind": "photo",
+      "author": "Aлександар Габона",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/person-cutting-vegetables-on-chopping-board-3560586/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 3560586,
+      "width": 720,
+      "height": 480
     },
     "F1": {
       "caption": "Frango cozido e desfiado em tigela",
@@ -101,24 +83,28 @@
       "height": 236
     },
     "L1": {
-      "caption": "Molho bolonhesa durante a cocção",
-      "author": "Antoinel",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation1lasagnes.JPG",
-      "src": "assets/recipe-photos/l1.webp",
-      "width": 268,
-      "height": 178
+      "src": "assets/recipe-photos/stock6287472.webp",
+      "caption": "Molho bolonhesa durante o preparo na panela",
+      "kind": "photo",
+      "author": "Klaus Nielsen",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/saucepan-with-delicious-bolognese-sauce-on-stove-6287472/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 6287472,
+      "width": 480,
+      "height": 720
     },
     "L2": {
-      "caption": "Béchamel na panela antes de outros ingredientes",
-      "author": "Saintfevrier",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AB%C3%A9chamel_in_saucepan.jpg",
-      "src": "assets/recipe-photos/l2.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock7696493.webp",
+      "caption": "Referência de textura de molho branco cremoso na panela",
+      "kind": "photo",
+      "author": "cottonbro studio",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/white-creamy-sauce-in-stainless-steel-bowl-7696493/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 7696493,
+      "width": 720,
+      "height": 480
     },
     "L3": {
       "caption": "Lasanha gratinando no forno",
@@ -131,34 +117,28 @@
       "height": 247
     },
     "R1": {
-      "caption": "Cebola sendo refogada para risoto",
-      "author": "Antoine (Antoinel)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_rissoto_saumon%28oignon%29.jpg",
-      "src": "assets/recipe-photos/r1.webp",
-      "width": 760,
-      "height": 570
+      "src": "assets/recipe-photos/stock36198456.webp",
+      "caption": "Cebola picada sendo refogada",
+      "kind": "photo",
+      "author": "Magda Ehlers",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/chopped-onions-sizzling-in-frying-pan-36198456/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 36198456,
+      "width": 720,
+      "height": 480
     },
     "R2": {
-      "caption": "Arroz de risoto durante a cocção (risoto de salmão, antes de incorporar o peixe)",
-      "author": "Antoine (Antoinel)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_rissoto_saumon.jpg",
-      "src": "assets/recipe-photos/r2.webp",
-      "width": 330,
-      "height": 247
-    },
-    "R3": {
-      "caption": "Líquido sendo adicionado ao arroz de risoto",
-      "author": "Antoine (Antoinel); ajuste de Quibik",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_rissoto_saumon_etape4.jpg",
-      "src": "assets/recipe-photos/r3.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock28703303.webp",
+      "caption": "Risoto sendo mexido durante a cocção",
+      "kind": "photo",
+      "author": "Jonathan Borba",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/chef-stirring-risotto-on-kitchen-stove-28703303/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 28703303,
+      "width": 640,
+      "height": 480
     },
     "P1": {
       "caption": "Massa quebradiça reunida sem sovar",
@@ -201,194 +181,172 @@
       "height": 247
     },
     "N1": {
-      "caption": "Massa fina sendo despejada na frigideira",
-      "author": "Didriks (Nathan Brescia)",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APouring_cr%C3%AApe_batter%2C_2013.jpg",
-      "src": "assets/recipe-photos/n1.webp",
-      "width": 330,
-      "height": 267
+      "src": "assets/recipe-photos/stock6944115.webp",
+      "caption": "Massa de panqueca sendo despejada na frigideira",
+      "kind": "photo",
+      "author": "Vlada Karpovich",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-person-cooking-pancake-6944115/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 6944115,
+      "width": 640,
+      "height": 480
     },
     "N2": {
-      "caption": "Disco fino de crepe durante cocção (equipamento diferente)",
-      "author": "Nikchick",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACr%C3%AApe_%C3%A0_la_cuisson.jpg",
-      "src": "assets/recipe-photos/n2.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock33626305.webp",
+      "caption": "Crepes finos durante cocção em chapa",
+      "kind": "photo",
+      "author": "Evandro Paula Alves",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/preparing-delicious-crepes-in-brazilian-market-33626305/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 33626305,
+      "width": 640,
+      "height": 480
     },
     "H1": {
-      "caption": "Chocolate em banho-maria, antes de derreter por completo",
-      "author": "Gamren",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AChocolate_in_bain-marie.jpg",
-      "src": "assets/recipe-photos/h1.webp",
-      "width": 500,
-      "height": 667
+      "src": "assets/recipe-photos/stock6035321.webp",
+      "caption": "Chocolate derretendo em recipiente de metal",
+      "kind": "photo",
+      "author": "Anna Tarazevich",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-melting-chocolate-on-a-stainless-bowl-6035321/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 6035321,
+      "width": 720,
+      "height": 480
     },
     "B1": {
-      "caption": "Manteiga derretida sendo combinada ao chocolate",
-      "author": "Antoine (Antoinel)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape3.jpg",
-      "src": "assets/recipe-photos/b1.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock6035983.webp",
+      "caption": "Chocolate derretido sendo misturado",
+      "kind": "photo",
+      "author": "Anna Tarazevich",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/melted-chocolate-in-round-silver-bowl-6035983/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 6035983,
+      "width": 480,
+      "height": 720
     },
     "B2": {
-      "caption": "Açúcar sendo incorporado aos ovos com fouet",
-      "author": "Antoine (Antoinel)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape2.JPG",
-      "src": "assets/recipe-photos/b2.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock7966383.webp",
+      "caption": "Mistura de ingredientes com fouet, referência de técnica",
+      "kind": "photo",
+      "author": "Felicity Tai",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/person-mixing-ingredients-with-whisk-7966383/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 7966383,
+      "width": 720,
+      "height": 480
     },
     "B3": {
+      "src": "assets/recipe-photos/stock6088880.webp",
       "caption": "Chocolate derretido sendo incorporado à mistura",
-      "author": "Antoine (Antoinel)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape4.jpg",
-      "src": "assets/recipe-photos/b3.webp",
-      "width": 330,
-      "height": 247
+      "kind": "photo",
+      "author": "ROMAN ODINTSOV",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-person-pouring-melted-chocolate-on-glass-bowl-6088880/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 6088880,
+      "width": 480,
+      "height": 720
     },
     "B4": {
-      "caption": "Massa de brownie sendo despejada em forma forrada",
-      "author": "Antoine (Antoinel)",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape5.jpg",
-      "src": "assets/recipe-photos/b4.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock37823183.webp",
+      "caption": "Referência de técnica: massa de chocolate sendo despejada em forma",
+      "kind": "photo",
+      "author": "İdil Ceren Çelikler",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/chocolate-cake-batter-being-poured-into-a-pan-37823183/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 37823183,
+      "width": 480,
+      "height": 720
     },
     "C1": {
-      "caption": "Creme obtido ao misturar manteiga e açúcar",
-      "author": "F_A",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACream_butter_and_sugar_%284675061295%29.jpg",
-      "src": "assets/recipe-photos/c1.webp",
-      "width": 760,
-      "height": 570
+      "src": "assets/recipe-photos/stock7965955.webp",
+      "caption": "Manteiga e açúcar sendo misturados em tigela",
+      "kind": "photo",
+      "author": "Felicity Tai",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/close-up-of-baking-ingredients-in-bowl-7965955/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 7965955,
+      "width": 480,
+      "height": 720
     },
     "C2": {
-      "caption": "Chocolate picado sendo colocado na massa de cookie",
-      "author": "Mateus S. Figueiredo",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AFazendo_cookies_%288318%29.JPG",
-      "src": "assets/recipe-photos/c2.webp",
-      "width": 330,
-      "height": 220
-    },
-    "C4": {
-      "caption": "Assadeira de cookies sendo colocada no forno",
-      "author": "Mateus S. Figueiredo",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AFazendo_cookies_-_colocando_a_forma_no_forno_%288344%29.JPG",
-      "src": "assets/recipe-photos/c4.webp",
-      "width": 330,
-      "height": 220
+      "src": "assets/recipe-photos/stock11561104.webp",
+      "caption": "Massa de cookie sendo misturada em tigela",
+      "kind": "photo",
+      "author": "Ника Алексеева",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/woman-making-cookies-11561104/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 11561104,
+      "width": 480,
+      "height": 720
     },
     "Q1": {
-      "caption": "Pães de queijo recém-saídos do forno",
-      "author": "Martin Thurnherr",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AP%C3%A3o_de_queijo_feito_em_casa_01.jpg",
-      "src": "assets/recipe-photos/q1.webp",
-      "width": 500,
-      "height": 667
+      "src": "assets/recipe-photos/stock37778433.webp",
+      "caption": "Pães de queijo assados e dourados",
+      "kind": "photo",
+      "author": "Giovanna Kamimura",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/delicious-brazilian-pao-de-queijo-in-basket-37778433/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 37778433,
+      "width": 720,
+      "height": 480
     },
     "A1": {
-      "caption": "Macarrão já cozido (referência apenas da aparência externa)",
-      "author": "BrokenSphere",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ABoiled_macaroni.JPG",
-      "src": "assets/recipe-photos/a1.webp",
-      "width": 330,
-      "height": 247
-    },
-    "E1": {
-      "caption": "Fechamento manual da empanada, antes de fritar (referência de repulgue, não de cocção)",
-      "author": "Horacio Cambeiro",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACierre_manual_y_repulgue_de_una_empanada_argentina_de_carne_antes_de_su_fritura.jpg",
-      "src": "assets/recipe-photos/e1.webp",
-      "width": 330,
-      "height": 218
-    },
-    "E2": {
-      "caption": "Empanadas cruas fechadas, antes da cocção",
-      "author": "Horacio Cambeiro",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3APreparaci%C3%B3n_casera_de_empanadas_argentinas.jpg",
-      "src": "assets/recipe-photos/e2.webp",
-      "width": 330,
-      "height": 213
+      "src": "assets/recipe-photos/stock5907617.webp",
+      "caption": "Massa cozida sendo escorrida, referência de técnica",
+      "kind": "photo",
+      "author": "Katerina Holmes",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/crop-person-cooking-pasta-in-kitchen-5907617/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 5907617,
+      "width": 480,
+      "height": 720
     },
     "V1": {
-      "caption": "Corte bovino selado em frigideira de ferro",
-      "author": "sousvideguy",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACrowd_Cow_seared_steak_in_a_cast_iron_pan.jpg",
-      "src": "assets/recipe-photos/v1.webp",
-      "width": 330,
-      "height": 212
+      "src": "assets/recipe-photos/stock13854062.webp",
+      "caption": "Corte bovino sendo selado em frigideira de ferro",
+      "kind": "photo",
+      "author": "Deane Bayas",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/steak-on-a-pan-13854062/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 13854062,
+      "width": 720,
+      "height": 480
     },
     "V2": {
-      "caption": "Mini-hambúrgueres crus modelados (outra mistura com ervas)",
-      "author": "Liat Portal / HaJunkiyada",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ALiat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
-      "src": "assets/recipe-photos/v2.webp",
-      "width": 500,
-      "height": 667
+      "src": "assets/recipe-photos/stock8477222.webp",
+      "caption": "Hambúrgueres crus modelados em uma bandeja",
+      "kind": "photo",
+      "author": "Los Muertos Crew",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/burger-patties-on-steel-tray-8477222/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 8477222,
+      "width": 480,
+      "height": 720
     },
     "CA1": {
-      "caption": "Cenoura ralada em tigela",
-      "author": "Guillaume Paumier",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACarottes_r%C3%A2p%C3%A9es.JPG",
-      "src": "assets/recipe-photos/ca1.webp",
-      "width": 330,
-      "height": 247
-    },
-    "ME1": {
-      "caption": "Merengue durante a etapa de batimento",
-      "author": "Annie Mole",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_meringue_-_whisking.jpg",
-      "src": "assets/recipe-photos/me1.webp",
-      "width": 330,
-      "height": 247
-    },
-    "CA2": {
-      "caption": "Molho de caramelo cremoso em recipiente (outra aplicação)",
-      "author": "Rebecca Siegel",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "url": "https://commons.wikimedia.org/wiki/File%3ACaramel_Sauce_-_Caramel_Syrup.jpg",
-      "src": "assets/recipe-photos/ca2.webp",
-      "width": 330,
-      "height": 247
+      "src": "assets/recipe-photos/stock5741101.webp",
+      "caption": "Cenoura sendo ralada em tigela",
+      "kind": "photo",
+      "author": "Eva Bronzini",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-grater-and-grated-carrots-on-a-bowl-5741101/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 5741101,
+      "width": 480,
+      "height": 720
     },
     "IAA1": {
       "caption": "Nhoques de mandioquinha dourados na frigideira",
@@ -715,9 +673,7 @@
       {
         "step": 3,
         "target": "Creme aerado durante a incorporação",
-        "photos": [
-          "T1"
-        ]
+        "photos": []
       },
       {
         "step": 4,
@@ -749,7 +705,6 @@
         "step": 3,
         "target": "Incorporação da farinha e massa moldável",
         "photos": [
-          "G1",
           "G2"
         ]
       },
@@ -768,9 +723,7 @@
       {
         "step": 6,
         "target": "Nhoques cozinhando em água",
-        "photos": [
-          "G4"
-        ]
+        "photos": []
       }
     ],
     "curadoria-bruschetta-de-tomate": [
@@ -933,7 +886,6 @@
         "step": 5,
         "target": "Arroz recebendo caldo aos poucos",
         "photos": [
-          "R3",
           "R2"
         ]
       },
@@ -1232,9 +1184,7 @@
       {
         "step": 6,
         "target": "Levar ao forno e identificar bordas douradas",
-        "photos": [
-          "C4"
-        ]
+        "photos": []
       },
       {
         "step": 7,
@@ -1526,9 +1476,7 @@
       {
         "step": 6,
         "target": "Consistência cremosa do molho de caramelo",
-        "photos": [
-          "CA2"
-        ]
+        "photos": []
       }
     ],
     "adaptacao-brownie-forma-20x30": [
@@ -1596,10 +1544,7 @@
       {
         "step": 7,
         "target": "Fechamento manual e repulgue",
-        "photos": [
-          "E1",
-          "E2"
-        ]
+        "photos": []
       },
       {
         "step": 8,
@@ -1659,7 +1604,6 @@
         "step": 5,
         "target": "Adicionar líquido e acompanhar absorção pelo arroz",
         "photos": [
-          "R3",
           "R2"
         ]
       },
@@ -1788,7 +1732,6 @@
         "step": 8,
         "target": "Merengue brilhante durante o batimento e imagem demonstrativa de pico firme",
         "photos": [
-          "ME1",
           "IAD3"
         ]
       },

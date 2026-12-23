@@ -28,8 +28,8 @@ class WeeklyCatalogTests(unittest.TestCase):
     def test_carrot_cake_photo_and_license(self):
         recipes=json.loads((ROOT/"content/recipes.json").read_text(encoding="utf-8"))["recipes"]
         cake=next(r for r in recipes if r["id"]=="curadoria-bolo-de-cenoura-com-cobertura-de-chocolate")
-        self.assertIn("Bolo_de_Cenoura",cake["image"])
-        self.assertIn("Pedro Toniazzo Terres",cake["imageCredit"])
-        self.assertIn("creativecommons.org/licenses/by-sa/4.0",cake["imageLicenseUrl"])
+        self.assertIn("37711037",cake["image"])
+        self.assertIn("Caio Niceas",cake["imageCredit"])
+        self.assertEqual(cake["imageLicenseUrl"],"https://www.pexels.com/license/")
 
 if __name__=="__main__":unittest.main()
