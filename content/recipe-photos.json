@@ -839,6 +839,18 @@
       "stockId": 12041931,
       "width": 480,
       "height": 600
+    },
+    "FIN28446390": {
+      "src": "assets/recipe-photos/stock28446390.webp",
+      "caption": "Panquecas servidas com molho branco e parmesão; referência de apresentação, recheio não visível",
+      "kind": "photo",
+      "author": "Alexander Afanasyev",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/delicious-parmesan-crepes-with-white-sauce-28446390/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 28446390,
+      "width": 480,
+      "height": 720
     }
   },
   "recipes": {
@@ -1293,7 +1305,9 @@
       {
         "step": 6,
         "target": "Gratinar as panquecas",
-        "photos": []
+        "photos": [
+          "FIN28446390"
+        ]
       }
     ],
     "curadoria-bolo-de-cenoura-com-cobertura-de-chocolate": [
@@ -1700,9 +1714,7 @@
       {
         "step": 4,
         "target": "Pães dourando na chapa",
-        "photos": [
-          "IAA2"
-        ]
+        "photos": []
       },
       {
         "step": 5,
@@ -1760,8 +1772,7 @@
         "step": 2,
         "target": "Chocolate incorporado à massa",
         "photos": [
-          "C2",
-          "IAD6"
+          "C2"
         ]
       },
       {
