@@ -7,6 +7,7 @@ from build_dataset import assemble
 from validate_dataset import validate
 from validate_recipe_learning import load as load_learning
 from validate_recipe_photos import load_photos
+from prepare_stock_photos import prepare_all
 ROOT=Path(__file__).resolve().parents[1]
 def build(destination):
     source=assemble()
@@ -16,16 +17,22 @@ def build(destination):
     learning=load_learning(source)
     photos=load_photos(source)
     destination.mkdir(parents=True,exist_ok=True)
+    # Image rights and provenance are kept in the editorial source only.
+    image_private={'imageCredit','imageSourceUrl','imageLicenseUrl','imageLicense','imageAuthor'}
+    public_recipes=[{k:v for k,v in r.items() if k not in image_private} for r in source['recipes']]
     for name, keys in {'site':['siteName','generatedAt'],'recipes':['recipes'],'school':['techniques'],'discovery':['workshops','videos'],'curation':['curatedDiscoveries']}.items():
-        (destination/(name+'.json')).write_text(json.dumps({key:source[key] for key in keys},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+        payload={'recipes':public_recipes} if name=='recipes' else {key:source[key] for key in keys}
+        (destination/(name+'.json')).write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     (destination/'recipe-learning.json').write_text(json.dumps(learning,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     folder=destination/'recipe-photos'
     folder.mkdir(exist_ok=True)
     for id,entries in photos['recipes'].items():
-        media={str(e['step']):[photos['assets'][key] for key in e['photos']] for e in entries if e['photos']}
+        fields=('src','caption','kind','width','height')
+        media={str(e['step']):[{f:photos['assets'][key][f] for f in fields if f in photos['assets'][key]} for key in e['photos']] for e in entries if e['photos']}
         (folder/(id+'.json')).write_text(json.dumps(media,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 if __name__=='__main__':
     public=ROOT/'angular/public'
+    prepare_all()
     build(public/'data')
     (public/'assets').mkdir(parents=True,exist_ok=True)
     for path in [* (ROOT/'assets').glob('*.svg'), ROOT/'assets/styles.css']:

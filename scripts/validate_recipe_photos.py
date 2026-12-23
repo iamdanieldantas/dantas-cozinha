@@ -9,6 +9,11 @@ def load_photos(source):
     data=json.loads((ROOT/'content/recipe-photos.json').read_text(encoding='utf-8'))
     recipes={r['id']:r for r in source['recipes']}
     assert set(data['recipes'])==set(recipes), 'Missing recipe photo audit'
+    for recipe in recipes.values():
+        license_url=recipe.get('imageLicenseUrl') or ''
+        host=urlparse(recipe.get('image','')).hostname
+        assert 'creativecommons.org/licenses/by' not in license_url, f"{recipe['id']}: capa exige atribuição"
+        assert host in ('images.pexels.com','images.unsplash.com') or license_url.startswith('https://creativecommons.org/publicdomain/'), f"{recipe['id']}: licença da capa deve permitir uso sem atribuição"
     assets=data['assets']
     for id,photo in assets.items():
         assert re.fullmatch(r'assets/recipe-photos/[a-z0-9]+\.webp', photo['src']), id
@@ -22,9 +27,15 @@ def load_photos(source):
         else:
             assert photo.get('kind') in (None,'photo'),id
             assert all(photo.get(k) for k in ('author','license','url','licenseUrl')),id
-            assert photo['license'] in ('CC BY 2.0','CC BY-SA 2.0','CC BY-SA 3.0','CC BY-SA 4.0','CC0 1.0','Domínio público'),id
-            assert urlparse(photo['url']).scheme=='https' and urlparse(photo['url']).hostname=='commons.wikimedia.org',id
-            assert urlparse(photo['licenseUrl']).scheme=='https',id
+            assert photo['license'] in ('Pexels','CC0 1.0','Domínio público'), f'{id}: licença com atribuição não pode ser publicada nesta interface'
+            assert urlparse(photo['url']).scheme=='https' and urlparse(photo['licenseUrl']).scheme=='https',id
+            if photo['license']=='Pexels':
+                pid=photo.get('stockId')
+                assert type(pid) is int and pid>0,id
+                assert urlparse(photo['url']).hostname=='www.pexels.com' and photo['url'].rstrip('/').endswith('-'+str(pid)),id
+                assert photo['licenseUrl']=='https://www.pexels.com/license/' and photo['src']==f'assets/recipe-photos/stock{pid}.webp',id
+            else:
+                assert urlparse(photo['url']).hostname=='commons.wikimedia.org',id
     used=set()
     for id,entries in data['recipes'].items():
         steps=set(); recipe_assets=set()

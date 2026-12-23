@@ -21,7 +21,10 @@ class AngularDataTests(unittest.TestCase):
                 self.assertFalse(set(data)&set(domain))
                 data.update(domain)
             expected={key:source[key] for key in ('siteName','generatedAt','recipes','techniques','workshops','videos','curatedDiscoveries')}
+            private={'imageCredit','imageSourceUrl','imageLicenseUrl','imageLicense','imageAuthor'}
+            expected['recipes']=[{k:v for k,v in r.items() if k not in private} for r in source['recipes']]
             self.assertEqual(data,expected)
+            self.assertTrue(all(not private.intersection(r) for r in data['recipes']))
             learning=json.loads((dest/'recipe-learning.json').read_text())
             self.assertEqual(learning,json.loads((ROOT/'content/recipe-learning.json').read_text()))
             self.assertEqual(set(learning['classification']),{r['id'] for r in source['recipes']})
@@ -29,7 +32,8 @@ class AngularDataTests(unittest.TestCase):
             photo_data=json.loads((ROOT/'content/recipe-photos.json').read_text())
             self.assertEqual(set(photo_data['recipes']),{r['id'] for r in source['recipes']})
             for r in source['recipes']:
-                expected={str(e['step']):[photo_data['assets'][id] for id in e['photos']] for e in photo_data['recipes'][r['id']] if e['photos']}
+                fields={'src','caption','kind','width','height'}
+                expected={str(e['step']):[{k:v for k,v in photo_data['assets'][id].items() if k in fields} for id in e['photos']] for e in photo_data['recipes'][r['id']] if e['photos']}
                 self.assertEqual(json.loads((dest/'recipe-photos'/(r['id']+'.json')).read_text()),expected)
             self.assertTrue(all('media' not in g for gs in learning['guides'].values() for g in gs))
             self.assertFalse({'curatedQueue','releaseHistory','curationPolicy'} & set(data))
