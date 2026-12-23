@@ -1,0 +1,9 @@
+{{instruction()}}
+@if(guide();as g){
+  <aside class="step-guide" aria-label="Guia da etapa">
+    @if(g.media;as m){<dantas-media-viewer [media]="m"/>}
+    <p><strong>Ponto esperado:</strong> {{g.point}}</p>
+    <p><strong>Erro comum:</strong> {{g.mistake}}</p>
+    <p><strong>Como corrigir:</strong> {{g.correction}}</p>
+  </aside>
+}

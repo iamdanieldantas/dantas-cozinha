@@ -85,3 +85,30 @@ ToastService have separate lifecycles from persisted personal state.
 The global CSS and old static frontend stay in `assets/` for visual compatibility
 and rollback. No redesign, backend, new runtime dependency or budget increase
 is part of this refactor.
+
+## Catalog taxonomy and guided preparation
+
+`content/recipe-learning.json` is the canonical Angular-only taxonomy and
+optional step annotations. The build validates recipe IDs, subcategories,
+lesson IDs, step numbers, media paths, rights and media size. It generates a
+separate public domain so the old static frontend and its transfer budget are
+unchanged. Every new recipe must be classified; guide entries are optional.
+Original recipe ingredients, steps, source and test status remain untouched.
+The step guide is additive, not a substitute for the original steps.
+
+RecipeFilters composes the dropdowns and pure recipe filter logic; the shared
+SearchableSelect implements a searchable disclosure with keyboard movement,
+Portuguese collation and accent-insensitive matching. MediaViewer loads local
+illustrations lazily and videos only on demand, with textual descriptions and
+credits. Media is not precached for offline mode. Recipe details link to
+existing School lesson IDs, not invented lesson titles. The first visual
+guides are schematic illustrations rather than photos of tested dishes.
+
+Recipe and school page pairs now have explicit per-feature lazy entry points to
+reduce chunk overhead while retaining standalone routes. Shared filter styles
+are in the Angular stylesheet; legacy-only modal/card selectors are omitted
+from the Angular stylesheet projection, not from the legacy source. Existing
+transfer limits remain unchanged. The WEBP and silent MP4 assets under
+`assets/recipe-guides/` are original editorial schematic illustrations created
+for this pilot; no third-party photographs or recordings are reproduced.
+The MP4 is not an elapsed-time simulation or evidence of a culinary test.

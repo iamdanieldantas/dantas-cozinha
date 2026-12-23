@@ -1,0 +1,23 @@
+dantas-searchable-select{display:block;position:relative;min-width:0}
+dantas-searchable-select>label{display:block;font-size:12px;font-weight:700;color:var(--forest);margin-bottom:5px}
+dantas-searchable-select button,dantas-searchable-select input{font:inherit}
+.select-trigger{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:44px;padding:9px 13px;text-align:left;color:var(--forest);background:var(--paper);border:1px solid #d8cdbd;border-radius:10px}
+.select-trigger span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.select-panel{position:absolute;z-index:15;top:100%;left:0;right:0;min-width:min(235px,100%);padding:9px;background:var(--paper);border:1px solid #d8cdbd;border-radius:10px;box-shadow:0 8px 22px #34281826}
+.select-panel input{width:100%;min-height:42px;padding:8px 10px;border:1px solid #d8cdbd;border-radius:7px;background:#fff;color:var(--forest)}
+.select-options{max-height:240px;overflow:auto;margin-top:6px}
+.select-options button{display:flex;justify-content:space-between;gap:5px;width:100%;min-height:40px;padding:8px;text-align:left;border:0;border-radius:6px;background:transparent;color:var(--forest)}
+.select-options button:hover,.select-options button[aria-pressed=true]{background:#e7ecdf}
+.select-options button[aria-pressed=true]::after{content:"✓"}.select-options p{font-size:12px;color:var(--muted);padding:6px}
+.recipe-filter-panel{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+.recipe-filter-panel .search-box{min-width:0}
+.advanced-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;align-items:end}
+.advanced-filters label{display:block;font-size:12px;font-weight:700;color:var(--forest);margin-bottom:5px}
+.advanced-filters select{width:100%;min-height:44px;border:1px solid #d8cdbd;border-radius:10px;background:var(--paper);padding:9px;color:var(--forest)}
+.text-button{align-self:flex-end}
+@media(max-width:440px){.advanced-filters{grid-template-columns:1fr 1fr;gap:8px}.advanced-filters dantas-searchable-select:first-child{grid-column:1/-1}.advanced-filters select{font-size:13px}}
+.step-media{margin:12px 0;max-width:100%}
+.step-media img,.step-media video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#f2e8db;border-radius:10px}
+.step-media figcaption,.step-media p{font-size:12px;line-height:1.5;color:var(--muted);margin:5px 0}
+.step-guide{margin:12px 0 0;padding:12px;background:#f1eee2;border-left:3px solid #aa5335;border-radius:8px}
+.step-guide p{margin:5px 0;color:var(--forest);font-size:13px;line-height:1.5}

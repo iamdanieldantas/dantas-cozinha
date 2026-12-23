@@ -28,7 +28,7 @@ export class Home {
     );
   });
   category(name: string) {
-    this.preferences.filter.set(name);
+    this.preferences.selectCategory(name);
     void this.router.navigateByUrl('/receitas');
   }
 }

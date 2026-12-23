@@ -16,7 +16,8 @@
             "outputPath": "dist",
             "baseHref": "./",
             "styles": [
-              "public/assets/styles.css"
+              "public/assets/styles.css",
+              "src/recipe-learning.css"
             ],
             "assets": [
               {

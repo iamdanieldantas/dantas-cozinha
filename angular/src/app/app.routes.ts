@@ -1,11 +1,13 @@
 import { inject } from '@angular/core';
 import { Routes } from '@angular/router';
+import { RecipeLearning } from '@features/recipes/data-access/recipe-learning.service';
 import { RecipeCatalog } from '@features/recipes/data-access/recipe-catalog.service';
 import { SchoolCatalog } from '@features/school/data-access/school-catalog.service';
 import { DiscoveryCatalog } from '@features/discovery/data-access/discovery-catalog.service';
 import { CurationCatalog } from '@features/discovery/data-access/curation-catalog.service';
 
 const recipes = () => inject(RecipeCatalog).load();
+const recipeLearning = () => inject(RecipeLearning).load();
 const school = () => inject(SchoolCatalog).load();
 const discovery = () => inject(DiscoveryCatalog).load();
 const curation = () => inject(CurationCatalog).load();
@@ -23,18 +25,18 @@ export const routes: Routes = [
     path: 'receitas',
     title: 'Receitas • Dantas Cozinha',
     loadComponent: () =>
-      import('@features/recipes/pages/recipe-list/recipe-list.page').then(
+      import('@features/recipes/recipe-pages').then(
         (m) => m.Recipes,
       ),
-    resolve: { recipes, curation },
+    resolve: { recipes, curation, recipeLearning, school },
   },
   {
     path: 'receita/:id',
     loadComponent: () =>
-      import('@features/recipes/pages/recipe-detail/recipe-detail.page').then(
+      import('@features/recipes/recipe-pages').then(
         (m) => m.RecipeDetail,
       ),
-    resolve: { recipes },
+    resolve: { recipes, recipeLearning, school },
   },
   {
     path: 'buscar',
@@ -47,7 +49,7 @@ export const routes: Routes = [
     path: 'tecnicas',
     title: 'Escola de Gastronomia • Dantas Cozinha',
     loadComponent: () =>
-      import('@features/school/pages/school-library/school-library.page').then(
+      import('@features/school/school-pages').then(
         (m) => m.School,
       ),
     resolve: { school },
@@ -56,7 +58,7 @@ export const routes: Routes = [
     path: 'tecnicas/todas',
     title: 'Escola de Gastronomia • Dantas Cozinha',
     loadComponent: () =>
-      import('@features/school/pages/school-library/school-library.page').then(
+      import('@features/school/school-pages').then(
         (m) => m.School,
       ),
     resolve: { school },
@@ -65,7 +67,7 @@ export const routes: Routes = [
     path: 'tecnicas/modulo/:category',
     title: 'Escola de Gastronomia • Dantas Cozinha',
     loadComponent: () =>
-      import('@features/school/pages/school-library/school-library.page').then(
+      import('@features/school/school-pages').then(
         (m) => m.School,
       ),
     resolve: { school },
@@ -73,7 +75,7 @@ export const routes: Routes = [
   {
     path: 'aula/:id',
     loadComponent: () =>
-      import('@features/school/pages/lesson/lesson.page').then(
+      import('@features/school/school-pages').then(
         (m) => m.LessonPage,
       ),
     resolve: { school },

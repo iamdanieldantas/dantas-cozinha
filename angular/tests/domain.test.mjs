@@ -67,3 +67,15 @@ test('Brazilian search and display helpers remain deterministic', () => {
   assert.equal(quantity(1.25), '1,25');
   assert.equal(formatDate('2026-12-19'), '19/12/2026');
 });
+
+import { defaultFilters, matchRecipe } from '../src/app/features/recipes/domain/recipe-filters.ts';
+test('recipe filters combine category, subcategory, difficulty, time, ingredient, technique and query',()=>{
+  const recipe={id:'r', title:'Torta de limão',description:'Cremosa',category:'sobremesa',difficulty:'Médio',minutes:60,ingredients:[{name:'Limão'}]};
+  const classification={category:'sobremesa',subcategory:'Tortas',lessons:['tec-1']};
+  const filters={...defaultFilters(),category:'sobremesa',subcategory:'Tortas',difficulty:'intermediario',time:'60',ingredient:'LIMAO',technique:'tec-1',query:'limao'};
+  assert.equal(matchRecipe(recipe,classification,filters,false),true);
+  for(const [key,value] of Object.entries({category:'principal',subcategory:'Bolos',difficulty:'facil',time:'30',ingredient:'laranja',technique:'other',query:'chocolate'}))
+    assert.equal(matchRecipe(recipe,classification,{...filters,[key]:value},true),false,key);
+  assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),category:'favoritas'},false),false);
+  assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),category:'favoritas'},true),true);
+});

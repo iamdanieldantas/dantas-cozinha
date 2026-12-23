@@ -1,0 +1,473 @@
+{
+  "categories": [
+    {
+      "id": "entrada",
+      "label": "Entradas",
+      "subcategories": [
+        "Entradas frias",
+        "Entradas quentes",
+        "Pães e bruschettas",
+        "Saladas",
+        "Sopas e cremes"
+      ]
+    },
+    {
+      "id": "principal",
+      "label": "Pratos principais",
+      "subcategories": [
+        "Aves",
+        "Carnes bovinas",
+        "Peixes e frutos do mar",
+        "Massas",
+        "Risotos",
+        "Vegetarianos",
+        "Tortas e salgados",
+        "Sanduíches"
+      ]
+    },
+    {
+      "id": "acompanhamento",
+      "label": "Acompanhamentos",
+      "subcategories": [
+        "Arroz e grãos",
+        "Batatas",
+        "Legumes",
+        "Purês"
+      ]
+    },
+    {
+      "id": "sobremesa",
+      "label": "Sobremesas",
+      "subcategories": [
+        "Bolos",
+        "Brownies",
+        "Tortas",
+        "Cookies e biscoitos",
+        "Cremes e mousses",
+        "Pudins",
+        "Sobremesas geladas",
+        "Doces"
+      ]
+    },
+    {
+      "id": "base",
+      "label": "Preparações básicas",
+      "subcategories": [
+        "Molhos",
+        "Caldos e fundos",
+        "Massas básicas",
+        "Recheios",
+        "Coberturas"
+      ]
+    }
+  ],
+  "classification": {
+    "aula-cantinho-gnocchi-mandioquinha": {
+      "category": "principal",
+      "subcategory": "Massas",
+      "lessons": [
+        "escola-metodos-coccao",
+        "tec-3"
+      ]
+    },
+    "aula-cantinho-tiramisu-taca": {
+      "category": "sobremesa",
+      "subcategory": "Sobremesas geladas",
+      "lessons": [
+        "tec-1"
+      ]
+    },
+    "selecao-2026-11-02-nhoque-de-batata": {
+      "category": "principal",
+      "subcategory": "Massas",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-bruschetta-de-tomate": {
+      "category": "entrada",
+      "subcategory": "Pães e bruschettas",
+      "lessons": [
+        "tec-2"
+      ]
+    },
+    "curadoria-salada-caprese-classica": {
+      "category": "entrada",
+      "subcategory": "Saladas",
+      "lessons": [
+        "tec-1"
+      ]
+    },
+    "curadoria-guacamole": {
+      "category": "entrada",
+      "subcategory": "Entradas frias",
+      "lessons": [
+        "escola-facas-cortes",
+        "tec-4"
+      ]
+    },
+    "curadoria-salada-de-grao-de-bico-com-frango-no-pote": {
+      "category": "entrada",
+      "subcategory": "Saladas",
+      "lessons": [
+        "tec-7",
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-lasanha-a-bolonhesa": {
+      "category": "principal",
+      "subcategory": "Massas",
+      "lessons": [
+        "escola-roux-consistencia",
+        "escola-molhos-mae"
+      ]
+    },
+    "curadoria-estrogonofe-de-frango": {
+      "category": "principal",
+      "subcategory": "Aves",
+      "lessons": [
+        "tec-7",
+        "tec-2"
+      ]
+    },
+    "curadoria-risoto-de-funghi": {
+      "category": "principal",
+      "subcategory": "Risotos",
+      "lessons": [
+        "escola-fundos-caldos",
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-escondidinho-de-mandioca-com-carne-seca": {
+      "category": "principal",
+      "subcategory": "Carnes bovinas",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-torta-de-frango-classica": {
+      "category": "principal",
+      "subcategory": "Tortas e salgados",
+      "lessons": [
+        "tec-7"
+      ]
+    },
+    "curadoria-panqueca-de-carne-com-molho-branco": {
+      "category": "principal",
+      "subcategory": "Massas",
+      "lessons": [
+        "escola-roux-consistencia"
+      ]
+    },
+    "curadoria-bolo-de-cenoura-com-cobertura-de-chocolate": {
+      "category": "sobremesa",
+      "subcategory": "Bolos",
+      "lessons": [
+        "tec-5"
+      ]
+    },
+    "curadoria-brownie": {
+      "category": "sobremesa",
+      "subcategory": "Brownies",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-brigadeiro": {
+      "category": "sobremesa",
+      "subcategory": "Doces",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-pudim-de-leite": {
+      "category": "sobremesa",
+      "subcategory": "Pudins",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-bolo-classico-de-chocolate": {
+      "category": "sobremesa",
+      "subcategory": "Bolos",
+      "lessons": [
+        "tec-5"
+      ]
+    },
+    "curadoria-cookie-com-gotas-de-chocolate": {
+      "category": "sobremesa",
+      "subcategory": "Cookies e biscoitos",
+      "lessons": [
+        "tec-5",
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-cookie-brownie": {
+      "category": "sobremesa",
+      "subcategory": "Cookies e biscoitos",
+      "lessons": [
+        "tec-5"
+      ]
+    },
+    "curadoria-pao-de-queijo": {
+      "category": "entrada",
+      "subcategory": "Pães e bruschettas",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-mac-and-cheese": {
+      "category": "principal",
+      "subcategory": "Massas",
+      "lessons": [
+        "escola-roux-consistencia"
+      ]
+    },
+    "curadoria-macarrao-molho-tomate-pressao": {
+      "category": "principal",
+      "subcategory": "Massas",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-brownie-chocolate-queijo-flavio-federico": {
+      "category": "sobremesa",
+      "subcategory": "Brownies",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "curadoria-bolo-de-fuba": {
+      "category": "sobremesa",
+      "subcategory": "Bolos",
+      "lessons": [
+        "tec-5"
+      ]
+    },
+    "aula-cantinho-mini-burger": {
+      "category": "principal",
+      "subcategory": "Sanduíches",
+      "lessons": [
+        "tec-2"
+      ]
+    },
+    "aula-cantinho-prime-rib": {
+      "category": "principal",
+      "subcategory": "Carnes bovinas",
+      "lessons": [
+        "tec-2",
+        "escola-metodos-coccao"
+      ]
+    },
+    "aula-cantinho-cookie-skillet": {
+      "category": "sobremesa",
+      "subcategory": "Cookies e biscoitos",
+      "lessons": [
+        "tec-5",
+        "escola-metodos-coccao"
+      ]
+    },
+    "adaptacao-brownie-forma-20x30": {
+      "category": "sobremesa",
+      "subcategory": "Brownies",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "selecao-2026-11-02-empanadas-de-carne": {
+      "category": "principal",
+      "subcategory": "Tortas e salgados",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "selecao-2026-11-02-focaccia-sem-sova": {
+      "category": "entrada",
+      "subcategory": "Pães e bruschettas",
+      "lessons": [
+        "tec-1"
+      ]
+    },
+    "selecao-2026-11-09-risoto-cogumelos-salsinha": {
+      "category": "principal",
+      "subcategory": "Risotos",
+      "lessons": [
+        "escola-fundos-caldos",
+        "escola-metodos-coccao"
+      ]
+    },
+    "selecao-2026-11-09-bolo-cenoura-especiarias": {
+      "category": "sobremesa",
+      "subcategory": "Bolos",
+      "lessons": [
+        "tec-5"
+      ]
+    },
+    "torta-basca-cremosa": {
+      "category": "sobremesa",
+      "subcategory": "Tortas",
+      "lessons": [
+        "escola-metodos-coccao"
+      ]
+    },
+    "torta-limao-merengue": {
+      "category": "sobremesa",
+      "subcategory": "Tortas",
+      "lessons": [
+        "escola-metodos-coccao",
+        "escola-utensilios-funcoes"
+      ]
+    }
+  },
+  "guides": {
+    "curadoria-cookie-com-gotas-de-chocolate": [
+      {
+        "step": 1,
+        "point": "Creme uniforme, sem grandes pedaços de manteiga.",
+        "mistake": "Manteiga derretida em vez de macia.",
+        "correction": "Use manteiga macia, conforme a etapa; misture até uniformizar.",
+        "media": {
+          "type": "image",
+          "src": "assets/recipe-guides/cookie-mistura.webp",
+          "alt": "Tigela com creme claro e homogêneo de manteiga e açúcares.",
+          "credit": "Ilustração editorial original Dantas Cozinha",
+          "rights": "Arte original criada para o portal; não é fotografia de teste."
+        }
+      },
+      {
+        "step": 3,
+        "point": "Massa sem farinha solta, com chocolate distribuído.",
+        "mistake": "Continuar mexendo depois de incorporar a farinha.",
+        "correction": "Pare assim que dissolver os pontos secos."
+      },
+      {
+        "step": 5,
+        "point": "Porções separadas, sem achatar demais.",
+        "mistake": "Porções muito próximas na assadeira.",
+        "correction": "Redistribua as porções com espaço entre elas.",
+        "media": {
+          "type": "image",
+          "src": "assets/recipe-guides/cookie-modelagem.webp",
+          "alt": "Porções arredondadas de massa com gotas de chocolate, espaçadas em uma assadeira.",
+          "credit": "Ilustração editorial original Dantas Cozinha",
+          "rights": "Arte original criada para o portal; não é fotografia de teste."
+        }
+      },
+      {
+        "step": 6,
+        "point": "Bordas douradas e centro ainda macio. A aparência não confirma sozinha a cocção interna.",
+        "mistake": "Esperar o centro ficar totalmente rígido no forno.",
+        "correction": "Acompanhe o tempo e o ponto da receita; o centro firma durante o repouso.",
+        "media": {
+          "type": "video",
+          "src": "assets/recipe-guides/cookie-coccao.mp4",
+          "alt": "Comparação animada do formato do cookie antes e após assar.",
+          "credit": "Animação editorial original Dantas Cozinha",
+          "rights": "Arte original criada para o portal; demonstração esquemática.",
+          "transcript": "Antes de assar: porção arredondada. Após assar: bordas douradas e centro macio. Deixe repousar conforme a receita; aparência isolada não confirma cocção interna."
+        }
+      },
+      {
+        "step": 7,
+        "point": "Cookie mais firme após o repouso.",
+        "mistake": "Mover assim que sai do forno.",
+        "correction": "Respeite o repouso na assadeira indicado na receita."
+      }
+    ],
+    "torta-limao-merengue": [
+      {
+        "step": 1,
+        "point": "Massa uniforme, sem sova depois de juntar a farinha.",
+        "mistake": "Trabalhar a massa como pão.",
+        "correction": "Misture apenas até incorporar a farinha."
+      },
+      {
+        "step": 3,
+        "point": "Base levemente dourada após retirar os pesos.",
+        "mistake": "Retirar a massa antes de dourar levemente.",
+        "correction": "Siga as duas fases de pré-assamento já indicadas."
+      },
+      {
+        "step": 5,
+        "point": "Bordas firmes; centro pode oscilar levemente. Confirme a temperatura indicada na receita.",
+        "mistake": "Avaliar apenas pela cor.",
+        "correction": "Use termômetro no centro e siga os critérios da etapa."
+      },
+      {
+        "step": 8,
+        "point": "Picos firmes e brilhantes, tigela resfriada.",
+        "mistake": "Parar antes de formar picos firmes.",
+        "correction": "Continue batendo conforme a etapa.",
+        "media": {
+          "type": "image",
+          "src": "assets/recipe-guides/merengue-pico.webp",
+          "alt": "Esquema de merengue com pico firme que mantém sua forma.",
+          "credit": "Ilustração editorial original Dantas Cozinha",
+          "rights": "Arte original criada para o portal; não é fotografia de teste."
+        }
+      }
+    ],
+    "curadoria-brownie": [
+      {
+        "step": 4,
+        "point": "Massa uniforme sem grumos secos.",
+        "mistake": "Misturar a farinha além do necessário.",
+        "correction": "Pare assim que os grumos secos desaparecerem."
+      },
+      {
+        "step": 6,
+        "point": "Bordas firmes e centro levemente úmido, após o tempo de forno indicado.",
+        "mistake": "Cortar ainda quente.",
+        "correction": "Deixe esfriar antes de cortar."
+      }
+    ],
+    "torta-basca-cremosa": [
+      {
+        "step": 2,
+        "point": "Creme liso de cream cheese e açúcar.",
+        "mistake": "Deixar pedaços grandes de cream cheese.",
+        "correction": "Misture até obter creme uniforme."
+      },
+      {
+        "step": 8,
+        "point": "Superfície bem dourada e centro que oscila ligeiramente.",
+        "mistake": "Decidir apenas pela cor da superfície.",
+        "correction": "Acompanhe os critérios e tempo da receita; deixe esfriar e refrigere conforme as etapas seguintes."
+      }
+    ],
+    "curadoria-bolo-de-cenoura-com-cobertura-de-chocolate": [
+      {
+        "step": 5,
+        "point": "Palito sem massa crua no centro.",
+        "mistake": "Confiar apenas no temporizador.",
+        "correction": "Faça o teste do palito previsto na receita."
+      },
+      {
+        "step": 6,
+        "point": "Ganache lisa.",
+        "mistake": "Deixar chocolate não incorporado.",
+        "correction": "Misture o chocolate derretido e creme de leite até ficar uniforme."
+      }
+    ],
+    "curadoria-estrogonofe-de-frango": [
+      {
+        "step": 2,
+        "point": "Frango dourado em pequenas levas.",
+        "mistake": "Amontoar os pedaços.",
+        "correction": "Doure em levas, conforme a etapa."
+      },
+      {
+        "step": 4,
+        "point": "Centro atinge a temperatura especificada na receita.",
+        "mistake": "Confiar apenas no douramento externo.",
+        "correction": "Verifique a temperatura no centro, conforme a etapa."
+      },
+      {
+        "step": 5,
+        "point": "Molho uniforme, sem fervura forte.",
+        "mistake": "Ferver intensamente o creme.",
+        "correction": "Abaixe o fogo antes de incorporar o creme de leite."
+      }
+    ]
+  }
+}
