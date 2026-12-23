@@ -79,3 +79,14 @@ test('recipe filters combine category, subcategory, difficulty, time and accent-
   assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),category:'favoritas'},false),false);
   assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),category:'favoritas'},true),true);
 });
+
+test('editorial categories allow supplemental classifications without duplicate cards', () => {
+  const recipe={id:'g',title:'Guacamole',description:'Entrada',category:'entrada',difficulty:'Fácil',minutes:15,ingredients:[{name:'Abacate'}]};
+  const classification={category:'entrada',subcategory:'Molhos',additionalSubcategories:['Acompanhamentos','Vegetarianos'],lessons:[]};
+  for (const subcategory of ['Molhos','Acompanhamentos','Vegetarianos']) {
+    assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),category:'entrada',subcategory},false),true);
+  }
+  assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),category:'principal',subcategory:'Vegetarianos'},false),false);
+  assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),query:'vegetarianos'},false),true);
+  assert.equal(matchRecipe(recipe,classification,{...defaultFilters(),subcategory:'Pães'},false),false);
+});

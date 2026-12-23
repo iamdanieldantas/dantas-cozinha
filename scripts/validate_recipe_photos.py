@@ -15,6 +15,7 @@ def load_photos(source):
         assert 'creativecommons.org/licenses/by' not in license_url, f"{recipe['id']}: capa exige atribuição"
         assert host in ('images.pexels.com','images.unsplash.com') or license_url.startswith('https://creativecommons.org/publicdomain/'), f"{recipe['id']}: licença da capa deve permitir uso sem atribuição"
     assets=data['assets']
+    assert len({photo['src'] for photo in assets.values()})==len(assets), 'Duplicate image paths'
     for id,photo in assets.items():
         assert re.fullmatch(r'assets/recipe-photos/[a-z0-9]+\.webp', photo['src']), id
         f=ROOT/photo['src']
@@ -45,7 +46,8 @@ def load_photos(source):
             assert e['target'].strip(),id
             assert len(ids)==len(set(ids)) and set(ids)<=set(assets) and not (recipe_assets&set(ids)),id
             steps.add(step); recipe_assets.update(ids)
-        assert len(recipe_assets)>=2, f'{id}: mínimo de duas imagens de preparo distintas'
+        assert len(recipe_assets)>=4, f'{id}: mínimo de quatro imagens de preparo distintas'
+        assert any(e['step']==len(recipes[id]['steps']) and e['photos'] for e in entries), f'{id}: imagem do resultado final obrigatória na última etapa'
         used.update(recipe_assets)
         assert sum((ROOT/assets[x]['src']).stat().st_size for x in recipe_assets)<=500_000,id
     assert used==set(assets),'Unused photo asset'

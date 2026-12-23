@@ -1,5 +1,8 @@
 export interface Category { id: string; label: string; subcategories: string[] }
-export interface Classification { category: string; subcategory: string; lessons: string[] }
+export interface Classification { category: string; subcategory: string; additionalSubcategories?: string[]; lessons: string[] }
+export const subcategoriesOf = (classification?: Classification): string[] =>
+  classification ? [classification.subcategory, ...(classification.additionalSubcategories ?? [])] : [];
+
 export interface StepMedia { type: 'image' | 'video'; src: string; alt: string; credit: string; rights: string; transcript?: string }
 export interface StepGuide { step: number; point: string; mistake: string; correction: string; media?: StepMedia }
 export interface LearningData {

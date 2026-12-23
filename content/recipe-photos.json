@@ -720,18 +720,6 @@
       "width": 480,
       "height": 640
     },
-    "FIN15611223": {
-      "src": "assets/recipe-photos/stock15611223.webp",
-      "caption": "Nhoques com molho de cogumelos; referência de apresentação, não comprova ingredientes da aula",
-      "kind": "photo",
-      "author": "Nadin Sh",
-      "license": "Pexels",
-      "url": "https://www.pexels.com/photo/soup-in-bowl-on-table-15611223/",
-      "licenseUrl": "https://www.pexels.com/license/",
-      "stockId": 15611223,
-      "width": 480,
-      "height": 640
-    },
     "FIN35135510": {
       "src": "assets/recipe-photos/stock35135510.webp",
       "caption": "Tiramisù pronto em taças com cacau",
@@ -828,18 +816,6 @@
       "width": 720,
       "height": 480
     },
-    "FIN12041931": {
-      "src": "assets/recipe-photos/stock12041931.webp",
-      "caption": "Nhoque pronto com tomate, queijo e manjericão; referência de apresentação com muçarela em vez de burrata",
-      "kind": "photo",
-      "author": "Max Griss",
-      "license": "Pexels",
-      "url": "https://www.pexels.com/photo/food-on-dish-12041931/",
-      "licenseUrl": "https://www.pexels.com/license/",
-      "stockId": 12041931,
-      "width": 480,
-      "height": 600
-    },
     "FIN28446390": {
       "src": "assets/recipe-photos/stock28446390.webp",
       "caption": "Panquecas servidas com molho branco e parmesão; referência de apresentação, recheio não visível",
@@ -851,6 +827,254 @@
       "stockId": 28446390,
       "width": 480,
       "height": 720
+    },
+    "NOV2311": {
+      "caption": "Alho esfregado sobre o pão dourado e ainda quente",
+      "src": "assets/recipe-photos/nov2311.webp",
+      "width": 414,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2312": {
+      "caption": "Caprese recebendo um fio de azeite extravirgem",
+      "src": "assets/recipe-photos/nov2312.webp",
+      "width": 414,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2313": {
+      "caption": "Limão espremido sobre o guacamole de textura rústica",
+      "src": "assets/recipe-photos/nov2313.webp",
+      "width": 415,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2314": {
+      "caption": "Salada completa em camadas no pote e porção misturada pronta para comer",
+      "src": "assets/recipe-photos/nov2314.webp",
+      "width": 414,
+      "height": 411,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2315": {
+      "caption": "Funghi hidratado e líquido reservado para o caldo",
+      "src": "assets/recipe-photos/nov2315.webp",
+      "width": 414,
+      "height": 411,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2316": {
+      "caption": "Carne-seca no refratário sendo coberta com purê de mandioca",
+      "src": "assets/recipe-photos/nov2316.webp",
+      "width": 415,
+      "height": 411,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2317": {
+      "caption": "Massa de cenoura homogênea sendo colocada na forma",
+      "src": "assets/recipe-photos/nov2317.webp",
+      "width": 414,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2318": {
+      "caption": "Leite condensado, chocolate em pó e manteiga na panela, antes do fogo",
+      "src": "assets/recipe-photos/nov2318.webp",
+      "width": 414,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2319": {
+      "caption": "Massa de brigadeiro esfriando com filme em contato",
+      "src": "assets/recipe-photos/nov2319.webp",
+      "width": 415,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2321": {
+      "caption": "Mistura de ovos, leite e leite condensado homogeneizada delicadamente",
+      "src": "assets/recipe-photos/nov2321.webp",
+      "width": 414,
+      "height": 400,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2322": {
+      "caption": "Creme do pudim sendo despejado na forma caramelizada",
+      "src": "assets/recipe-photos/nov2322.webp",
+      "width": 414,
+      "height": 400,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2323": {
+      "caption": "Farinha e cacau sendo peneirados sobre a mistura do bolo",
+      "src": "assets/recipe-photos/nov2323.webp",
+      "width": 415,
+      "height": 400,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2324": {
+      "caption": "Cookie-brownie assado com superfície brilhante e craquelada, esfriando na assadeira",
+      "src": "assets/recipe-photos/nov2324.webp",
+      "width": 414,
+      "height": 414,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2325": {
+      "caption": "Polvilho escaldado com leite e óleo quentes",
+      "src": "assets/recipe-photos/nov2325.webp",
+      "width": 414,
+      "height": 414,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2326": {
+      "caption": "Massa de pão de queijo com queijo ralado, pegajosa e moldável",
+      "src": "assets/recipe-photos/nov2326.webp",
+      "width": 415,
+      "height": 414,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2327": {
+      "caption": "Alho refogado no azeite na panela destampada",
+      "src": "assets/recipe-photos/nov2327.webp",
+      "width": 414,
+      "height": 415,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2328": {
+      "caption": "Fusilli cozido no molho após a saída completa da pressão e a abertura segura da panela",
+      "src": "assets/recipe-photos/nov2328.webp",
+      "width": 414,
+      "height": 415,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2329": {
+      "caption": "Brownie de chocolate e queijo marmorizado, assado e cortado",
+      "src": "assets/recipe-photos/nov2329.webp",
+      "width": 415,
+      "height": 415,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2331": {
+      "caption": "Massa de fubá sendo colocada na forma com furo central",
+      "src": "assets/recipe-photos/nov2331.webp",
+      "width": 414,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2332": {
+      "caption": "Mini pães de hambúrguer tostados na chapa",
+      "src": "assets/recipe-photos/nov2332.webp",
+      "width": 415,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2333": {
+      "caption": "Prime rib descansado e fatiado contra as fibras",
+      "src": "assets/recipe-photos/nov2333.webp",
+      "width": 415,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2334": {
+      "caption": "Prime rib servido com salada de batatas e cebolas assadas",
+      "src": "assets/recipe-photos/nov2334.webp",
+      "width": 414,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2335": {
+      "caption": "Cookie de frigideira pronto com sorvete de creme e caramelo salgado",
+      "src": "assets/recipe-photos/nov2335.webp",
+      "width": 415,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2336": {
+      "caption": "Chocolate picado sendo incorporado à massa de brownie",
+      "src": "assets/recipe-photos/nov2336.webp",
+      "width": 415,
+      "height": 409,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2337": {
+      "caption": "Massa de carrot cake com cenoura ralada e nozes na forma de bolo inglês",
+      "src": "assets/recipe-photos/nov2337.webp",
+      "width": 414,
+      "height": 410,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2338": {
+      "caption": "Torta basca recém-assada, com superfície fortemente caramelizada",
+      "src": "assets/recipe-photos/nov2338.webp",
+      "width": 415,
+      "height": 410,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2339": {
+      "caption": "Massa de brownie marmorizada com creme de queijo, antes de assar",
+      "src": "assets/recipe-photos/nov2339.webp",
+      "width": 415,
+      "height": 410,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2341": {
+      "caption": "Nhoque de mandioquinha dourado com cogumelos, creme de parmesão, avelãs tostadas e tomilho",
+      "src": "assets/recipe-photos/nov2341.webp",
+      "width": 621,
+      "height": 621,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2342": {
+      "caption": "Nhoque clássico servido com pomodoro, burrata aberta e manjericão",
+      "src": "assets/recipe-photos/nov2342.webp",
+      "width": 621,
+      "height": 621,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2343": {
+      "caption": "Panquecas de carne gratinadas com molho branco e parmesão, mostrando o recheio",
+      "src": "assets/recipe-photos/nov2343.webp",
+      "width": 621,
+      "height": 621,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
+    },
+    "NOV2344": {
+      "caption": "Carrot cake de especiarias e nozes fatiado, com cobertura de iogurte e nozes",
+      "src": "assets/recipe-photos/nov2344.webp",
+      "width": 621,
+      "height": 621,
+      "kind": "generated",
+      "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida para a etapa indicada."
     }
   },
   "recipes": {
@@ -883,9 +1107,9 @@
       },
       {
         "step": 7,
-        "target": "Resultado final pronto para servir",
+        "target": "Nhoque de mandioquinha dourado com cogumelos, creme de parmesão, avelãs tostadas e tomilho",
         "photos": [
-          "FIN15611223"
+          "NOV2341"
         ]
       }
     ],
@@ -957,9 +1181,9 @@
       },
       {
         "step": 7,
-        "target": "Resultado final pronto para servir",
+        "target": "Nhoque clássico servido com pomodoro, burrata aberta e manjericão",
         "photos": [
-          "FIN12041931"
+          "NOV2342"
         ]
       }
     ],
@@ -980,8 +1204,10 @@
       },
       {
         "step": 3,
-        "target": "Esfregar alho no pão quente",
-        "photos": []
+        "target": "Alho esfregado sobre o pão dourado e ainda quente",
+        "photos": [
+          "NOV2311"
+        ]
       },
       {
         "step": 4,
@@ -1012,6 +1238,13 @@
         ]
       },
       {
+        "step": 4,
+        "target": "Caprese recebendo um fio de azeite extravirgem",
+        "photos": [
+          "NOV2312"
+        ]
+      },
+      {
         "step": 5,
         "target": "Resultado final pronto para servir",
         "photos": [
@@ -1036,8 +1269,10 @@
       },
       {
         "step": 4,
-        "target": "Misturar e ajustar acidez",
-        "photos": []
+        "target": "Limão espremido sobre o guacamole de textura rústica",
+        "photos": [
+          "NOV2313"
+        ]
       },
       {
         "step": 5,
@@ -1073,6 +1308,13 @@
         "step": 5,
         "target": "Folhas secas na parte superior",
         "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Salada completa em camadas no pote e porção misturada pronta para comer",
+        "photos": [
+          "NOV2314"
+        ]
       }
     ],
     "curadoria-lasanha-a-bolonhesa": [
@@ -1152,8 +1394,10 @@
     "curadoria-risoto-de-funghi": [
       {
         "step": 1,
-        "target": "Funghi hidratado e líquido coado",
-        "photos": []
+        "target": "Funghi hidratado e líquido reservado para o caldo",
+        "photos": [
+          "NOV2315"
+        ]
       },
       {
         "step": 3,
@@ -1209,8 +1453,10 @@
       },
       {
         "step": 6,
-        "target": "Camadas de carne e purê",
-        "photos": []
+        "target": "Carne-seca no refratário sendo coberta com purê de mandioca",
+        "photos": [
+          "NOV2316"
+        ]
       },
       {
         "step": 7,
@@ -1304,9 +1550,10 @@
       },
       {
         "step": 6,
-        "target": "Gratinar as panquecas",
+        "target": "Panquecas de carne gratinadas com molho branco e parmesão, mostrando o recheio",
         "photos": [
-          "FIN28446390"
+          "FIN28446390",
+          "NOV2343"
         ]
       }
     ],
@@ -1320,6 +1567,13 @@
         "step": 3,
         "target": "Incorporar farinha à mistura de cenoura",
         "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Massa de cenoura homogênea sendo colocada na forma",
+        "photos": [
+          "NOV2317"
+        ]
       },
       {
         "step": 5,
@@ -1382,8 +1636,10 @@
     "curadoria-brigadeiro": [
       {
         "step": 1,
-        "target": "Mistura dos ingredientes na panela ainda fora do fogo",
-        "photos": []
+        "target": "Leite condensado, chocolate em pó e manteiga na panela, antes do fogo",
+        "photos": [
+          "NOV2318"
+        ]
       },
       {
         "step": 2,
@@ -1395,6 +1651,13 @@
         "target": "Massa se soltando do fundo em bloco",
         "photos": [
           "IAB1"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Massa de brigadeiro esfriando com filme em contato",
+        "photos": [
+          "NOV2319"
         ]
       },
       {
@@ -1419,9 +1682,18 @@
         "photos": []
       },
       {
+        "step": 3,
+        "target": "Mistura de ovos, leite e leite condensado homogeneizada delicadamente",
+        "photos": [
+          "NOV2321"
+        ]
+      },
+      {
         "step": 4,
-        "target": "Mistura despejada na forma",
-        "photos": []
+        "target": "Creme do pudim sendo despejado na forma caramelizada",
+        "photos": [
+          "NOV2322"
+        ]
       },
       {
         "step": 5,
@@ -1444,8 +1716,10 @@
       },
       {
         "step": 3,
-        "target": "Mistura com farinha e cacau",
-        "photos": []
+        "target": "Farinha e cacau sendo peneirados sobre a mistura do bolo",
+        "photos": [
+          "NOV2323"
+        ]
       },
       {
         "step": 5,
@@ -1534,13 +1808,22 @@
         "step": 6,
         "target": "Superfície brilhante craquelada e bordas firmes",
         "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Cookie-brownie assado com superfície brilhante e craquelada, esfriando na assadeira",
+        "photos": [
+          "NOV2324"
+        ]
       }
     ],
     "curadoria-pao-de-queijo": [
       {
         "step": 3,
-        "target": "Escaldar o polvilho com líquido quente",
-        "photos": []
+        "target": "Polvilho escaldado com leite e óleo quentes",
+        "photos": [
+          "NOV2325"
+        ]
       },
       {
         "step": 4,
@@ -1549,8 +1832,10 @@
       },
       {
         "step": 5,
-        "target": "Massa pegajosa e moldável",
-        "photos": []
+        "target": "Massa de pão de queijo com queijo ralado, pegajosa e moldável",
+        "photos": [
+          "NOV2326"
+        ]
       },
       {
         "step": 6,
@@ -1609,8 +1894,10 @@
     "curadoria-macarrao-molho-tomate-pressao": [
       {
         "step": 2,
-        "target": "Alho refogando sem dourar demais",
-        "photos": []
+        "target": "Alho refogado no azeite na panela destampada",
+        "photos": [
+          "NOV2327"
+        ]
       },
       {
         "step": 3,
@@ -1621,8 +1908,10 @@
       },
       {
         "step": 5,
-        "target": "Resultado após liberação segura da pressão",
-        "photos": []
+        "target": "Fusilli cozido no molho após a saída completa da pressão e a abertura segura da panela",
+        "photos": [
+          "NOV2328"
+        ]
       },
       {
         "step": 6,
@@ -1660,13 +1949,17 @@
       },
       {
         "step": 6,
-        "target": "Marmorização com a faca",
-        "photos": []
+        "target": "Massa de brownie marmorizada com creme de queijo, antes de assar",
+        "photos": [
+          "NOV2339"
+        ]
       },
       {
         "step": 7,
-        "target": "Ponto assado da versão marmorizada",
-        "photos": []
+        "target": "Brownie de chocolate e queijo marmorizado, assado e cortado",
+        "photos": [
+          "NOV2329"
+        ]
       }
     ],
     "curadoria-bolo-de-fuba": [
@@ -1685,8 +1978,10 @@
       },
       {
         "step": 5,
-        "target": "Massa na forma de furo e bolo dourado",
-        "photos": []
+        "target": "Massa de fubá sendo colocada na forma com furo central",
+        "photos": [
+          "NOV2331"
+        ]
       },
       {
         "step": 6,
@@ -1713,8 +2008,10 @@
       },
       {
         "step": 4,
-        "target": "Pães dourando na chapa",
-        "photos": []
+        "target": "Mini pães de hambúrguer tostados na chapa",
+        "photos": [
+          "NOV2332"
+        ]
       },
       {
         "step": 5,
@@ -1739,8 +2036,10 @@
       },
       {
         "step": 4,
-        "target": "Fatiar contra as fibras",
-        "photos": []
+        "target": "Prime rib descansado e fatiado contra as fibras",
+        "photos": [
+          "NOV2333"
+        ]
       },
       {
         "step": 5,
@@ -1756,8 +2055,10 @@
       },
       {
         "step": 7,
-        "target": "Cebola assada",
-        "photos": []
+        "target": "Prime rib servido com salada de batatas e cebolas assadas",
+        "photos": [
+          "NOV2334"
+        ]
       }
     ],
     "aula-cantinho-cookie-skillet": [
@@ -1794,8 +2095,10 @@
       },
       {
         "step": 6,
-        "target": "Consistência cremosa do molho de caramelo",
-        "photos": []
+        "target": "Cookie de frigideira pronto com sorvete de creme e caramelo salgado",
+        "photos": [
+          "NOV2335"
+        ]
       }
     ],
     "adaptacao-brownie-forma-20x30": [
@@ -1818,8 +2121,10 @@
       },
       {
         "step": 5,
-        "target": "Chocolate picado incorporado",
-        "photos": []
+        "target": "Chocolate picado sendo incorporado à massa de brownie",
+        "photos": [
+          "NOV2336"
+        ]
       },
       {
         "step": 6,
@@ -1979,14 +2284,17 @@
       },
       {
         "step": 6,
-        "target": "Massa na forma e teste do palito",
-        "photos": []
+        "target": "Massa de carrot cake com cenoura ralada e nozes na forma de bolo inglês",
+        "photos": [
+          "NOV2337"
+        ]
       },
       {
         "step": 7,
-        "target": "Cobertura de iogurte drenado",
+        "target": "Carrot cake de especiarias e nozes fatiado, com cobertura de iogurte e nozes",
         "photos": [
-          "IAC6"
+          "IAC6",
+          "NOV2344"
         ]
       }
     ],
@@ -2017,8 +2325,10 @@
       },
       {
         "step": 8,
-        "target": "Topo bem dourado e centro com oscilação",
-        "photos": []
+        "target": "Torta basca recém-assada, com superfície fortemente caramelizada",
+        "photos": [
+          "NOV2338"
+        ]
       },
       {
         "step": 10,

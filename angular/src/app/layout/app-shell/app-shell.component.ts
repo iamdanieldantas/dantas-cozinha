@@ -1,6 +1,9 @@
 import { Component, DestroyRef, inject, signal } from '@angular/core';
 import {
+  NavigationStart,
   NavigationEnd,
+  NavigationCancel,
+  NavigationSkipped,
   NavigationError,
   Router,
   RouterOutlet,
@@ -23,15 +26,20 @@ export class AppShell {
   readonly notifications = inject(ToastService);
   readonly router = inject(Router);
   readonly menu = signal(false);
+  readonly loading = signal(false);
+  readonly ready = signal(false);
   constructor() {
     clearRetiredMetrics();
     this.site.load().catch(() => {});
     this.router.events
       .pipe(takeUntilDestroyed(inject(DestroyRef)))
       .subscribe((e) => {
+        if (e instanceof NavigationStart) this.loading.set(true);
+        if (e instanceof NavigationEnd || e instanceof NavigationCancel || e instanceof NavigationError || e instanceof NavigationSkipped) this.loading.set(false);
         if (e instanceof NavigationEnd) {
+          this.ready.set(true);
           this.menu.set(false);
-          window.scrollTo(0, 0);
+          window.scrollTo({top:0, behavior:'instant'});
         }
         if (e instanceof NavigationError)
           this.notifications.notify(

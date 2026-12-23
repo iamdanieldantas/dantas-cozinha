@@ -87,6 +87,27 @@ def run():
                 expect(page.locator("#recipe-filters .category-row")).to_have_count(3)
                 expect(page.locator("#category-sobremesa")).to_have_attribute("aria-expanded","false")
                 assert page.locator("#category-entrada").bounding_box()["y"] < page.locator("#category-principal").bounding_box()["y"] < page.locator("#category-sobremesa").bounding_box()["y"]
+                # Menu derives options from existing classification; no empty groups.
+                taxonomy=json.loads((ROOT/'content/recipe-learning.json').read_text())
+                for category in taxonomy['categories']:
+                    cid=category['id']
+                    trigger=page.locator(f'#category-{cid}')
+                    trigger.click()
+                    expected={label for item in taxonomy['classification'].values() if item['category']==cid for label in [item['subcategory'],*item.get('additionalSubcategories',[])]}
+                    options=page.locator(f'#category-{cid}-options .select-options button')
+                    expect(options).to_have_count(1+len(expected))
+                    assert set(options.all_text_contents()[1:])==expected,cid
+                    assert page.locator('#recipe-filters .select-trigger[aria-expanded="true"]').count()==1
+                    trigger.press('Escape')
+                    expect(trigger).to_be_focused()
+                    expect(page.locator(f'#category-{cid}-options')).to_have_attribute('inert','')
+                page.locator('#category-entrada').click()
+                page.get_by_role('searchbox',name='Pesquisar entrada').fill('paes')
+                expect(page.locator('#category-entrada-options button')).to_have_text('Pães')
+                page.locator('#category-entrada-options button').click()
+                bread={rid for rid,x in taxonomy['classification'].items() if x['category']=='entrada' and 'Pães' in [x['subcategory'],*x.get('additionalSubcategories',[])]}
+                expect(page.locator('#recipe-list .recipe-card')).to_have_count(len(bread))
+                page.locator('#clear-recipe-filters').click()
                 page.locator("#category-sobremesa").click()
                 search=page.get_by_role('searchbox',name='Pesquisar sobremesa')
                 expect(search).to_be_focused()
@@ -98,7 +119,7 @@ def run():
                 search.press('ArrowDown')
                 page.keyboard.press('Enter')
                 expect(page.locator('#category-sobremesa')).to_have_attribute('aria-expanded','false')
-                expect(page.locator('#category-sobremesa')).to_contain_text('Cookies e biscoitos')
+                expect(page.locator('#category-sobremesa')).to_contain_text('Cookies')
                 page.locator('.extra-filters summary').click()
                 page.locator('#difficulty-filter').select_option('facil')
                 expect(page.locator('[data-filter="sobremesa"]')).to_have_class(__import__('re').compile('selected'))
@@ -106,7 +127,7 @@ def run():
                 page.locator('#time-filter').select_option('30')
                 expect(page.locator('#difficulty-filter')).to_have_value('facil')
                 expect(page.locator('#time-filter')).to_have_value('30')
-                expect(page.locator('#category-sobremesa')).to_contain_text('Cookies e biscoitos')
+                expect(page.locator('#category-sobremesa')).to_contain_text('Cookies')
                 cookie=next(r for r in json.loads((ROOT/'content/recipes.json').read_text())['recipes'] if r['id']=='curadoria-cookie-com-gotas-de-chocolate')
                 expect(page.locator('#recipe-list .recipe-card')).to_have_count(1)
                 expect(page.locator('#recipe-list .recipe-card')).to_contain_text(cookie['title'])
@@ -118,7 +139,7 @@ def run():
                 expect(page.locator('.step-guide')).to_have_count(5)
                 manifest=json.loads((ROOT/'content/recipe-photos.json').read_text())
                 cookie_photos=[manifest['assets'][key] for entry in manifest['recipes'][cookie['id']] for key in entry['photos']]
-                assert len(cookie_photos)>=2
+                assert len(cookie_photos)>=4
                 expect(page.locator('.step-photo-list img')).to_have_count(len(cookie_photos))
                 expect(page.locator('.step-photo-list img').first).to_have_attribute('loading','lazy')
                 expect(page.locator('details.step-photo-list')).to_have_count(0)
@@ -157,7 +178,7 @@ def run():
                 # photos, without fixing the editorial photo count in the test.
                 caprese_id='curadoria-salada-caprese-classica'
                 caprese_photos=[manifest['assets'][key] for entry in manifest['recipes'][caprese_id] for key in entry['photos']]
-                assert len(caprese_photos)>=2
+                assert len(caprese_photos)>=4
                 page.goto(base+'#receita/'+caprese_id)
                 images=page.locator('.step-photo-list img')
                 expect(images).to_have_count(len(caprese_photos))
@@ -182,6 +203,23 @@ def run():
                 page.locator('#clear-recipe-filters').click()
                 # Mobile: dropdown remains inside viewport without horizontal overflow.
                 page.set_viewport_size({'width':390,'height':844})
+                # Mobile nav motion, accessibility and keyboard dismissal.
+                toggle=page.locator('#mobile-toggle')
+                toggle.click()
+                expect(toggle).to_have_attribute('aria-expanded','true')
+                expect(page.locator('#main-nav')).to_be_visible()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                page.locator('#main-nav [data-page="receitas"]').focus()
+                page.keyboard.press('Escape')
+                expect(toggle).to_have_attribute('aria-expanded','false')
+                expect(toggle).to_be_focused()
+                expect(page.locator('#main-nav')).to_be_hidden()
+                page.emulate_media(reduced_motion='reduce')
+                toggle.click()
+                assert page.locator('#main-nav').evaluate("(el) => getComputedStyle(el).transitionDuration")== '0s'
+                toggle.click()
+                assert page.locator('#recipe-list .recipe-card').first.evaluate("(el)=>getComputedStyle(el).animationName")=='none'
+                page.emulate_media(reduced_motion='no-preference')
                 page.locator('#category-sobremesa').click()
                 box=page.locator('#category-sobremesa-options').bounding_box()
                 assert box and box['x']>=0 and box['x']+box['width']<=391,box

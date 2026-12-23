@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import re
+import unicodedata
 
 ROOT=Path(__file__).resolve().parents[1]
 def load(source):
@@ -9,12 +10,21 @@ def load(source):
     recipes={r['id']:r for r in source['recipes']}
     lessons={t['id'] for t in source['techniques']}
     cats={c['id']:c for c in data['categories']}
-    assert len(cats)==len(data['categories']), 'Duplicate category'
+    assert list(cats)==['entrada','principal','sobremesa'] and len(cats)==len(data['categories']), 'Invalid category order'
+    def alphabetical(label):
+        return ''.join(char for char in unicodedata.normalize('NFD',label.casefold()) if not unicodedata.combining(char))
     for c in cats.values():
-        assert c['label'] and len(c['subcategories'])==len(set(c['subcategories'])), 'Invalid categories'
+        labels=c['subcategories']
+        assert c['label'] and labels and all(isinstance(x,str) and x.strip() for x in labels), 'Invalid categories'
+        assert len(labels)==len({alphabetical(x) for x in labels}), 'Duplicate subcategory'
+        assert labels==sorted(labels,key=alphabetical), 'Subcategories must be alphabetical'
     assert set(data['classification'])==set(recipes), 'Classify each published recipe exactly once'
     for id, item in data['classification'].items():
-        assert item['category'] in cats and item['subcategory'] in cats[item['category']]['subcategories'], id
+        assert item['category']==recipes[id]['category'] and item['category'] in cats, id
+        extra=item.get('additionalSubcategories',[])
+        assert isinstance(extra,list), id
+        labels=[item['subcategory'],*extra]
+        assert len(labels)==len(set(labels)) and set(labels)<=set(cats[item['category']]['subcategories']), id
         assert len(item['lessons'])==len(set(item['lessons'])) and set(item['lessons'])<=lessons, id
     for id, guides in data['guides'].items():
         assert id in recipes, id
