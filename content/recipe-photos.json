@@ -635,6 +635,222 @@
       "height": 337,
       "kind": "generated",
       "origin": "Imagem demonstrativa gerada por IA para Dantas Cozinha; composição conferida em revisão editorial."
+    },
+    "FIN7432994": {
+      "src": "assets/recipe-photos/stock7432994.webp",
+      "caption": "Bruschetta pronta com tomate, alho e manjericão",
+      "kind": "photo",
+      "author": "Lucie Liz",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/photograph-of-a-bread-with-tomatoes-7432994/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 7432994,
+      "width": 480,
+      "height": 720
+    },
+    "FIN32443613": {
+      "src": "assets/recipe-photos/stock32443613.webp",
+      "caption": "Salada caprese pronta com tomate, muçarela e manjericão",
+      "kind": "photo",
+      "author": "Markus Winkler",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/fresh-caprese-salad-with-mozzarella-and-basil-32443613/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 32443613,
+      "width": 720,
+      "height": 480
+    },
+    "FIN7613681": {
+      "src": "assets/recipe-photos/stock7613681.webp",
+      "caption": "Guacamole servido com tortilhas",
+      "kind": "photo",
+      "author": "Los Muertos Crew",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/salad-in-bowl-7613681/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 7613681,
+      "width": 480,
+      "height": 720
+    },
+    "FIN4764588": {
+      "src": "assets/recipe-photos/stock4764588.webp",
+      "caption": "Fatia de lasanha servida, mostrando as camadas",
+      "kind": "photo",
+      "author": "Benjamin",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/serving-of-baked-lasagna-4764588/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 4764588,
+      "width": 480,
+      "height": 720
+    },
+    "FIN40646836": {
+      "src": "assets/recipe-photos/stock40646836.webp",
+      "caption": "Estrogonofe de frango servido com arroz e batatas; apresentação ilustrativa",
+      "kind": "photo",
+      "author": "Leo Luz Fotografia",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/delicious-chicken-stroganoff-with-rice-and-fries-40646836/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 40646836,
+      "width": 640,
+      "height": 480
+    },
+    "FIN17800213": {
+      "src": "assets/recipe-photos/stock17800213.webp",
+      "caption": "Risoto de cogumelos pronto; referência de apresentação",
+      "kind": "photo",
+      "author": "Nadin Sh",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-meal-with-mushrooms-in-a-bowl-17800213/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 17800213,
+      "width": 480,
+      "height": 640
+    },
+    "FIN27298481": {
+      "src": "assets/recipe-photos/stock27298481.webp",
+      "caption": "Risoto cremoso com cogumelos servido; apresentação ilustrativa",
+      "kind": "photo",
+      "author": "Nadin Sh",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-bowl-of-rice-and-vegetables-on-a-table-27298481/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 27298481,
+      "width": 480,
+      "height": 640
+    },
+    "FIN15611223": {
+      "src": "assets/recipe-photos/stock15611223.webp",
+      "caption": "Nhoques com molho de cogumelos; referência de apresentação, não comprova ingredientes da aula",
+      "kind": "photo",
+      "author": "Nadin Sh",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/soup-in-bowl-on-table-15611223/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 15611223,
+      "width": 480,
+      "height": 640
+    },
+    "FIN35135510": {
+      "src": "assets/recipe-photos/stock35135510.webp",
+      "caption": "Tiramisù pronto em taças com cacau",
+      "kind": "photo",
+      "author": "Ervasa",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/delicious-tiramisu-dessert-in-glass-cups-35135510/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 35135510,
+      "width": 480,
+      "height": 640
+    },
+    "FIN9501447": {
+      "src": "assets/recipe-photos/stock9501447.webp",
+      "caption": "Fatia de bolo de cenoura com cobertura de chocolate",
+      "kind": "photo",
+      "author": "Gustavo Peres",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/a-person-eating-a-cake-9501447/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 9501447,
+      "width": 480,
+      "height": 720
+    },
+    "FIN19666534": {
+      "src": "assets/recipe-photos/stock19666534.webp",
+      "caption": "Bolo de chocolate pronto com ganache",
+      "kind": "photo",
+      "author": "Nanda Mends",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/chocolate-cake-on-a-blue-tray-19666534/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 19666534,
+      "width": 480,
+      "height": 720
+    },
+    "FIN39070797": {
+      "src": "assets/recipe-photos/stock39070797.webp",
+      "caption": "Torta de frango cortada, mostrando o recheio",
+      "kind": "photo",
+      "author": "Mayara Caroline Mombelli",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/delicious-chicken-pot-pie-on-orange-plate-39070797/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 39070797,
+      "width": 720,
+      "height": 480
+    },
+    "FIN6535195": {
+      "src": "assets/recipe-photos/stock6535195.webp",
+      "caption": "Empanadas de carne douradas e prontas para servir",
+      "kind": "photo",
+      "author": "Mary Locuaz",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/empanadas-on-a-plate-6535195/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 6535195,
+      "width": 420,
+      "height": 746
+    },
+    "FIN36963518": {
+      "src": "assets/recipe-photos/stock36963518.webp",
+      "caption": "Mini-hambúrgueres montados; referência de apresentação",
+      "kind": "photo",
+      "author": "Jeffry Surianto",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/tasty-mini-sliders-on-a-plate-with-garnish-36963518/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 36963518,
+      "width": 640,
+      "height": 480
+    },
+    "FIN806357": {
+      "src": "assets/recipe-photos/stock806357.webp",
+      "caption": "Mac and cheese assado e servido",
+      "kind": "photo",
+      "author": "Ronmar Lacamiento",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/close-up-photography-of-baked-mac-806357/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 806357,
+      "width": 720,
+      "height": 480
+    },
+    "FIN18453904": {
+      "src": "assets/recipe-photos/stock18453904.webp",
+      "caption": "Focaccia cortada, mostrando o interior",
+      "kind": "photo",
+      "author": "Lucie Liz",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/focaccia-on-paper-in-close-up-view-18453904/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 18453904,
+      "width": 720,
+      "height": 480
+    },
+    "FIN12041931": {
+      "src": "assets/recipe-photos/stock12041931.webp",
+      "caption": "Nhoque pronto com tomate, queijo e manjericão; referência de apresentação com muçarela em vez de burrata",
+      "kind": "photo",
+      "author": "Max Griss",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/food-on-dish-12041931/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 12041931,
+      "width": 480,
+      "height": 600
+    },
+    "FIN28446390": {
+      "src": "assets/recipe-photos/stock28446390.webp",
+      "caption": "Panquecas servidas com molho branco e parmesão; referência de apresentação, recheio não visível",
+      "kind": "photo",
+      "author": "Alexander Afanasyev",
+      "license": "Pexels",
+      "url": "https://www.pexels.com/photo/delicious-parmesan-crepes-with-white-sauce-28446390/",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "stockId": 28446390,
+      "width": 480,
+      "height": 720
     }
   },
   "recipes": {
@@ -642,7 +858,9 @@
       {
         "step": 2,
         "target": "Massa pegajosa de mandioquinha e nhoques modelados",
-        "photos": []
+        "photos": [
+          "G3"
+        ]
       },
       {
         "step": 3,
@@ -662,13 +880,22 @@
         "step": 6,
         "target": "Creme de parmesão liso",
         "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN15611223"
+        ]
       }
     ],
     "aula-cantinho-tiramisu-taca": [
       {
         "step": 2,
         "target": "Gemas e mascarpone: mistura volumosa e uniforme",
-        "photos": []
+        "photos": [
+          "B2"
+        ]
       },
       {
         "step": 3,
@@ -691,7 +918,8 @@
         "step": 6,
         "target": "Peneirar o cacau",
         "photos": [
-          "T3"
+          "T3",
+          "FIN35135510"
         ]
       }
     ],
@@ -718,12 +946,21 @@
       {
         "step": 5,
         "target": "Pomodoro encorpando",
-        "photos": []
+        "photos": [
+          "R1"
+        ]
       },
       {
         "step": 6,
         "target": "Nhoques cozinhando em água",
         "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN12041931"
+        ]
       }
     ],
     "curadoria-bruschetta-de-tomate": [
@@ -750,6 +987,13 @@
         "step": 4,
         "target": "Distribuição do tomate sobre pão",
         "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN7432994"
+        ]
       }
     ],
     "curadoria-salada-caprese-classica": [
@@ -765,6 +1009,13 @@
         "target": "Intercalar fatias durante a montagem",
         "photos": [
           "IAA4"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN32443613"
         ]
       }
     ],
@@ -787,6 +1038,13 @@
         "step": 4,
         "target": "Misturar e ajustar acidez",
         "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN7613681"
+        ]
       }
     ],
     "curadoria-salada-de-grao-de-bico-com-frango-no-pote": [
@@ -795,6 +1053,13 @@
         "target": "Frango cozido desfiado",
         "photos": [
           "F1"
+        ]
+      },
+      {
+        "step": 2,
+        "target": "Cenoura ralada",
+        "photos": [
+          "CA1"
         ]
       },
       {
@@ -841,6 +1106,13 @@
         "photos": [
           "L3"
         ]
+      },
+      {
+        "step": 7,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN4764588"
+        ]
       }
     ],
     "curadoria-estrogonofe-de-frango": [
@@ -858,7 +1130,8 @@
         "step": 3,
         "target": "Cogumelos ao perderem água na panela",
         "photos": [
-          "M1"
+          "M1",
+          "R1"
         ]
       },
       {
@@ -866,6 +1139,13 @@
         "target": "Incorporação do creme, consistência do molho",
         "photos": [
           "IAA7"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN40646836"
         ]
       }
     ],
@@ -893,6 +1173,13 @@
         "step": 6,
         "target": "Ponto cremoso e emulsão com manteiga",
         "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN17800213"
+        ]
       }
     ],
     "curadoria-escondidinho-de-mandioca-com-carne-seca": [
@@ -912,6 +1199,13 @@
         "step": 3,
         "target": "Carne-seca desfiada",
         "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Refogado de cebola",
+        "photos": [
+          "R1"
+        ]
       },
       {
         "step": 6,
@@ -966,13 +1260,22 @@
         "photos": [
           "IAD8"
         ]
+      },
+      {
+        "step": 8,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN39070797"
+        ]
       }
     ],
     "curadoria-panqueca-de-carne-com-molho-branco": [
       {
         "step": 1,
         "target": "Massa lisa e fluida",
-        "photos": []
+        "photos": [
+          "B2"
+        ]
       },
       {
         "step": 2,
@@ -1002,7 +1305,9 @@
       {
         "step": 6,
         "target": "Gratinar as panquecas",
-        "photos": []
+        "photos": [
+          "FIN28446390"
+        ]
       }
     ],
     "curadoria-bolo-de-cenoura-com-cobertura-de-chocolate": [
@@ -1032,7 +1337,9 @@
       {
         "step": 7,
         "target": "Cobertura espalhada no bolo morno",
-        "photos": []
+        "photos": [
+          "FIN9501447"
+        ]
       }
     ],
     "curadoria-brownie": [
@@ -1156,7 +1463,9 @@
       {
         "step": 7,
         "target": "Espalhar ganache no bolo frio",
-        "photos": []
+        "photos": [
+          "FIN19666534"
+        ]
       }
     ],
     "curadoria-cookie-com-gotas-de-chocolate": [
@@ -1205,7 +1514,9 @@
       {
         "step": 3,
         "target": "Ovos e açúcares batidos até espessar",
-        "photos": []
+        "photos": [
+          "B2"
+        ]
       },
       {
         "step": 4,
@@ -1273,7 +1584,8 @@
         "step": 3,
         "target": "Molho branco sem grumos",
         "photos": [
-          "L2"
+          "L2",
+          "B2"
         ]
       },
       {
@@ -1289,7 +1601,9 @@
       {
         "step": 7,
         "target": "Cobertura gratinada",
-        "photos": []
+        "photos": [
+          "FIN806357"
+        ]
       }
     ],
     "curadoria-macarrao-molho-tomate-pressao": [
@@ -1365,7 +1679,8 @@
         "step": 3,
         "target": "Incorporação do fubá e farinha",
         "photos": [
-          "IAB8"
+          "IAB8",
+          "B2"
         ]
       },
       {
@@ -1404,7 +1719,9 @@
       {
         "step": 5,
         "target": "Montagem com molho e picles",
-        "photos": []
+        "photos": [
+          "FIN36963518"
+        ]
       }
     ],
     "aula-cantinho-prime-rib": [
@@ -1471,7 +1788,9 @@
       {
         "step": 5,
         "target": "Caramelo âmbar e adição do creme",
-        "photos": []
+        "photos": [
+          "IAB3"
+        ]
       },
       {
         "step": 6,
@@ -1483,7 +1802,9 @@
       {
         "step": 1,
         "target": "Mistura de ovos, cacau e café",
-        "photos": []
+        "photos": [
+          "B2"
+        ]
       },
       {
         "step": 2,
@@ -1532,7 +1853,9 @@
       {
         "step": 4,
         "target": "Carne cozida e sem excesso de líquido",
-        "photos": []
+        "photos": [
+          "R1"
+        ]
       },
       {
         "step": 6,
@@ -1550,6 +1873,13 @@
         "step": 8,
         "target": "Empanadas assando e dourando (não fritas)",
         "photos": []
+      },
+      {
+        "step": 9,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN6535195"
+        ]
       }
     ],
     "selecao-2026-11-02-focaccia-sem-sova": [
@@ -1583,6 +1913,13 @@
         "photos": [
           "IAC5"
         ]
+      },
+      {
+        "step": 7,
+        "target": "Resultado final pronto para servir",
+        "photos": [
+          "FIN18453904"
+        ]
       }
     ],
     "selecao-2026-11-09-risoto-cogumelos-salsinha": [
@@ -1615,7 +1952,9 @@
       {
         "step": 7,
         "target": "Emulsão final com manteiga e parmesão",
-        "photos": []
+        "photos": [
+          "FIN27298481"
+        ]
       }
     ],
     "selecao-2026-11-09-bolo-cenoura-especiarias": [
@@ -1627,7 +1966,9 @@
       {
         "step": 4,
         "target": "Mistura de ovos, açúcar e óleo",
-        "photos": []
+        "photos": [
+          "B2"
+        ]
       },
       {
         "step": 5,
@@ -1658,7 +1999,9 @@
       {
         "step": 3,
         "target": "Incorporação dos ovos um por um",
-        "photos": []
+        "photos": [
+          "B2"
+        ]
       },
       {
         "step": 6,
