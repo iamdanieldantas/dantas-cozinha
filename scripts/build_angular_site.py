@@ -20,7 +20,7 @@ def audit(out):
     # Existing legacy budgets are unchanged; Angular adds a separate framework
     # budget and measures both initial assets and the entire public JSON corpus.
     datasets = list((out/'data').glob('*.json'))
-    assert {p.stem for p in datasets} == {'site','recipes','school','discovery','curation'}
+    assert {p.stem for p in datasets} == {'site','recipes','school','discovery','curation','recipe-learning'}
     data_size = sum(map(transfer,datasets))
     initial = sum(transfer(p) for p in [*(out.glob('main-*.js')),*(out.glob('styles-*.css'))])
     lazy = sum(transfer(p) for p in out.glob('chunk-*.js'))

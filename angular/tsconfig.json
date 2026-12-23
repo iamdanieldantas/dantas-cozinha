@@ -12,6 +12,7 @@
       "DOM"
     ],
     "isolatedModules": true,
+    "rewriteRelativeImportExtensions": true,
     "paths": {
       "@core/*": [
         "./src/app/core/*"

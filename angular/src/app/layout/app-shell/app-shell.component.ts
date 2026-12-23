@@ -51,7 +51,7 @@ export class AppShell {
       });
   }
   favorites() {
-    this.preferences.filter.set('favoritas');
+    this.preferences.selectCategory('favoritas');
     void this.router.navigateByUrl('/receitas');
   }
 }

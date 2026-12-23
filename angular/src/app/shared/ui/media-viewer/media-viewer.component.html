@@ -1,0 +1,8 @@
+@let m=media();
+<figure class="step-media">
+  @if(failed()){<p role="status">Recurso visual indisponível. Consulte as instruções escritas.</p>}
+  @else if(m.type==='image'){<img [src]="m.src" [alt]="m.alt" width="640" height="360" loading="lazy" decoding="async" (error)="failed.set(true)">}
+  @else {<video [attr.aria-label]="m.alt" [src]="m.src" controls preload="none" playsinline width="640" height="360" (error)="failed.set(true)">Seu navegador não reproduz este vídeo.</video>}
+  <figcaption>{{m.credit}} · {{m.rights}}</figcaption>
+  @if(m.transcript){<p>{{m.transcript}}</p>}
+</figure>

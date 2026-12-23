@@ -1,4 +1,5 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
+import { defaultFilters } from '../domain/recipe-filters';
 import { PersonalStateStore } from '@core/storage/personal-state.store';
 import { ToastService } from '@core/notifications/toast.service';
 
@@ -8,7 +9,8 @@ export class RecipePreferences {
   private readonly notifications = inject(ToastService);
   readonly favorites = computed(() => this.store.state().favorites);
   readonly notes = computed(() => this.store.state().notes);
-  readonly filter = signal('todas');
+  readonly filters = signal(defaultFilters());
+  selectCategory(category:string) { this.filters.set({...defaultFilters(),category}); }
 
   isFav(id: string): boolean {
     return this.favorites().includes(id);

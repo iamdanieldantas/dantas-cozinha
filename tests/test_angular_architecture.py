@@ -58,7 +58,8 @@ class AngularArchitectureTests(unittest.TestCase):
                     self.assertNotEqual(dest[0], "layout", source)
                     if len(dest) > 2 and dest[0] == "features":
                         if dest[2] == "pages":
-                            self.assertEqual(origin, ("features", "discovery", "discovery-pages.ts"), f"Page-to-page dependency: {source}")
+                            entry = {"recipes": "recipe-pages.ts", "school": "school-pages.ts", "discovery": "discovery-pages.ts"}
+                            self.assertEqual(origin, ("features", dest[1], entry.get(dest[1])), f"Page-to-page dependency: {source}")
                             self.assertEqual(dest[1], origin[1], "Lazy entry must only export its own pages")
                     if origin[2] == "domain":
                         self.assertTrue(dest[0] == "shared" or (dest[0] == "features" and dest[2] == "domain"), source)

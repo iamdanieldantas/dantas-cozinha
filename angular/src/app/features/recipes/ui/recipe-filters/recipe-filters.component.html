@@ -1,0 +1,11 @@
+<div class="filter-panel recipe-filter-panel">
+  <div class="search-box"><span aria-hidden="true">⌕</span><input id="recipe-search" type="search" placeholder="Buscar por nome ou ingrediente..." aria-label="Buscar receitas" [value]="filters().query" (input)="patch('query',$any($event.target).value)"></div>
+  <div class="filter-chips" id="recipe-filters" role="group" aria-label="Categoria">
+    @for(c of categories();track c.id){<button type="button" class="chip" [class.selected]="filters().category===c.id" [attr.aria-pressed]="filters().category===c.id" [attr.data-filter]="c.id" (click)="patch('category',c.id)">{{c.label}}</button>}
+  </div>
+  <div class="advanced-filters">
+    @for(f of searchFields();track f.field){<dantas-searchable-select [id]="f.field+'-filter'" [label]="f.label" [allLabel]="f.all" [options]="f.options" [value]="filters()[f.field]" (selected)="patch(f.field,$event)"/>}
+    @for(f of selectFields();track f.field){<div><label [for]="f.field+'-filter'">{{f.label}}</label><select [id]="f.field+'-filter'" [value]="filters()[f.field]" (change)="patch(f.field,$any($event.target).value)">@for(o of f.options;track o[0]){<option [value]="o[0]">{{o[1]}}</option>}</select></div>}
+  </div>
+  <button type="button" class="text-button" id="clear-recipe-filters" (click)="reset()">Limpar filtros</button>
+</div>

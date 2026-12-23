@@ -22,4 +22,7 @@ class AngularDataTests(unittest.TestCase):
                 data.update(domain)
             expected={key:source[key] for key in ('siteName','generatedAt','recipes','techniques','workshops','videos','curatedDiscoveries')}
             self.assertEqual(data,expected)
+            learning=json.loads((dest/'recipe-learning.json').read_text())
+            self.assertEqual(learning,json.loads((ROOT/'content/recipe-learning.json').read_text()))
+            self.assertEqual(set(learning['classification']),{r['id'] for r in source['recipes']})
             self.assertFalse({'curatedQueue','releaseHistory','curationPolicy'} & set(data))

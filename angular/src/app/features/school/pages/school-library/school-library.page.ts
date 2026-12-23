@@ -3,20 +3,8 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { SchoolCatalog } from '@features/school/data-access/school-catalog.service';
 import { LearningProgress } from '@features/school/data-access/learning-progress.store';
-import { normal, slug } from '@shared/utils/text';
+import { slug } from '@shared/utils/text';
 import { schoolRoute } from '@features/school/domain/school-navigation';
-const coverNames: Record<string, string> = {
-  'Organização e cultura gastronômica': 'organizacao',
-  'Utensílios e equipamentos': 'utensilios',
-  'Facas e técnicas de corte': 'facas',
-  'Técnicas de cocção': 'coccao',
-  'Fundos, molhos e bases culinárias': 'molhos',
-  'Ingredientes e sabores': 'sabores',
-  'Panificação e confeitaria': 'confeitaria',
-  'Boas práticas': 'praticas',
-  'Segurança alimentar': 'seguranca',
-};
-
 @Component({ imports: [RouterLink], templateUrl: './school-library.page.html' })
 export class School {
   readonly catalog = inject(SchoolCatalog);
@@ -29,23 +17,7 @@ export class School {
   readonly library = computed(
     () => this.category() === 'modulos' && !this.query().trim(),
   );
-  readonly matches = computed(() =>
-    this.catalog
-      .techniques()
-      .filter(
-        (t) =>
-          (!this.moduleView() || t.category === this.category()) &&
-          normal(
-            [
-              t.title,
-              t.summary,
-              t.category,
-              ...t.lesson.flatMap((s) => [s.heading, s.body]),
-              t.deepDive,
-            ].join(' '),
-          ).includes(normal(this.query())),
-      ),
-  );
+  readonly matches = computed(() => this.catalog.search(this.query(),this.moduleView()?this.category():''));
   readonly title = computed(() =>
     this.category() === 'modulos'
       ? 'Resultados da busca'
@@ -72,11 +44,7 @@ export class School {
       this.query.set('');
     });
   }
-  cover(category: string) {
-    return (
-      'assets/school-cover-' + (coverNames[category] || 'organizacao') + '.svg'
-    );
-  }
+  cover(category:string){return this.catalog.cover(category)}
   completed(category: string) {
     return this.learning.completedIn(category);
   }

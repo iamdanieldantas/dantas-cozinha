@@ -10,12 +10,18 @@ import { external } from '@shared/utils/links';
 import { fallbackRecipeImage } from '@features/recipes/ui/recipe-image-fallback';
 import { quantity } from '@shared/utils/format';
 import { CookingTimer } from '@features/recipes/ui/cooking-timer/cooking-timer.component';
+import { RecipeLearning } from '@features/recipes/data-access/recipe-learning.service';
+import { RecipeStep } from '@features/recipes/ui/recipe-step/recipe-step.component';
 import { Ingredient } from '@features/recipes/domain/recipe.model';
 @Component({
-  imports: [RouterLink, RecipeCard, CookingTimer],
+  imports: [RouterLink, RecipeCard, CookingTimer, RecipeStep],
   templateUrl: './recipe-detail.page.html',
 })
 export class RecipeDetail {
+  readonly learning=inject(RecipeLearning);
+  readonly classification=computed(()=>this.learning.classification(this.id()));
+  readonly stepGuides=computed(()=>this.learning.steps(this.id()));
+  readonly lessons=computed(()=>this.learning.lessons(this.id()));
   readonly catalog = inject(RecipeCatalog);
   readonly preferences = inject(RecipePreferences);
   readonly route = inject(ActivatedRoute);
