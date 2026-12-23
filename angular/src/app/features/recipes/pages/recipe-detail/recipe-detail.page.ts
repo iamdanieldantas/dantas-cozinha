@@ -9,12 +9,12 @@ import { categoryName } from '@features/recipes/domain/recipe-category';
 import { external } from '@shared/utils/links';
 import { fallbackRecipeImage } from '@features/recipes/ui/recipe-image-fallback';
 import { quantity } from '@shared/utils/format';
-import { CookingTimer } from '@features/recipes/ui/cooking-timer/cooking-timer.component';
 import { RecipeLearning } from '@features/recipes/data-access/recipe-learning.service';
 import { RecipeStep } from '@features/recipes/ui/recipe-step/recipe-step.component';
+import type { StepPhoto } from '@features/recipes/domain/recipe-learning';
 import { Ingredient } from '@features/recipes/domain/recipe.model';
 @Component({
-  imports: [RouterLink, RecipeCard, CookingTimer, RecipeStep],
+  imports: [RouterLink, RecipeCard, RecipeStep],
   templateUrl: './recipe-detail.page.html',
 })
 export class RecipeDetail {
@@ -28,6 +28,7 @@ export class RecipeDetail {
   readonly title = inject(Title);
   readonly meta = inject(Meta);
   readonly id = signal('');
+  readonly photos=signal<Record<string,StepPhoto[]>>({});
   readonly recipe = computed(() =>
     this.catalog.recipes().find((r) => r.id === this.id()),
   );
@@ -37,6 +38,7 @@ export class RecipeDetail {
   readonly external = external;
   constructor() {
     const destroy = inject(DestroyRef);
+    this.route.data.pipe(takeUntilDestroyed(destroy)).subscribe(d=>this.photos.set(d['photos']??{}));
     this.route.paramMap.pipe(takeUntilDestroyed(destroy)).subscribe((p) => {
       this.id.set(p.get('id') ?? '');
       const r = this.recipe();
@@ -64,5 +66,6 @@ export class RecipeDetail {
   scale(delta: number) {
     this.servings.update((v) => Math.max(1, Math.min(40, v + delta)));
   }
+  readonly photoCredit=(credit?:string)=>credit?.replace(/(?:imagem|foto|fotografia) ilustrativa/gi,"foto de referência");
   readonly fallback = fallbackRecipeImage;
 }

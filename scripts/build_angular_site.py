@@ -33,6 +33,10 @@ def audit(out):
         payload=json.loads(p.read_text(encoding='utf-8'))
         if any(k in payload for k in ('curatedQueue','releaseHistory','curationPolicy')):
             raise ValueError(f'Internal editorial metadata leaked into {p.name}')
+    # Preparation photos and per-recipe metadata are loaded only when a detail opens.
+    for p in (out/'data/recipe-photos').glob('*.json'):
+        if transfer(p)>3000:
+            raise ValueError(f'Per-recipe photo metadata budget exceeded: {p.name}')
     if (out/'assets/data.js').exists() or (out/'assets/app.js').exists():
         raise ValueError('Legacy monolithic bundle is not a public Angular asset')
 

@@ -25,4 +25,11 @@ class AngularDataTests(unittest.TestCase):
             learning=json.loads((dest/'recipe-learning.json').read_text())
             self.assertEqual(learning,json.loads((ROOT/'content/recipe-learning.json').read_text()))
             self.assertEqual(set(learning['classification']),{r['id'] for r in source['recipes']})
+            self.assertEqual([c['id'] for c in learning['categories']],['entrada','principal','sobremesa'])
+            photo_data=json.loads((ROOT/'content/recipe-photos.json').read_text())
+            self.assertEqual(set(photo_data['recipes']),{r['id'] for r in source['recipes']})
+            for r in source['recipes']:
+                expected={str(e['step']):[photo_data['assets'][id] for id in e['photos']] for e in photo_data['recipes'][r['id']] if e['photos']}
+                self.assertEqual(json.loads((dest/'recipe-photos'/(r['id']+'.json')).read_text()),expected)
+            self.assertTrue(all('media' not in g for gs in learning['guides'].values() for g in gs))
             self.assertFalse({'curatedQueue','releaseHistory','curationPolicy'} & set(data))

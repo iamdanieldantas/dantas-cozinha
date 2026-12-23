@@ -7,3 +7,5 @@ export interface LearningData {
   classification: Record<string, Classification>;
   guides: Record<string, StepGuide[]>;
 }
+
+export interface StepPhoto { src:string;caption:string;author:string;license:string;url:string;licenseUrl:string;width:number;height:number }

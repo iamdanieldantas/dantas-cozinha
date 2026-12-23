@@ -1,0 +1,1505 @@
+{
+  "assets": {
+    "G1": {
+      "caption": "Farinha sendo incorporada à batata",
+      "author": "Joy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9365324541.jpg",
+      "src": "assets/recipe-photos/g1.webp",
+      "width": 250,
+      "height": 249
+    },
+    "G2": {
+      "caption": "Massa de nhoque reunida em bola",
+      "author": "Joy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9368107230.jpg",
+      "src": "assets/recipe-photos/g2.webp",
+      "width": 250,
+      "height": 249
+    },
+    "G3": {
+      "caption": "Nhoques modelados antes da cocção",
+      "author": "Joy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9365329849.jpg",
+      "src": "assets/recipe-photos/g3.webp",
+      "width": 250,
+      "height": 250
+    },
+    "G4": {
+      "caption": "Nhoques durante a cocção em água",
+      "author": "Joy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_mashed_potato_gnocchi_-_9368120372.jpg",
+      "src": "assets/recipe-photos/g4.webp",
+      "width": 250,
+      "height": 250
+    },
+    "M1": {
+      "caption": "Cogumelos salteados na frigideira",
+      "author": "Cheryl (EraPhernalia Vintage)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABaby_bella_mushrooms_being_saut%C3%A9ed.jpg",
+      "src": "assets/recipe-photos/m1.webp",
+      "width": 330,
+      "height": 247
+    },
+    "T1": {
+      "caption": "Creme sendo misturado com espátula",
+      "author": "胡蘿蔔",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_Tiramis%C3%B9_at_home_01.jpg",
+      "src": "assets/recipe-photos/t1.webp",
+      "width": 250,
+      "height": 247
+    },
+    "T2": {
+      "caption": "Camada de creme sobre biscoitos em travessa (referência de montagem)",
+      "author": "胡蘿蔔",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_Tiramis%C3%B9_at_home_11.jpg",
+      "src": "assets/recipe-photos/t2.webp",
+      "width": 330,
+      "height": 186
+    },
+    "T3": {
+      "caption": "Cacau sendo peneirado sobre o creme em travessa",
+      "author": "胡蘿蔔",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_Tiramis%C3%B9_at_home_07.jpg",
+      "src": "assets/recipe-photos/t3.webp",
+      "width": 330,
+      "height": 304
+    },
+    "D1": {
+      "caption": "Tomate picado em cubos na tábua",
+      "author": "Robert Loescher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ADiced_tomatoes.jpg",
+      "src": "assets/recipe-photos/d1.webp",
+      "width": 330,
+      "height": 186
+    },
+    "F1": {
+      "caption": "Frango cozido e desfiado em tigela",
+      "author": "Janet Guynn / Alabama Extension",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACooked%2C_Shredded_Chicken_in_Bowl.jpg",
+      "src": "assets/recipe-photos/f1.webp",
+      "width": 330,
+      "height": 236
+    },
+    "L1": {
+      "caption": "Molho bolonhesa durante a cocção",
+      "author": "Antoinel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation1lasagnes.JPG",
+      "src": "assets/recipe-photos/l1.webp",
+      "width": 268,
+      "height": 178
+    },
+    "L2": {
+      "caption": "Béchamel na panela antes de outros ingredientes",
+      "author": "Saintfevrier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AB%C3%A9chamel_in_saucepan.jpg",
+      "src": "assets/recipe-photos/l2.webp",
+      "width": 330,
+      "height": 247
+    },
+    "L3": {
+      "caption": "Lasanha gratinando no forno",
+      "author": "Miansari66",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALasagna_in_Oven.jpg",
+      "src": "assets/recipe-photos/l3.webp",
+      "width": 330,
+      "height": 247
+    },
+    "R1": {
+      "caption": "Cebola sendo refogada para risoto",
+      "author": "Antoine (Antoinel)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_rissoto_saumon%28oignon%29.jpg",
+      "src": "assets/recipe-photos/r1.webp",
+      "width": 760,
+      "height": 570
+    },
+    "R2": {
+      "caption": "Arroz de risoto durante a cocção (risoto de salmão, antes de incorporar o peixe)",
+      "author": "Antoine (Antoinel)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_rissoto_saumon.jpg",
+      "src": "assets/recipe-photos/r2.webp",
+      "width": 330,
+      "height": 247
+    },
+    "R3": {
+      "caption": "Líquido sendo adicionado ao arroz de risoto",
+      "author": "Antoine (Antoinel); ajuste de Quibik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_rissoto_saumon_etape4.jpg",
+      "src": "assets/recipe-photos/r3.webp",
+      "width": 330,
+      "height": 247
+    },
+    "P1": {
+      "caption": "Massa quebradiça reunida sem sovar",
+      "author": "Romain Behar",
+      "license": "Domínio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_3.jpg",
+      "src": "assets/recipe-photos/p1.webp",
+      "width": 330,
+      "height": 247
+    },
+    "P2": {
+      "caption": "Massa protegida com filme plástico",
+      "author": "Romain Behar",
+      "license": "Domínio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_4.jpg",
+      "src": "assets/recipe-photos/p2.webp",
+      "width": 330,
+      "height": 247
+    },
+    "P3": {
+      "caption": "Massa de torta aberta com rolo",
+      "author": "Romain Behar",
+      "license": "Domínio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_5.jpg",
+      "src": "assets/recipe-photos/p3.webp",
+      "width": 330,
+      "height": 247
+    },
+    "P4": {
+      "caption": "Massa crua forrando fundo e laterais da forma",
+      "author": "Romain Behar",
+      "license": "Domínio público",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARecette_pate_brisee_etape_6.jpg",
+      "src": "assets/recipe-photos/p4.webp",
+      "width": 330,
+      "height": 247
+    },
+    "P5": {
+      "caption": "Base de torta após pré-assar",
+      "author": "Annie Mole",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABake_it_blind.jpg",
+      "src": "assets/recipe-photos/p5.webp",
+      "width": 330,
+      "height": 247
+    },
+    "N1": {
+      "caption": "Massa fina sendo despejada na frigideira",
+      "author": "Didriks (Nathan Brescia)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APouring_cr%C3%AApe_batter%2C_2013.jpg",
+      "src": "assets/recipe-photos/n1.webp",
+      "width": 330,
+      "height": 267
+    },
+    "N2": {
+      "caption": "Disco fino de crepe durante cocção (equipamento diferente)",
+      "author": "Nikchick",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACr%C3%AApe_%C3%A0_la_cuisson.jpg",
+      "src": "assets/recipe-photos/n2.webp",
+      "width": 330,
+      "height": 247
+    },
+    "H1": {
+      "caption": "Chocolate em banho-maria, antes de derreter por completo",
+      "author": "Gamren",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AChocolate_in_bain-marie.jpg",
+      "src": "assets/recipe-photos/h1.webp",
+      "width": 500,
+      "height": 667
+    },
+    "H2": {
+      "caption": "Ganache lisa e brilhante escorrendo",
+      "author": "Luisa Contreras",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3A00_Ganach%C3%A9_de_chocolate.jpg",
+      "src": "assets/recipe-photos/h2.webp",
+      "width": 330,
+      "height": 247
+    },
+    "B1": {
+      "caption": "Manteiga derretida sendo combinada ao chocolate",
+      "author": "Antoine (Antoinel)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape3.jpg",
+      "src": "assets/recipe-photos/b1.webp",
+      "width": 330,
+      "height": 247
+    },
+    "B2": {
+      "caption": "Açúcar sendo incorporado aos ovos com fouet",
+      "author": "Antoine (Antoinel)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape2.JPG",
+      "src": "assets/recipe-photos/b2.webp",
+      "width": 330,
+      "height": 247
+    },
+    "B3": {
+      "caption": "Chocolate derretido sendo incorporado à mistura",
+      "author": "Antoine (Antoinel)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape4.jpg",
+      "src": "assets/recipe-photos/b3.webp",
+      "width": 330,
+      "height": 247
+    },
+    "B4": {
+      "caption": "Massa de brownie sendo despejada em forma forrada",
+      "author": "Antoine (Antoinel)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparation_des_brownies_etape5.jpg",
+      "src": "assets/recipe-photos/b4.webp",
+      "width": 330,
+      "height": 247
+    },
+    "B5": {
+      "caption": "Brownie recém-assado na forma, superfície craquelada",
+      "author": "Cloud2225",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFreshly_baked_brownie.jpg",
+      "src": "assets/recipe-photos/b5.webp",
+      "width": 500,
+      "height": 667
+    },
+    "C1": {
+      "caption": "Creme obtido ao misturar manteiga e açúcar",
+      "author": "F_A",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACream_butter_and_sugar_%284675061295%29.jpg",
+      "src": "assets/recipe-photos/c1.webp",
+      "width": 760,
+      "height": 570
+    },
+    "C2": {
+      "caption": "Chocolate picado sendo colocado na massa de cookie",
+      "author": "Mateus S. Figueiredo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFazendo_cookies_%288318%29.JPG",
+      "src": "assets/recipe-photos/c2.webp",
+      "width": 330,
+      "height": 220
+    },
+    "C3": {
+      "caption": "Porções de massa de cookie espaçadas na assadeira",
+      "author": "Sarah Fleming",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACookie_sheet_with_balls_of_chocolate_chip_cookie_dough_ready_for_baking%2C_March_2008.jpg",
+      "src": "assets/recipe-photos/c3.webp",
+      "width": 330,
+      "height": 235
+    },
+    "C4": {
+      "caption": "Assadeira de cookies sendo colocada no forno",
+      "author": "Mateus S. Figueiredo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFazendo_cookies_-_colocando_a_forma_no_forno_%288344%29.JPG",
+      "src": "assets/recipe-photos/c4.webp",
+      "width": 330,
+      "height": 220
+    },
+    "C5": {
+      "caption": "Cookies recém-assados descansando sobre papel-manteiga",
+      "author": "a little tune",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AChocolate_chip_coooookies_on_parchment_paper%2C_cooling%2C_May_2009.jpg",
+      "src": "assets/recipe-photos/c5.webp",
+      "width": 760,
+      "height": 507
+    },
+    "Q1": {
+      "caption": "Pães de queijo recém-saídos do forno",
+      "author": "Martin Thurnherr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AP%C3%A3o_de_queijo_feito_em_casa_01.jpg",
+      "src": "assets/recipe-photos/q1.webp",
+      "width": 500,
+      "height": 667
+    },
+    "A1": {
+      "caption": "Macarrão já cozido (referência apenas da aparência externa)",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABoiled_macaroni.JPG",
+      "src": "assets/recipe-photos/a1.webp",
+      "width": 330,
+      "height": 247
+    },
+    "E1": {
+      "caption": "Fechamento manual da empanada, antes de fritar (referência de repulgue, não de cocção)",
+      "author": "Horacio Cambeiro",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACierre_manual_y_repulgue_de_una_empanada_argentina_de_carne_antes_de_su_fritura.jpg",
+      "src": "assets/recipe-photos/e1.webp",
+      "width": 330,
+      "height": 218
+    },
+    "E2": {
+      "caption": "Empanadas cruas fechadas, antes da cocção",
+      "author": "Horacio Cambeiro",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3APreparaci%C3%B3n_casera_de_empanadas_argentinas.jpg",
+      "src": "assets/recipe-photos/e2.webp",
+      "width": 330,
+      "height": 213
+    },
+    "V1": {
+      "caption": "Corte bovino selado em frigideira de ferro",
+      "author": "sousvideguy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACrowd_Cow_seared_steak_in_a_cast_iron_pan.jpg",
+      "src": "assets/recipe-photos/v1.webp",
+      "width": 330,
+      "height": 212
+    },
+    "V2": {
+      "caption": "Mini-hambúrgueres crus modelados (outra mistura com ervas)",
+      "author": "Liat Portal / HaJunkiyada",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALiat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
+      "src": "assets/recipe-photos/v2.webp",
+      "width": 500,
+      "height": 667
+    },
+    "CA1": {
+      "caption": "Cenoura ralada em tigela",
+      "author": "Guillaume Paumier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACarottes_r%C3%A2p%C3%A9es.JPG",
+      "src": "assets/recipe-photos/ca1.webp",
+      "width": 330,
+      "height": 247
+    },
+    "ME1": {
+      "caption": "Merengue durante a etapa de batimento",
+      "author": "Annie Mole",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMaking_meringue_-_whisking.jpg",
+      "src": "assets/recipe-photos/me1.webp",
+      "width": 330,
+      "height": 247
+    },
+    "CA2": {
+      "caption": "Molho de caramelo cremoso em recipiente (outra aplicação)",
+      "author": "Rebecca Siegel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACaramel_Sauce_-_Caramel_Syrup.jpg",
+      "src": "assets/recipe-photos/ca2.webp",
+      "width": 330,
+      "height": 247
+    }
+  },
+  "recipes": {
+    "aula-cantinho-gnocchi-mandioquinha": [
+      {
+        "step": 2,
+        "target": "Massa pegajosa de mandioquinha e nhoques modelados",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Crosta dos nhoques dourados, sem fervura",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Cogumelos dourando em frigideira",
+        "photos": [
+          "M1"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Creme de parmesão liso",
+        "photos": []
+      }
+    ],
+    "aula-cantinho-tiramisu-taca": [
+      {
+        "step": 2,
+        "target": "Gemas e mascarpone: mistura volumosa e uniforme",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Creme aerado durante a incorporação",
+        "photos": [
+          "T1"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Biscoito passando rapidamente pelo café",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Camadas de biscoito e creme (a referência usa travessa)",
+        "photos": [
+          "T2"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Peneirar o cacau",
+        "photos": [
+          "T3"
+        ]
+      }
+    ],
+    "selecao-2026-11-02-nhoque-de-batata": [
+      {
+        "step": 2,
+        "target": "Batata espremida, soltando vapor",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Incorporação da farinha e massa moldável",
+        "photos": [
+          "G1",
+          "G2"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Modelagem dos nhoques",
+        "photos": [
+          "G3"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Pomodoro encorpando",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Nhoques cozinhando em água",
+        "photos": [
+          "G4"
+        ]
+      }
+    ],
+    "curadoria-bruschetta-de-tomate": [
+      {
+        "step": 1,
+        "target": "Tomate cortado em cubinhos",
+        "photos": [
+          "D1"
+        ]
+      },
+      {
+        "step": 2,
+        "target": "Pão tostado dos dois lados",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Esfregar alho no pão quente",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Distribuição do tomate sobre pão",
+        "photos": []
+      }
+    ],
+    "curadoria-salada-caprese-classica": [
+      {
+        "step": 2,
+        "target": "Tomate e muçarela em rodelas equivalentes",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Intercalar fatias durante a montagem",
+        "photos": []
+      }
+    ],
+    "curadoria-guacamole": [
+      {
+        "step": 2,
+        "target": "Polpa amassada parcialmente, mantendo pedaços",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Tomate sem sementes, cebola e coentro picados",
+        "photos": [
+          "D1"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Misturar e ajustar acidez",
+        "photos": []
+      }
+    ],
+    "curadoria-salada-de-grao-de-bico-com-frango-no-pote": [
+      {
+        "step": 1,
+        "target": "Frango cozido desfiado",
+        "photos": [
+          "F1"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Molho e ingredientes dispostos em camadas no pote",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Folhas secas na parte superior",
+        "photos": []
+      }
+    ],
+    "curadoria-lasanha-a-bolonhesa": [
+      {
+        "step": 1,
+        "target": "Carne moída dourando e quebrando grumos",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Molho bolonhesa encorpando",
+        "photos": [
+          "L1"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Molho branco liso",
+        "photos": [
+          "L2"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Montar camadas de massa e molhos",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Lasanha no forno, superfície gratinando",
+        "photos": [
+          "L3"
+        ]
+      }
+    ],
+    "curadoria-estrogonofe-de-frango": [
+      {
+        "step": 1,
+        "target": "Frango cortado em tamanhos semelhantes",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Dourar o frango sem amontoar",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Cogumelos ao perderem água na panela",
+        "photos": [
+          "M1"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Incorporação do creme, consistência do molho",
+        "photos": []
+      }
+    ],
+    "curadoria-risoto-de-funghi": [
+      {
+        "step": 1,
+        "target": "Funghi hidratado e líquido coado",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Cebola translúcida",
+        "photos": [
+          "R1"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Arroz recebendo caldo aos poucos",
+        "photos": [
+          "R3",
+          "R2"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Ponto cremoso e emulsão com manteiga",
+        "photos": []
+      }
+    ],
+    "curadoria-escondidinho-de-mandioca-com-carne-seca": [
+      {
+        "step": 1,
+        "target": "Mandioca macia sem fios",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Purê cremoso de mandioca",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Carne-seca desfiada",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Camadas de carne e purê",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Queijo gratinando",
+        "photos": []
+      }
+    ],
+    "curadoria-torta-de-frango-classica": [
+      {
+        "step": 1,
+        "target": "Farofa de farinha e manteiga",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Massa unida sem sova",
+        "photos": [
+          "P1",
+          "P2"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Frango desfiado e refogado seco",
+        "photos": [
+          "F1"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Abertura e forração da massa",
+        "photos": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Tampa e fechamento da torta",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Superfície assada",
+        "photos": []
+      }
+    ],
+    "curadoria-panqueca-de-carne-com-molho-branco": [
+      {
+        "step": 1,
+        "target": "Massa lisa e fluida",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Despejar massa e formar discos finos",
+        "photos": [
+          "N1",
+          "N2"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Recheio de carne úmido, mas não líquido",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Molho branco liso",
+        "photos": [
+          "L2"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Rechear e enrolar os discos",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Gratinar as panquecas",
+        "photos": []
+      }
+    ],
+    "curadoria-bolo-de-cenoura-com-cobertura-de-chocolate": [
+      {
+        "step": 2,
+        "target": "Mistura alaranjada homogênea no liquidificador",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Incorporar farinha à mistura de cenoura",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Massa assada e palito sem massa crua",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Ganache lisa",
+        "photos": [
+          "H1",
+          "H2"
+        ]
+      },
+      {
+        "step": 7,
+        "target": "Cobertura espalhada no bolo morno",
+        "photos": []
+      }
+    ],
+    "curadoria-brownie": [
+      {
+        "step": 2,
+        "target": "Chocolate e manteiga derretidos",
+        "photos": [
+          "B1"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Ovos e açúcar misturados sem excesso de aeração",
+        "photos": [
+          "B2"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Incorporação do chocolate e massa uniforme",
+        "photos": [
+          "B3"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Massa na forma forrada",
+        "photos": [
+          "B4"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Brownie recém-assado: superfície e bordas",
+        "photos": [
+          "B5"
+        ]
+      }
+    ],
+    "curadoria-brigadeiro": [
+      {
+        "step": 1,
+        "target": "Mistura dos ingredientes na panela ainda fora do fogo",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Cozinhar raspando fundo e laterais",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Massa se soltando do fundo em bloco",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Enrolar e passar no granulado",
+        "photos": []
+      }
+    ],
+    "curadoria-pudim-de-leite": [
+      {
+        "step": 1,
+        "target": "Calda de açúcar no ponto âmbar",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Forma caramelizada",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Mistura despejada na forma",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Banho-maria e centro levemente oscilante",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Desenformar depois de refrigerar",
+        "photos": []
+      }
+    ],
+    "curadoria-bolo-classico-de-chocolate": [
+      {
+        "step": 2,
+        "target": "Base líquida uniforme",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Mistura com farinha e cacau",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Bolo assado: ponto do palito",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Ganache de chocolate",
+        "photos": [
+          "H1",
+          "H2"
+        ]
+      },
+      {
+        "step": 7,
+        "target": "Espalhar ganache no bolo frio",
+        "photos": []
+      }
+    ],
+    "curadoria-cookie-com-gotas-de-chocolate": [
+      {
+        "step": 1,
+        "target": "Creme de manteiga e açúcares",
+        "photos": [
+          "C1"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Incorporar chocolate à massa",
+        "photos": [
+          "C2"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Porções espaçadas na assadeira",
+        "photos": [
+          "C3"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Levar ao forno e identificar bordas douradas",
+        "photos": [
+          "C4"
+        ]
+      },
+      {
+        "step": 7,
+        "target": "Repouso dos cookies na assadeira (foto própria do repouso em papel)",
+        "photos": [
+          "C5"
+        ]
+      }
+    ],
+    "curadoria-cookie-brownie": [
+      {
+        "step": 2,
+        "target": "Chocolate com manteiga derretidos",
+        "photos": [
+          "B1"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Ovos e açúcares batidos até espessar",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Incorporar chocolate à mistura",
+        "photos": [
+          "B3"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Colheradas de massa fluida na assadeira",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Superfície brilhante craquelada e bordas firmes",
+        "photos": []
+      }
+    ],
+    "curadoria-pao-de-queijo": [
+      {
+        "step": 3,
+        "target": "Escaldar o polvilho com líquido quente",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Incorporar os ovos e o queijo",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Massa pegajosa e moldável",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Modelar bolinhas",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Pães de queijo recém-saídos do forno",
+        "photos": [
+          "Q1"
+        ]
+      }
+    ],
+    "curadoria-mac-and-cheese": [
+      {
+        "step": 1,
+        "target": "Macarrão cozido antes de misturar molho (aparência externa)",
+        "photos": [
+          "A1"
+        ]
+      },
+      {
+        "step": 2,
+        "target": "Roux claro: manteiga e farinha",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Molho branco sem grumos",
+        "photos": [
+          "L2"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Incorporar cheddar e parmesão",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Massa envolvida pelo molho",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Cobertura gratinada",
+        "photos": []
+      }
+    ],
+    "curadoria-macarrao-molho-tomate-pressao": [
+      {
+        "step": 2,
+        "target": "Alho refogando sem dourar demais",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Macarrão coberto pelo líquido antes de tampar",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Resultado após liberação segura da pressão",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Textura do molho final",
+        "photos": []
+      }
+    ],
+    "curadoria-brownie-chocolate-queijo-flavio-federico": [
+      {
+        "step": 2,
+        "target": "Chocolate e manteiga derretidos; ovos e açúcar",
+        "photos": [
+          "B1",
+          "B2"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Chocolate incorporado aos ovos",
+        "photos": [
+          "B3"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Creme de queijo liso",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Colheradas de creme sobre a massa",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Marmorização com a faca",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Ponto assado da versão marmorizada",
+        "photos": []
+      }
+    ],
+    "curadoria-bolo-de-fuba": [
+      {
+        "step": 2,
+        "target": "Mistura líquida no liquidificador",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Incorporação do fubá e farinha",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Massa na forma de furo e bolo dourado",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Desenformar após amornar",
+        "photos": []
+      }
+    ],
+    "aula-cantinho-mini-burger": [
+      {
+        "step": 1,
+        "target": "Discos de mini-hambúrguer sem compactar excessivamente (referência de forma; blend diferente)",
+        "photos": [
+          "V2"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Formação da crosta e adição de queijo",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Pães dourando na chapa",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Montagem com molho e picles",
+        "photos": []
+      }
+    ],
+    "aula-cantinho-prime-rib": [
+      {
+        "step": 2,
+        "target": "Selagem de corte bovino em ferro (técnica, não ponto interno)",
+        "photos": [
+          "V1"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Termômetro inserido corretamente",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Fatiar contra as fibras",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Batatas cozidas e cortadas",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Maionese emulsionada",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Cebola assada",
+        "photos": []
+      }
+    ],
+    "aula-cantinho-cookie-skillet": [
+      {
+        "step": 1,
+        "target": "Creme de manteiga e açúcar",
+        "photos": [
+          "C1"
+        ]
+      },
+      {
+        "step": 2,
+        "target": "Chocolate incorporado à massa",
+        "photos": [
+          "C2"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Massa distribuída na frigideira de ferro",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Bordas douradas e centro macio na frigideira",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Caramelo âmbar e adição do creme",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Consistência cremosa do molho de caramelo",
+        "photos": [
+          "CA2"
+        ]
+      }
+    ],
+    "adaptacao-brownie-forma-20x30": [
+      {
+        "step": 1,
+        "target": "Mistura de ovos, cacau e café",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Manteiga e açúcar aquecidos até brilhar",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Farinha incorporada delicadamente",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Chocolate picado incorporado",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Massa sendo transferida à forma forrada (tamanho diferente)",
+        "photos": [
+          "B4"
+        ]
+      },
+      {
+        "step": 7,
+        "target": "Superfície de brownie recém-assado (referência, não aferição do centro)",
+        "photos": [
+          "B5"
+        ]
+      }
+    ],
+    "selecao-2026-11-02-empanadas-de-carne": [
+      {
+        "step": 1,
+        "target": "Farofa úmida de farinha e manteiga",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Massa unida e embalada",
+        "photos": [
+          "P1",
+          "P2"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Carne cozida e sem excesso de líquido",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Massa aberta e discos cortados",
+        "photos": [
+          "P3"
+        ]
+      },
+      {
+        "step": 7,
+        "target": "Fechamento manual e repulgue",
+        "photos": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "step": 8,
+        "target": "Empanadas assando e dourando (não fritas)",
+        "photos": []
+      }
+    ],
+    "selecao-2026-11-02-focaccia-sem-sova": [
+      {
+        "step": 1,
+        "target": "Massa úmida e pegajosa recém-misturada",
+        "photos": []
+      },
+      {
+        "step": 2,
+        "target": "Massa após fermentação: volume e bolhas",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Massa fofa após descanso na assadeira",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Dedos formando cavidades com azeite",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Focaccia recém-assada e dourada",
+        "photos": []
+      }
+    ],
+    "selecao-2026-11-09-risoto-cogumelos-salsinha": [
+      {
+        "step": 2,
+        "target": "Cogumelos salteados em pequenas porções",
+        "photos": [
+          "M1"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Refogar cebola",
+        "photos": [
+          "R1"
+        ]
+      },
+      {
+        "step": 5,
+        "target": "Adicionar líquido e acompanhar absorção pelo arroz",
+        "photos": [
+          "R3",
+          "R2"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Arroz cremoso e incorporação dos cogumelos",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Emulsão final com manteiga e parmesão",
+        "photos": []
+      }
+    ],
+    "selecao-2026-11-09-bolo-cenoura-especiarias": [
+      {
+        "step": 1,
+        "target": "Iogurte drenando na peneira",
+        "photos": []
+      },
+      {
+        "step": 4,
+        "target": "Mistura de ovos, açúcar e óleo",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Cenoura ralada antes de incorporar aos líquidos",
+        "photos": [
+          "CA1"
+        ]
+      },
+      {
+        "step": 6,
+        "target": "Massa na forma e teste do palito",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Cobertura de iogurte drenado",
+        "photos": []
+      }
+    ],
+    "torta-basca-cremosa": [
+      {
+        "step": 2,
+        "target": "Cream cheese com açúcar liso e sem grumos",
+        "photos": []
+      },
+      {
+        "step": 3,
+        "target": "Incorporação dos ovos um por um",
+        "photos": []
+      },
+      {
+        "step": 6,
+        "target": "Forma revestida de papel-manteiga acima da borda",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Massa lisa na forma",
+        "photos": []
+      },
+      {
+        "step": 8,
+        "target": "Topo bem dourado e centro com oscilação",
+        "photos": []
+      },
+      {
+        "step": 10,
+        "target": "Interior cremoso após refrigeração",
+        "photos": []
+      }
+    ],
+    "torta-limao-merengue": [
+      {
+        "step": 1,
+        "target": "Manteiga e açúcar em creme",
+        "photos": [
+          "C1"
+        ]
+      },
+      {
+        "step": 2,
+        "target": "Massa protegida, aberta e forrando forma (pâte brisée de referência; composição diferente)",
+        "photos": [
+          "P2",
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "step": 3,
+        "target": "Base pré-assada, dourado leve",
+        "photos": [
+          "P5"
+        ]
+      },
+      {
+        "step": 4,
+        "target": "Recheio de leite condensado, gemas e limão liso",
+        "photos": []
+      },
+      {
+        "step": 5,
+        "target": "Recheio assado, bordas firmes",
+        "photos": []
+      },
+      {
+        "step": 7,
+        "target": "Claras e açúcar em banho-maria",
+        "photos": []
+      },
+      {
+        "step": 8,
+        "target": "Merengue durante o batimento; falta imagem de pico firme",
+        "photos": [
+          "ME1"
+        ]
+      },
+      {
+        "step": 9,
+        "target": "Merengue sobre recheio frio, antes e depois do maçarico",
+        "photos": []
+      }
+    ]
+  }
+}

@@ -1,9 +1,18 @@
 {{instruction()}}
 @if(guide();as g){
-  <aside class="step-guide" aria-label="Guia da etapa">
-    @if(g.media;as m){<dantas-media-viewer [media]="m"/>}
+  <details class="step-guide"><summary>Ponto e correções</summary>
     <p><strong>Ponto esperado:</strong> {{g.point}}</p>
     <p><strong>Erro comum:</strong> {{g.mistake}}</p>
     <p><strong>Como corrigir:</strong> {{g.correction}}</p>
-  </aside>
+  </details>
+}
+@if(photos().length){
+  <details class="step-photo-list" open><summary>Fotos da etapa ({{photos().length}})</summary>
+    @for(photo of photos();track photo.src){
+      <figure class="step-media">
+        <img [src]="photo.src" [alt]="photo.caption" [width]="photo.width" [height]="photo.height" loading="lazy" decoding="async">
+        <figcaption><strong>{{photo.caption}}</strong><details class="photo-source"><summary>Fonte da foto de referência</summary><p>{{photo.author}} · <a [href]="photo.url" target="_blank" rel="noopener noreferrer">Fonte</a> · <a [href]="photo.licenseUrl" target="_blank" rel="noopener noreferrer">{{photo.license}}</a> · Redimensionada para web.</p></details></figcaption>
+      </figure>
+    }
+  </details>
 }
