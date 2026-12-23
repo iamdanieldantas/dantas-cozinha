@@ -13,6 +13,14 @@ As fotos representam outros preparos ou técnicas comparáveis, não são prova 
 - A lista de receitas permanece visível, com busca e limpeza de filtros. Tempo e dificuldade permanecem em Mais filtros; ingredientes e técnicas não são mais filtros separados. A busca textual e os links para aulas permanecem.
 - Acompanhamentos e Preparações básicas não continham receitas classificadas; nenhum prato foi removido.
 
+## Limpeza da página de receita e privacidade
+
+- Ingredientes, modo de preparo e cada grupo de fotos podem ser recolhidos de maneira independente.
+- Guias de ponto e correções recolhidos por padrão; fotos de preparo visíveis por padrão.
+- Timer e contador de métricas removidos do frontend Angular; a migração limpa os dois contadores locais antigos, preservando preferências, favoritos, notas e progresso.
+- Avisos editoriais repetitivos deixaram de ocupar a página; proveniência permanece nos dados. Nenhum teste culinário é alegado.
+- Bloco amplo de créditos e legenda ilustrativa removidos da visualização padrão; atribuições de fotos e fonte da receita acessíveis em seções recolhidas (as licenças exigem atribuição).
+
 ## Auditoria por receita e etapa
 
 ### Gnocchi de mandioquinha com cogumelos no vinho branco, creme de parmesão e avelã tostada

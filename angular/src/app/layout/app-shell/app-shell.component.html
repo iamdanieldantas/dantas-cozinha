@@ -2,5 +2,4 @@
 <header dantasHeader [menu]="menu()" [favoriteCount]="preferences.favorites().length" (toggleMenu)="menu.set(!menu())" (favoritesRequested)="favorites()"></header>
 <main id="app-main"><router-outlet /></main>
 <footer dantasFooter [generatedAt]="site.generatedAt()" (favoritesRequested)="favorites()"></footer>
-<aside dantasPrivacySettings></aside>
 <div class="toast" [class.show]="notifications.toast()" id="toast" role="status" aria-live="polite">{{notifications.toast()}}</div>

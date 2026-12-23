@@ -9,13 +9,12 @@ import { categoryName } from '@features/recipes/domain/recipe-category';
 import { external } from '@shared/utils/links';
 import { fallbackRecipeImage } from '@features/recipes/ui/recipe-image-fallback';
 import { quantity } from '@shared/utils/format';
-import { CookingTimer } from '@features/recipes/ui/cooking-timer/cooking-timer.component';
 import { RecipeLearning } from '@features/recipes/data-access/recipe-learning.service';
 import { RecipeStep } from '@features/recipes/ui/recipe-step/recipe-step.component';
 import type { StepPhoto } from '@features/recipes/domain/recipe-learning';
 import { Ingredient } from '@features/recipes/domain/recipe.model';
 @Component({
-  imports: [RouterLink, RecipeCard, CookingTimer, RecipeStep],
+  imports: [RouterLink, RecipeCard, RecipeStep],
   templateUrl: './recipe-detail.page.html',
 })
 export class RecipeDetail {
@@ -67,5 +66,6 @@ export class RecipeDetail {
   scale(delta: number) {
     this.servings.update((v) => Math.max(1, Math.min(40, v + delta)));
   }
+  readonly photoCredit=(credit?:string)=>credit?.replace(/(?:imagem|foto|fotografia) ilustrativa/gi,"foto de referência");
   readonly fallback = fallbackRecipeImage;
 }
