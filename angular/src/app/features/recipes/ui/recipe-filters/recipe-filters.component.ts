@@ -6,10 +6,10 @@ export class RecipeFilters {
   readonly filters=input.required<Filters>();
   readonly categories=input.required<{id:string;label:string}[]>();
   readonly searchFields=input.required<SearchField[]>();
-  readonly change=output<Filters>();
+  readonly filtersChanged=output<Filters>();
   readonly selectFields=input.required<{field:'difficulty'|'time';label:string;options:string[][]}[]>();
   patch(field:keyof Filters,value:string){
-    this.change.emit({...this.filters(),[field]:value,...(field==='category'?{subcategory:''}:{})});
+    this.filtersChanged.emit({...this.filters(),[field]:value,...(field==='category'?{subcategory:''}:{})});
   }
-  reset(){this.change.emit(defaultFilters())}
+  reset(){this.filtersChanged.emit(defaultFilters())}
 }
