@@ -1,4 +1,4 @@
-{{instruction()}}
+<span class="step-instruction">{{instruction()}}</span>
 @if(guide();as g){
   <details class="step-guide"><summary>Ponto e correções</summary>
     <p><strong>Ponto esperado:</strong> {{g.point}}</p>
@@ -7,12 +7,12 @@
   </details>
 }
 @if(photos().length){
-  <details class="step-photo-list" open><summary>Fotos da etapa ({{photos().length}})</summary>
+  <div class="step-photo-list">
     @for(photo of photos();track photo.src){
       <figure class="step-media">
         <img [src]="photo.src" [alt]="photo.caption" [width]="photo.width" [height]="photo.height" loading="lazy" decoding="async">
-        <figcaption><strong>{{photo.caption}}</strong><details class="photo-source"><summary>Fonte da foto de referência</summary><p>{{photo.author}} · <a [href]="photo.url" target="_blank" rel="noopener noreferrer">Fonte</a> · <a [href]="photo.licenseUrl" target="_blank" rel="noopener noreferrer">{{photo.license}}</a> · Redimensionada para web.</p></details></figcaption>
+        <figcaption>{{photo.caption}} @if(photo.kind==='generated'){<small class="generated-label">Imagem demonstrativa gerada por IA</small>}</figcaption>
       </figure>
     }
-  </details>
+  </div>
 }

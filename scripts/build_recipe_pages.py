@@ -11,6 +11,7 @@ from xml.etree.ElementTree import Element, SubElement, ElementTree
 
 from build_dataset import assemble
 from validate_recipe_photos import load_photos
+from build_image_licenses import generate_image_licenses
 
 BASE = "https://iamdanieldantas.github.io/dantas-cozinha/"
 
@@ -56,26 +57,17 @@ def generate(destination: Path) -> int:
                 photo=photo_data["assets"][photo_id]
                 src="../../"+escape(photo["src"],quote=True)
                 caption=escape(photo["caption"])
-                author=escape(photo["author"])
-                source_url=escape(photo["url"],quote=True)
-                license_url=escape(photo["licenseUrl"],quote=True)
-                license_name=escape(photo["license"])
-                images.append(f'<figure class="recipe-step-photo"><img src="{src}" alt="{caption}" width="{photo["width"]}" height="{photo["height"]}" loading="lazy" decoding="async"><figcaption>{caption}<details><summary>Fonte da foto de referência</summary>{author} · <a href="{source_url}">Fonte</a> · <a href="{license_url}">{license_name}</a> · Redimensionada para web.</details></figcaption></figure>')
-            return '<details open><summary>Fotos da etapa</summary>' + "".join(images) + '</details>'
-        instructions = "".join("<li>" + escape(step) + step_photos(i) + "</li>" for i,step in enumerate(steps,1))
+                label = '<small class="generated-label">Imagem demonstrativa gerada por IA</small>' if photo.get("kind") == "generated" else ""
+                images.append(f'<figure class="recipe-step-photo"><img src="{src}" alt="{caption}" width="{photo["width"]}" height="{photo["height"]}" loading="lazy" decoding="async"><figcaption>{caption}{label}</figcaption></figure>')
+            return '<div class="step-photo-list">' + "".join(images) + '</div>'
+        instructions = "".join("<li><span>" + escape(step) + "</span>" + step_photos(i) + "</li>" for i,step in enumerate(steps,1))
         ingredient_html = "".join("<li>" + escape(item) + "</li>" for item in ingredients)
         app_url = BASE + "#receita/" + quote(slug)
         image_url = recipe.get("image", "")
         parsed_image = urlparse(image_url) if isinstance(image_url, str) else None
         image_html = ""
         if parsed_image and parsed_image.scheme == "https" and parsed_image.netloc:
-            image_credit = escape(re.sub(r"(?:imagem|foto|fotografia) ilustrativa", "foto de referência", recipe.get("imageCredit") or "Autoria não informada", flags=re.I))
-            image_source_url = recipe.get("imageSourceUrl", "")
-            image_license_url = recipe.get("imageLicenseUrl", "")
-            source_link = (f'<a href="{escape(image_source_url, quote=True)}" rel="noopener noreferrer">fonte da imagem</a>' if urlparse(image_source_url).scheme == "https" and urlparse(image_source_url).netloc else "")
-            license_link = (f'<a href="{escape(image_license_url, quote=True)}" rel="noopener noreferrer">licença</a>' if urlparse(image_license_url).scheme == "https" and urlparse(image_license_url).netloc else "")
-            attribution_links = " · ".join(link for link in (source_link, license_link) if link)
-            image_html = f'<figure class="recipe-hero"><img src="{escape(image_url, quote=True)}" alt="{title}" loading="eager"><figcaption><details><summary>Fonte da foto</summary>{image_credit} {("· " + attribution_links) if attribution_links else ""}</details></figcaption></figure>'
+            image_html = f'<figure class="recipe-hero"><img src="{escape(image_url, quote=True)}" alt="{title}" loading="eager"></figure>'
         source_url = recipe.get("sourceUrl", "")
         parsed_source = urlparse(source_url) if isinstance(source_url, str) else None
         source_link = (f'<details><summary>Fonte da receita</summary><p><a href="{escape(source_url, quote=True)}" rel="noopener noreferrer">{escape(recipe.get("source") or "Fonte original")}</a></p></details>' if parsed_source and parsed_source.scheme == "https" and parsed_source.netloc else "")
@@ -102,18 +94,19 @@ def generate(destination: Path) -> int:
 <meta property="og:title" content="{title} • Dantas Cozinha"><meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{structured}</script>
-<style>body{{margin:0;background:#faf6ef;color:#33342d;font:16px/1.75 system-ui,sans-serif}}main{{max-width:780px;margin:0 auto;padding:32px 22px 70px}}h1,h2{{font-family:Georgia,serif;color:#2e4838;line-height:1.2}}h1{{font-size:clamp(34px,5vw,54px)}}a{{color:#a54d2f}}.brand{{font-weight:750;color:#2e4838}}.intro{{font-size:18px}}.panel{{background:#fffdf8;border:1px solid #e9e3d9;border-radius:18px;padding:24px;margin:25px 0}}.recipe-hero{{margin:24px 0}}.recipe-hero img{{display:block;width:100%;height:auto;border-radius:16px}}.recipe-hero figcaption,.recipe-step-photo figcaption{{font-size:13px;color:#68685f;margin-top:8px}}.recipe-step-photo{{margin:12px 0}}.recipe-step-photo img{{max-width:100%;height:auto;border-radius:10px}}summary{{cursor:pointer;font-weight:650;color:#2e4838}}li{{margin-bottom:9px}}a:focus-visible{{outline:3px solid #a54d2f;outline-offset:3px}}</style>
+<style>body{{margin:0;background:#faf6ef;color:#33342d;font:16px/1.75 system-ui,sans-serif}}main{{max-width:780px;margin:0 auto;padding:32px 22px 70px}}h1,h2{{font-family:Georgia,serif;color:#2e4838;line-height:1.2}}h1{{font-size:clamp(34px,5vw,54px)}}a{{color:#a54d2f}}.brand{{font-weight:750;color:#2e4838}}.intro{{font-size:18px}}.panel{{background:#fffdf8;border:1px solid #e9e3d9;border-radius:18px;padding:24px;margin:25px 0}}.recipe-hero{{margin:24px 0}}.recipe-hero img{{display:block;width:100%;height:auto;border-radius:16px}}.recipe-hero figcaption,.recipe-step-photo figcaption{{font-size:13px;color:#68685f;margin-top:8px}}.recipe-step-photo{{margin:12px 0}}.recipe-step-photo img{{display:block;width:100%;height:auto;border-radius:10px}}.step-photo-list{{display:grid;gap:12px;margin-top:14px}}.recipe-step-photo{{margin:0}}.generated-label{{display:block;color:#68685f;font-size:12px}}.prep-panel ol{{list-style:none;counter-reset:step;padding:0}}.prep-panel ol>li{{padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid #e9e3d9;overflow-wrap:anywhere}}.prep-panel ol>li::before{{counter-increment:step;content:counter(step);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;margin:0 9px 3px 0;background:#e7ecdf;color:#2e4838;font-weight:700;vertical-align:middle}}@media(max-width:660px){{main{{padding:20px 10px 50px}}.panel{{padding:16px 12px}}}}summary{{cursor:pointer;font-weight:650;color:#2e4838}}li{{margin-bottom:9px}}a:focus-visible{{outline:3px solid #a54d2f;outline-offset:3px}}</style>
 </head><body><main><nav aria-label="Navegação"><a class="brand" href="{BASE}">Dantas Cozinha</a> / Receitas</nav>
 <article><h1>{title}</h1><p class="intro">{description}</p>{image_html}
 <p>Rendimento: {escape(str(recipe.get("servingsLabel") or str(recipe.get("servings", "Não informado")) + " porções"))}</p>
 <details class="panel" open><summary>Ingredientes</summary><ul>{ingredient_html}</ul></details>
-<details class="panel" open><summary>Modo de preparo</summary><ol>{instructions}</ol></details>
+<details class="panel prep-panel" open><summary>Modo de preparo</summary><ol>{instructions}</ol></details>
 <p><a href="{app_url}">Abrir versão interativa: ajustar porções, salvar favoritos e planejar</a></p>
-{source_link}</article></main></body></html>"""
+{source_link}</article><footer><small><a href="../../licencas-de-imagens/">Licenças de imagens</a></small></footer></main></body></html>"""
         target = destination / "receitas" / slug / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page, encoding="utf-8")
         SubElement(SubElement(sitemap, "url"), "loc").text = url
+    generate_image_licenses(destination, recipes, photo_data)
     ElementTree(sitemap).write(destination / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     return len(seen)
 

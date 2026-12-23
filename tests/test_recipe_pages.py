@@ -9,6 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 from build_dataset import assemble
 from build_recipe_pages import generate, BASE
+from validate_recipe_photos import load_photos
 
 
 class RecipePagesTests(unittest.TestCase):
@@ -22,6 +23,8 @@ class RecipePagesTests(unittest.TestCase):
             locs=[x.text for x in sitemap.findall(".//s:loc",ns)]
             self.assertEqual(len(locs),len(recipes)+1)
             self.assertIn(BASE,locs)
+            data=load_photos(assemble())
+            licenses=(out/"licencas-de-imagens"/"index.html").read_text(encoding="utf-8")
             for recipe in recipes:
                 page=out/"receitas"/recipe["id"]/"index.html"
                 self.assertTrue(page.is_file())
@@ -29,6 +32,21 @@ class RecipePagesTests(unittest.TestCase):
                 self.assertIn('application/ld+json',html)
                 self.assertIn('rel="canonical"',html)
                 self.assertIn('#receita/'+recipe["id"],html)
+                refs=[key for step in data["recipes"][recipe["id"]] for key in step["photos"]]
+                self.assertGreaterEqual(len(set(refs)),2)
+                self.assertEqual(html.count('class="recipe-step-photo"'),len(refs))
+                self.assertNotIn('Fonte da foto',html)
+                self.assertNotIn('<summary>Fotos da etapa',html)
+                self.assertIn('../../licencas-de-imagens/',html)
+                for key in refs:
+                    photo=data["assets"][key]
+                    self.assertIn(photo["src"],html)
+                    if photo.get("kind")=="generated":
+                        self.assertIn("Imagem demonstrativa gerada por IA",html)
+                    elif photo["license"].startswith("CC BY"):
+                        self.assertIn(photo["url"],licenses)
+                        self.assertIn(photo["licenseUrl"],licenses)
+                        self.assertNotIn(photo["url"],html)
 
 if __name__=="__main__":
     unittest.main()

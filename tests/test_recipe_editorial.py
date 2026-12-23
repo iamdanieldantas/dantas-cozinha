@@ -32,10 +32,10 @@ class RecipeEditorialTests(unittest.TestCase):
         self.assertIn("licença",app)
 
     def test_static_recipe_pages_render_image_license_attribution(self):
-        builder=(ROOT/"scripts"/"build_recipe_pages.py").read_text(encoding="utf-8")
+        builder=(ROOT/"scripts"/"build_image_licenses.py").read_text(encoding="utf-8")
         self.assertIn("imageLicenseUrl",builder)
         self.assertIn("imageSourceUrl",builder)
-        self.assertIn("recipe-hero",builder)
+        self.assertIn("licencas-de-imagens",builder)
 
 if __name__=="__main__":
     unittest.main()

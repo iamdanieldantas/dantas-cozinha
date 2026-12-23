@@ -28,3 +28,7 @@ Fonte canônica: assets/data.js (window.DANTAS_DATA). Não executar seed_content
 ## Fluxo
 
 Planejar → padronizar → validar esquema → testar navegação → auditar fonte e direitos → PR com evidências → revisão humana → merge manual.
+
+## Imagens de preparo
+
+Cada receita publicada deve ter pelo menos duas imagens de preparo distintas associadas a etapas em `content/recipe-photos.json`. Fotografias externas exigem verificação de correspondência, direitos e metadados de origem; atribuições obrigatórias são exibidas no registro público de licenças, acessível no rodapé. Imagens demonstrativas geradas por IA recebem a marcação `kind: generated` e indicação explícita na receita, nunca uma autoria ou URL inventada. Não confundir a demonstração visual com teste culinário. Validar o orçamento de bytes e manter carregamento sob demanda.

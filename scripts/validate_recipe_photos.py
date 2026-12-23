@@ -1,4 +1,4 @@
-"""Validate real, attributed preparation photos and the audit of every recipe."""
+"""Validate preparation imagery, provenance and minimum recipe coverage."""
 import json
 import re
 from pathlib import Path
@@ -15,10 +15,16 @@ def load_photos(source):
         f=ROOT/photo['src']
         assert f.is_file() and 0<f.stat().st_size<=100_000, id
         assert f.read_bytes()[:4]==b'RIFF' and f.read_bytes()[8:12]==b'WEBP', id
-        assert all(photo.get(k) for k in ('caption','author','license','url','licenseUrl','width','height')), id
-        assert photo['license'] in ('CC BY 2.0','CC BY-SA 2.0','CC BY-SA 3.0','CC BY-SA 4.0','CC0 1.0','Domínio público'),id
-        assert urlparse(photo['url']).scheme=='https' and urlparse(photo['url']).hostname=='commons.wikimedia.org',id
-        assert urlparse(photo['licenseUrl']).scheme=='https',id
+        assert all(photo.get(k) for k in ('caption','width','height')), id
+        assert all(type(photo[k]) is int and photo[k]>0 for k in ('width','height')), id
+        if photo.get('kind')=='generated':
+            assert photo.get('origin') and not any(photo.get(k) for k in ('author','license','url','licenseUrl')),id
+        else:
+            assert photo.get('kind') in (None,'photo'),id
+            assert all(photo.get(k) for k in ('author','license','url','licenseUrl')),id
+            assert photo['license'] in ('CC BY 2.0','CC BY-SA 2.0','CC BY-SA 3.0','CC BY-SA 4.0','CC0 1.0','Domínio público'),id
+            assert urlparse(photo['url']).scheme=='https' and urlparse(photo['url']).hostname=='commons.wikimedia.org',id
+            assert urlparse(photo['licenseUrl']).scheme=='https',id
     used=set()
     for id,entries in data['recipes'].items():
         steps=set(); recipe_assets=set()
@@ -28,6 +34,7 @@ def load_photos(source):
             assert e['target'].strip(),id
             assert len(ids)==len(set(ids)) and set(ids)<=set(assets) and not (recipe_assets&set(ids)),id
             steps.add(step); recipe_assets.update(ids)
+        assert len(recipe_assets)>=2, f'{id}: mínimo de duas imagens de preparo distintas'
         used.update(recipe_assets)
         assert sum((ROOT/assets[x]['src']).stat().st_size for x in recipe_assets)<=500_000,id
     assert used==set(assets),'Unused photo asset'
