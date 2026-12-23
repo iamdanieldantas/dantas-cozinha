@@ -4,25 +4,30 @@
       "id": "entrada",
       "label": "Entrada",
       "subcategories": [
-        "Entradas frias",
-        "Entradas quentes",
-        "Pães e bruschettas",
+        "Acompanhamentos",
+        "Molhos",
+        "Pães",
         "Saladas",
-        "Sopas e cremes"
+        "Sopas",
+        "Vegetarianos"
       ]
     },
     {
       "id": "principal",
       "label": "Prato principal",
       "subcategories": [
+        "Acompanhamentos",
         "Aves",
-        "Carnes bovinas",
-        "Peixes e frutos do mar",
+        "Carnes",
         "Massas",
+        "Molhos",
+        "Ovos",
+        "Peixes e frutos do mar",
         "Risotos",
-        "Vegetarianos",
+        "Sanduíches",
+        "Sopas",
         "Tortas e salgados",
-        "Sanduíches"
+        "Vegetarianos"
       ]
     },
     {
@@ -30,13 +35,10 @@
       "label": "Sobremesa",
       "subcategories": [
         "Bolos",
-        "Brownies",
-        "Tortas",
-        "Cookies e biscoitos",
-        "Cremes e mousses",
+        "Cookies",
+        "Doces",
         "Pudins",
-        "Sobremesas geladas",
-        "Doces"
+        "Tortas"
       ]
     }
   ],
@@ -51,7 +53,7 @@
     },
     "aula-cantinho-tiramisu-taca": {
       "category": "sobremesa",
-      "subcategory": "Sobremesas geladas",
+      "subcategory": "Doces",
       "lessons": [
         "tec-1"
       ]
@@ -65,9 +67,12 @@
     },
     "curadoria-bruschetta-de-tomate": {
       "category": "entrada",
-      "subcategory": "Pães e bruschettas",
+      "subcategory": "Pães",
       "lessons": [
         "tec-2"
+      ],
+      "additionalSubcategories": [
+        "Vegetarianos"
       ]
     },
     "curadoria-salada-caprese-classica": {
@@ -79,10 +84,14 @@
     },
     "curadoria-guacamole": {
       "category": "entrada",
-      "subcategory": "Entradas frias",
+      "subcategory": "Molhos",
       "lessons": [
         "escola-facas-cortes",
         "tec-4"
+      ],
+      "additionalSubcategories": [
+        "Acompanhamentos",
+        "Vegetarianos"
       ]
     },
     "curadoria-salada-de-grao-de-bico-com-frango-no-pote": {
@@ -119,7 +128,7 @@
     },
     "curadoria-escondidinho-de-mandioca-com-carne-seca": {
       "category": "principal",
-      "subcategory": "Carnes bovinas",
+      "subcategory": "Carnes",
       "lessons": [
         "escola-metodos-coccao"
       ]
@@ -147,7 +156,7 @@
     },
     "curadoria-brownie": {
       "category": "sobremesa",
-      "subcategory": "Brownies",
+      "subcategory": "Doces",
       "lessons": [
         "escola-metodos-coccao"
       ]
@@ -175,7 +184,7 @@
     },
     "curadoria-cookie-com-gotas-de-chocolate": {
       "category": "sobremesa",
-      "subcategory": "Cookies e biscoitos",
+      "subcategory": "Cookies",
       "lessons": [
         "tec-5",
         "escola-metodos-coccao"
@@ -183,14 +192,14 @@
     },
     "curadoria-cookie-brownie": {
       "category": "sobremesa",
-      "subcategory": "Cookies e biscoitos",
+      "subcategory": "Cookies",
       "lessons": [
         "tec-5"
       ]
     },
     "curadoria-pao-de-queijo": {
       "category": "entrada",
-      "subcategory": "Pães e bruschettas",
+      "subcategory": "Pães",
       "lessons": [
         "escola-metodos-coccao"
       ]
@@ -211,7 +220,7 @@
     },
     "curadoria-brownie-chocolate-queijo-flavio-federico": {
       "category": "sobremesa",
-      "subcategory": "Brownies",
+      "subcategory": "Doces",
       "lessons": [
         "escola-metodos-coccao"
       ]
@@ -232,7 +241,7 @@
     },
     "aula-cantinho-prime-rib": {
       "category": "principal",
-      "subcategory": "Carnes bovinas",
+      "subcategory": "Carnes",
       "lessons": [
         "tec-2",
         "escola-metodos-coccao"
@@ -240,7 +249,7 @@
     },
     "aula-cantinho-cookie-skillet": {
       "category": "sobremesa",
-      "subcategory": "Cookies e biscoitos",
+      "subcategory": "Cookies",
       "lessons": [
         "tec-5",
         "escola-metodos-coccao"
@@ -248,7 +257,7 @@
     },
     "adaptacao-brownie-forma-20x30": {
       "category": "sobremesa",
-      "subcategory": "Brownies",
+      "subcategory": "Doces",
       "lessons": [
         "escola-metodos-coccao"
       ]
@@ -262,9 +271,12 @@
     },
     "selecao-2026-11-02-focaccia-sem-sova": {
       "category": "entrada",
-      "subcategory": "Pães e bruschettas",
+      "subcategory": "Pães",
       "lessons": [
         "tec-1"
+      ],
+      "additionalSubcategories": [
+        "Vegetarianos"
       ]
     },
     "selecao-2026-11-09-risoto-cogumelos-salsinha": {

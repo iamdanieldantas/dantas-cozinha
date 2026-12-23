@@ -17,7 +17,8 @@
             "baseHref": "./",
             "styles": [
               "public/assets/styles.css",
-              "src/recipe-learning.css"
+              "src/app/features/recipes/pages/recipe-detail/recipe-detail.page.css",
+              "src/motion.css"
             ],
             "assets": [
               {

@@ -1,5 +1,9 @@
 <div class="announcement">✦ Pequenos rituais, grandes sabores. Bem-vindo à sua cozinha.</div>
-<header dantasHeader [menu]="menu()" [favoriteCount]="preferences.favorites().length" (toggleMenu)="menu.set(!menu())" (favoritesRequested)="favorites()"></header>
-<main id="app-main"><router-outlet /></main>
+<header dantasHeader [menu]="menu()" [favoriteCount]="preferences.favorites().length" (toggleMenu)="menu.set(!menu())" (closeMenu)="menu.set(false)" (favoritesRequested)="favorites()"></header>
+@if(loading()){<div class="route-loading-bar" aria-hidden="true"></div>}
+<main id="app-main" [attr.aria-busy]="loading()">
+  @if(loading() && !ready()){<div class="route-skeleton shell" aria-hidden="true"><span></span><span></span><span></span></div>}
+  <router-outlet />
+</main>
 <footer dantasFooter [generatedAt]="site.generatedAt()" (favoritesRequested)="favorites()"></footer>
 <div class="toast" [class.show]="notifications.toast()" id="toast" role="status" aria-live="polite">{{notifications.toast()}}</div>

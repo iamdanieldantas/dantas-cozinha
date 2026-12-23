@@ -1,0 +1,38 @@
+.step-media{margin:12px 0;max-width:100%}
+.step-media img,.step-media video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#f2e8db;border-radius:10px}
+.step-media figcaption,.step-media p{font-size:12px;line-height:1.5;color:var(--muted);margin:5px 0}
+.step-guide{margin:12px 0 0;padding:12px;background:#f1eee2;border-left:3px solid #aa5335;border-radius:8px}
+.step-guide p{margin:5px 0;color:var(--forest);font-size:13px;line-height:1.5}
+
+.step-photo-list{display:grid;gap:12px;margin-top:14px;min-width:0}
+.step-photo-list .step-media{margin:0;min-width:0}
+.step-photo-list .step-media img{aspect-ratio:auto;width:100%;object-fit:contain}
+.recipe-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none}
+.recipe-disclosure>summary h2{margin:0}
+.recipe-disclosure>summary::after{content:"+";font-size:22px;color:var(--forest)}
+.recipe-disclosure[open]>summary::after{content:"−"}
+.recipe-disclosure>summary::-webkit-details-marker{display:none}
+.step-guide>summary,.recipe-source>summary{cursor:pointer;color:var(--forest)}
+.step-guide>summary{font-weight:650;font-size:13px;min-height:38px;padding:8px 0}
+.recipe-source{font-size:12px;color:var(--muted)}
+.recipe-source{margin:18px 0}
+
+
+/* Step marker shares only the first text line: guides and media start at the
+   full content edge, without a permanent numbering gutter. */
+.recipe-detail-page .detail-content{grid-template-columns:minmax(0,1fr);gap:28px}
+.recipe-detail-page .detail-steps li{padding:0 0 20px;min-width:0}
+.recipe-detail-page .detail-steps li::before{position:static;display:inline-grid;vertical-align:middle;margin:0 9px 3px 0;width:30px;height:30px}
+.recipe-detail-page .step-instruction{overflow-wrap:anywhere}
+.step-photo-list .step-media img{display:block;width:100%;height:auto;aspect-ratio:auto}
+.generated-label{display:block;font-size:11px;color:#68685f;font-weight:400}
+@media(max-width:660px){
+  .recipe-detail-page .detail-shell{padding-inline:10px}
+  .recipe-detail-page .detail-content{padding:18px 12px;gap:18px}
+  .recipe-detail-page .detail-steps li{font-size:15px}
+  .recipe-detail-page .detail-breadcrumb{flex-wrap:wrap}
+}
+@media(min-width:900px){
+  .recipe-detail-page .detail-content{max-width:980px;margin-inline:auto}
+  .step-photo-list:has(>figure:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+}

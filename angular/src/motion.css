@@ -1,0 +1,70 @@
+/* Shared motion tokens: no JS animation loops, no layout shifts in the catalog. */
+:root {
+  --motion-fast: 150ms;
+  --motion-normal: 220ms;
+  --motion-slow: 280ms;
+  --motion-ease: cubic-bezier(.2,.75,.25,1);
+}
+.page.active { animation: page-arrive var(--motion-normal) var(--motion-ease) both; }
+@keyframes page-arrive { from { opacity: .55; } to { opacity: 1; } }
+
+.select-trigger { transition: background-color var(--motion-fast) ease; }
+.select-chevron { transition: transform var(--motion-normal) var(--motion-ease); }
+.select-panel {
+  transition: grid-template-rows var(--motion-normal) var(--motion-ease),
+    opacity var(--motion-fast) ease, visibility 0s var(--motion-normal);
+}
+.select-panel.is-open { transition-delay: 0s; }
+.select-options button { transition: background-color var(--motion-fast) ease; }
+
+#recipe-list .recipe-card, #recipe-list .empty-state {
+  animation: card-arrive var(--motion-normal) var(--motion-ease) both;
+}
+@keyframes card-arrive { from { opacity: .35; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+.recipe-card .heart { transition: background-color var(--motion-fast) ease, color var(--motion-fast) ease, scale var(--motion-fast) var(--motion-ease); }
+.recipe-card .heart:active { scale: .92; }
+.recipe-card .heart.saved { animation: heart-save var(--motion-slow) var(--motion-ease); }
+@keyframes heart-save { 0%,100% { scale: 1; } 45% { scale: 1.12; } }
+
+.recipe-card .recipe-photo { overflow: hidden; }
+.recipe-card .recipe-photo img { transition: transform var(--motion-slow) var(--motion-ease); }
+@media (hover: hover) and (pointer: fine) {
+  .recipe-card .recipe-photo a:hover img { transform: scale(1.035); }
+}
+@media (max-width: 800px) {
+  .header .nav {
+    display: flex; position: absolute; left: auto; right: 12px; top: 100%;
+    width: min(340px, calc(100vw - 24px)); max-height: calc(100dvh - 100px);
+    padding: 10px 18px; overflow: auto; gap: 0;
+    background: var(--paper); border: 1px solid var(--line); border-radius: 0 0 14px 14px;
+    visibility: hidden; opacity: 0; pointer-events: none; transform: translateX(10px);
+    transition: opacity var(--motion-fast) ease, transform var(--motion-normal) var(--motion-ease),
+      visibility 0s var(--motion-normal);
+  }
+  .header .nav.open { visibility: visible; opacity: 1; pointer-events: auto; transform: none; transition-delay: 0s; }
+  .header .nav a { padding: 12px 4px; min-height: 44px; }
+  .header .nav a:not(:last-child) { border-bottom: 1px solid var(--line); }
+}
+.route-loading-bar {
+  position: fixed; z-index: 21; left: 0; right: 0; top: 0; height: 3px; pointer-events: none;
+  background: var(--sand); animation: loading-reveal var(--motion-fast) 150ms both;
+}
+.route-loading-bar::before {
+  content: ""; display: block; height: 100%; width: 35%; border-radius: 4px; background: var(--rust);
+  animation: loading-travel 850ms ease-in-out infinite alternate;
+}
+@keyframes loading-travel { from { transform: translateX(0); } to { transform: translateX(185%); } }
+@keyframes loading-reveal { from { opacity: 0; } to { opacity: 1; } }
+.route-skeleton { padding-block: 64px; min-height: 48vh; animation: loading-reveal var(--motion-fast) 150ms both; }
+.route-skeleton span { display: block; height: 25px; border-radius: 8px; background: var(--sand); max-width: 430px; margin-bottom: 15px; }
+.route-skeleton span:first-child { height: 48px; max-width: 570px; }
+.route-skeleton span:last-child { height: 130px; max-width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+  .page.active, #recipe-list .recipe-card, #recipe-list .empty-state, .recipe-card .heart.saved,
+  .route-skeleton, .route-loading-bar, .route-loading-bar::before { animation: none !important; }
+  .select-panel, .select-chevron, .select-trigger, .select-options button,
+  .recipe-card .heart, .recipe-card .recipe-photo img, .header .nav { transition: none !important; }
+  .recipe-card .recipe-photo a:hover img, .header .nav { transform: none; }
+  .recipe-card .heart:active { scale: 1; }
+  .route-loading-bar::before { width: 100%; }
+}

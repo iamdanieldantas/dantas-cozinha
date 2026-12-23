@@ -1,53 +1,58 @@
-"""Prevent regressions in expanded visual coverage during the editorial migration."""
+"""All published recipes must have four distinct preparation photos and a final image."""
+import copy
 import json
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-# Existing editorial backlog only; new recipes must satisfy the full target.
-PENDING_MINIMUM = {
-    "curadoria-bruschetta-de-tomate": 3,
-    "curadoria-salada-caprese-classica": 3,
-    "curadoria-guacamole": 3,
-    "curadoria-salada-de-grao-de-bico-com-frango-no-pote": 3,
-    "curadoria-risoto-de-funghi": 3,
-    "curadoria-escondidinho-de-mandioca-com-carne-seca": 3,
-    "curadoria-bolo-de-cenoura-com-cobertura-de-chocolate": 3,
-    "curadoria-brigadeiro": 2,
-    "curadoria-pudim-de-leite": 2,
-    "curadoria-bolo-classico-de-chocolate": 3,
-    "curadoria-cookie-brownie": 3,
-    "curadoria-pao-de-queijo": 2,
-    "curadoria-macarrao-molho-tomate-pressao": 2,
-    "curadoria-brownie-chocolate-queijo-flavio-federico": 3,
-    "curadoria-bolo-de-fuba": 3,
-    "aula-cantinho-mini-burger": 3,
-    "aula-cantinho-prime-rib": 2,
-    "aula-cantinho-cookie-skillet": 3,
-    "adaptacao-brownie-forma-20x30": 3,
-    "selecao-2026-11-09-bolo-cenoura-especiarias": 3,
-    "torta-basca-cremosa": 3
-}
-PENDING_LAST = set([
-    "curadoria-salada-de-grao-de-bico-com-frango-no-pote",
-    "curadoria-cookie-brownie",
-    "curadoria-brownie-chocolate-queijo-flavio-federico",
-    "aula-cantinho-prime-rib",
-    "aula-cantinho-cookie-skillet"
-])
+sys.path.insert(0,str(ROOT/'scripts'))
+from validate_recipe_photos import load_photos
+
 
 class ExpandedPhotoCoverageTests(unittest.TestCase):
-    def test_photo_coverage_does_not_regress(self):
-        recipes = json.loads((ROOT / 'content/recipes.json').read_text(encoding='utf-8'))['recipes']
-        photos = json.loads((ROOT / 'content/recipe-photos.json').read_text(encoding='utf-8'))
-        for recipe in recipes:
-            rid = recipe['id']
-            with self.subTest(recipe=rid):
-                entries = photos['recipes'][rid]
-                keys = {key for entry in entries for key in entry['photos']}
-                self.assertGreaterEqual(len(keys), PENDING_MINIMUM.get(rid, 4))
-                if rid not in PENDING_LAST:
-                    self.assertTrue(any(entry['step'] == len(recipe['steps']) and entry['photos'] for entry in entries))
+    def setUp(self):
+        self.source=json.loads((ROOT/'content/recipes.json').read_text(encoding='utf-8'))
+        self.photos=json.loads((ROOT/'content/recipe-photos.json').read_text(encoding='utf-8'))
 
-if __name__ == '__main__':
+    def test_every_recipe_has_four_distinct_photos_and_final_result(self):
+        self.assertEqual(set(self.photos['recipes']), {r['id'] for r in self.source['recipes']})
+        for recipe in self.source['recipes']:
+            rid=recipe['id']
+            with self.subTest(recipe=rid):
+                entries=self.photos['recipes'][rid]
+                paths={self.photos['assets'][key]['src'] for entry in entries for key in entry['photos']}
+                self.assertGreaterEqual(len(paths),4)
+                self.assertTrue(any(entry['step']==len(recipe['steps']) and entry['photos'] for entry in entries))
+        load_photos(self.source)
+
+    def test_validator_rejects_incomplete_coverage(self):
+        recipe=next(r for r in self.source['recipes'] if len(r['steps'])>1)
+        rid=recipe['id']
+        final_step=len(recipe['steps'])
+        def single_photo(entries):
+            entry=next(e for e in entries if e['photos'])
+            return [dict(entry,photos=entry['photos'][:1])]
+        def without_final_photo(entries):
+            final=next(e for e in entries if e['step']==final_step)
+            remaining=[e for e in entries if e['step']!=final_step]
+            if remaining:
+                remaining[0]['photos'].extend(final['photos'])
+            else:
+                remaining=[dict(final,step=1)]
+            return remaining
+        for change,message in [(single_photo,'mínimo de quatro'),(without_final_photo,'última etapa')]:
+            manifest=copy.deepcopy(self.photos)
+            manifest['recipes'][rid]=change(manifest['recipes'][rid])
+            original_read=Path.read_text
+            def read(path,*args,**kwargs):
+                if path==ROOT/'content/recipe-photos.json':
+                    return json.dumps(manifest)
+                return original_read(path,*args,**kwargs)
+            with self.subTest(message=message), patch.object(Path,'read_text',read):
+                with self.assertRaisesRegex(AssertionError,message):
+                    load_photos(self.source)
+
+if __name__=='__main__':
     unittest.main()

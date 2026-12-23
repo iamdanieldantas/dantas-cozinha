@@ -2,7 +2,7 @@
   <div class="search-box"><span aria-hidden="true">⌕</span><input id="recipe-search" type="search" placeholder="Buscar por nome ou ingrediente..." aria-label="Buscar receitas" [value]="filters().query" (input)="patch('query',$any($event.target).value)"></div>
   <div id="recipe-filters" class="category-menu" role="group" aria-label="Categorias">
     @for(c of categories();track c.id){
-      <dantas-searchable-select class="category-row" [class.selected]="filters().category===c.id" [attr.data-filter]="c.id" [id]="'category-'+c.id" [label]="c.label" [categoryRow]="true" [allLabel]="'Todas as receitas'" [options]="c.options" [value]="filters().category===c.id?filters().subcategory:''" (selected)="chooseCategory(c.id,$event)"/>
+      <dantas-searchable-select class="category-row" [class.selected]="filters().category===c.id" [attr.data-filter]="c.id" [id]="'category-'+c.id" [label]="c.label" [categoryRow]="true" [active]="filters().category===c.id" [allLabel]="'Todas as receitas'" [options]="c.options" [value]="filters().category===c.id?filters().subcategory:''" (selected)="chooseCategory(c.id,$event)"/>
     }
   </div>
   <div class="filter-actions">
