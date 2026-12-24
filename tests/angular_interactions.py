@@ -93,15 +93,37 @@ def run():
                     cid=category['id']
                     trigger=page.locator(f'#category-{cid}')
                     trigger.click()
+                    # The panel stays in the DOM for its closing animation. An
+                    # option count alone does not prove the click was rendered.
+                    expect(trigger).to_have_attribute('aria-expanded','true')
+                    panel=page.locator(f'#category-{cid}-options')
+                    search=panel.locator('input')
+                    expect(panel).to_have_attribute('aria-hidden','false')
+                    expect(search).to_be_focused()
                     expected={label for item in taxonomy['classification'].values() if item['category']==cid for label in [item['subcategory'],*item.get('additionalSubcategories',[])]}
-                    options=page.locator(f'#category-{cid}-options .select-options button')
+                    options=panel.locator('.select-options button')
                     expect(options).to_have_count(1+len(expected))
                     assert set(options.all_text_contents()[1:])==expected,cid
-                    assert page.locator('#recipe-filters .select-trigger[aria-expanded="true"]').count()==1
-                    trigger.press('Escape')
+                    expect(page.locator('#recipe-filters .select-trigger[aria-expanded="true"]')).to_have_count(1)
+                    search.press('Escape')
+                    expect(trigger).to_have_attribute('aria-expanded','false')
                     expect(trigger).to_be_focused()
-                    expect(page.locator(f'#category-{cid}-options')).to_have_attribute('inert','')
-                page.locator('#category-entrada').click()
+                    expect(panel).to_have_attribute('inert','')
+                # Switching directly between categories also closes the prior
+                # dropdown, even while its CSS exit transition is running.
+                entry=page.locator('#category-entrada')
+                principal=page.locator('#category-principal')
+                entry.click()
+                expect(entry).to_have_attribute('aria-expanded','true')
+                expect(page.locator('#category-entrada-options input')).to_be_focused()
+                principal.click()
+                expect(principal).to_have_attribute('aria-expanded','true')
+                expect(entry).to_have_attribute('aria-expanded','false')
+                expect(page.locator('#category-entrada-options')).to_have_attribute('inert','')
+                expect(page.locator('#recipe-filters .select-trigger[aria-expanded="true"]')).to_have_count(1)
+                entry.click()
+                expect(entry).to_have_attribute('aria-expanded','true')
+                expect(principal).to_have_attribute('aria-expanded','false')
                 page.get_by_role('searchbox',name='Pesquisar entrada').fill('paes')
                 expect(page.locator('#category-entrada-options button')).to_have_text('Pães')
                 page.locator('#category-entrada-options button').click()
