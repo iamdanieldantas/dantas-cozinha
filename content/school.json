@@ -162,11 +162,33 @@
       "lesson": [
         {
           "heading": "A brigada e a cadeia de comando",
-          "body": "A brigada de cozinha é uma forma de organizar pessoas, responsabilidades e estações de produção, historicamente associada a Auguste Escoffier. Não é uma hierarquia universal: um restaurante pequeno pode reunir funções, enquanto hotéis e operações grandes podem ter várias cozinhas. Chef executivo supervisiona a operação gastronômica de uma ou mais unidades, quando o cargo existe; chef de cuisine lidera uma cozinha; sous-chef é o segundo na operação, coordena a equipe e substitui o chef. Chef de partie responde por uma praça; demi-chef atua como apoio experiente; commis é profissional em formação. Cozinheiro e auxiliar são nomenclaturas comuns no Brasil, com atribuições definidas por cada estabelecimento. Chef não significa simplesmente qualquer pessoa que cozinha: envolve liderança e responsabilidade."
+          "body": "A brigada de cozinha é uma forma de organizar pessoas, responsabilidades e estações de produção, historicamente associada a Auguste Escoffier. Não é uma hierarquia universal: um restaurante pequeno pode reunir funções, enquanto hotéis e operações grandes podem ter várias cozinhas. Chef executivo supervisiona a operação gastronômica de uma ou mais unidades, quando o cargo existe; chef de cuisine lidera uma cozinha; sous-chef é o segundo na operação, coordena a equipe e substitui o chef. Chef de partie responde por uma praça; demi-chef atua como apoio experiente; commis é profissional em formação. Cozinheiro e auxiliar são nomenclaturas comuns no Brasil, com atribuições definidas por cada estabelecimento. Chef não significa simplesmente qualquer pessoa que cozinha: envolve liderança e responsabilidade.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-brigada.svg",
+              "alt": "Hierarquia de referência: chef de cuisine, sous-chef, chef de partie e equipe de apoio",
+              "caption": "Hierarquia de referência: chef de cuisine, sous-chef, chef de partie e equipe de apoio"
+            }
+          ]
         },
         {
           "heading": "O que é uma praça?",
-          "body": "Praça é a estação de trabalho com equipamentos, ingredientes, mise en place e responsabilidade definidos. Praça quente concentra cocções e finalizações quentes; praça fria ou garde-manger prepara saladas, entradas frias, conservas e outras produções refrigeradas, conforme o menu. A confeitaria ou pâtisserie responde por sobremesas e massas doces. Na brigada clássica, saucier prepara molhos e certas cocções; poissonnier trabalha com peixes; rôtisseur com assados; grillardin com grelhados; entremetier com vegetais, ovos e guarnições. Essas divisões podem não existir separadamente em cozinhas atuais. Uma praça não é um cargo: chef de partie é o cargo de quem pode liderá-la."
+          "body": "Praça é a estação de trabalho com equipamentos, ingredientes, mise en place e responsabilidade definidos. Praça quente concentra cocções e finalizações quentes; praça fria ou garde-manger prepara saladas, entradas frias, conservas e outras produções refrigeradas, conforme o menu. A confeitaria ou pâtisserie responde por sobremesas e massas doces. Na brigada clássica, saucier prepara molhos e certas cocções; poissonnier trabalha com peixes; rôtisseur com assados; grillardin com grelhados; entremetier com vegetais, ovos e guarnições. Essas divisões podem não existir separadamente em cozinhas atuais. Uma praça não é um cargo: chef de partie é o cargo de quem pode liderá-la.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock4661880.webp",
+              "alt": "Cogumelos fatiados sendo salteados na frigideira",
+              "caption": "Cogumelos fatiados sendo salteados na frigideira"
+            },
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock32443613.webp",
+              "alt": "Salada caprese pronta com tomate, muçarela e manjericão",
+              "caption": "Salada caprese pronta com tomate, muçarela e manjericão"
+            }
+          ]
         },
         {
           "heading": "Antes do serviço: recebimento e mise en place",
@@ -269,15 +291,39 @@
       "lesson": [
         {
           "heading": "Antes de começar",
-          "body": "Mise en place significa deixar a bancada e o raciocínio preparados. Leia a receita até o fim, identifique tempos de forno, repouso e refrigeração, e veja quais etapas podem ser feitas em paralelo. Depois pese os ingredientes, separe utensílios e organize a ordem de uso."
+          "body": "Mise en place significa deixar a bancada e o raciocínio preparados. Leia a receita até o fim, identifique tempos de forno, repouso e refrigeração, e veja quais etapas podem ser feitas em paralelo. Depois pese os ingredientes, separe utensílios e organize a ordem de uso.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock3560586.webp",
+              "alt": "Tomate e cebola sendo picados na tábua",
+              "caption": "Tomate e cebola sendo picados na tábua"
+            }
+          ]
         },
         {
           "heading": "Como aplicar na prática",
-          "body": "Separe ingredientes por etapa: massa, recheio e finalização, por exemplo. Deixe o lixo orgânico próximo da bancada, reserve uma tábua para ingredientes crus e outra para alimentos prontos e aqueça o forno apenas no momento adequado."
+          "body": "Separe ingredientes por etapa: massa, recheio e finalização, por exemplo. Deixe o lixo orgânico próximo da bancada, reserve uma tábua para ingredientes crus e outra para alimentos prontos e aqueça o forno apenas no momento adequado.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock5741101.webp",
+              "alt": "Cenoura sendo ralada em tigela",
+              "caption": "Cenoura sendo ralada em tigela"
+            }
+          ]
         },
         {
           "heading": "Um exemplo real",
-          "body": "No risoto, deixe caldo quente, parmesão ralado, funghi hidratado e cebola cortada antes de começar a refogar. Assim, você consegue mexer e controlar a textura sem interromper o cozimento."
+          "body": "No risoto, deixe caldo quente, parmesão ralado, funghi hidratado e cebola cortada antes de começar a refogar. Assim, você consegue mexer e controlar a textura sem interromper o cozimento.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock28703303.webp",
+              "alt": "Risoto sendo mexido durante a cocção",
+              "caption": "Risoto sendo mexido durante a cocção"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -310,11 +356,27 @@
       "lesson": [
         {
           "heading": "Antipasto",
-          "body": "Na tradição italiana, antipasto (plural antipasti) é o serviço que antecede o primo piatto. Pode incluir bruschetta, caponata, queijos, embutidos e vegetais marinados. Normalmente funciona como a entrada do menu italiano."
+          "body": "Na tradição italiana, antipasto (plural antipasti) é o serviço que antecede o primo piatto. Pode incluir bruschetta, caponata, queijos, embutidos e vegetais marinados. Normalmente funciona como a entrada do menu italiano.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock7432994.webp",
+              "alt": "Bruschetta pronta com tomate, alho e manjericão",
+              "caption": "Bruschetta pronta com tomate, alho e manjericão"
+            }
+          ]
         },
         {
           "heading": "Entrada",
-          "body": "É o primeiro prato de uma refeição estruturada, antes do prato principal. Pode ser carpaccio, salada, sopa, tartare ou outra preparação fria ou quente. É uma categoria mais ampla que antipasto."
+          "body": "É o primeiro prato de uma refeição estruturada, antes do prato principal. Pode ser carpaccio, salada, sopa, tartare ou outra preparação fria ou quente. É uma categoria mais ampla que antipasto.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock32443613.webp",
+              "alt": "Salada caprese pronta com tomate, muçarela e manjericão",
+              "caption": "Salada caprese pronta com tomate, muçarela e manjericão"
+            }
+          ]
         },
         {
           "heading": "Couvert",
@@ -326,7 +388,15 @@
         },
         {
           "heading": "Exemplo de sequência italiana",
-          "body": "Aperitivo na chegada; pães e azeite à mesa; burrata com tomate como antipasto/entrada; massa como primo piatto; carne como secondo piatto; tiramisù como dolce. Nem todos os serviços são obrigatórios."
+          "body": "Aperitivo na chegada; pães e azeite à mesa; burrata com tomate como antipasto/entrada; massa como primo piatto; carne como secondo piatto; tiramisù como dolce. Nem todos os serviços são obrigatórios.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock35135510.webp",
+              "alt": "Tiramisù pronto em taças com cacau",
+              "caption": "Tiramisù pronto em taças com cacau"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -367,11 +437,27 @@
       "lesson": [
         {
           "heading": "Panelas e frigideiras",
-          "body": "Uma frigideira larga favorece evaporação e douramento; uma panela alta reduz respingos e acomoda líquidos. O wok permite mover pequenas porções rapidamente, desde que o fogão entregue calor suficiente."
+          "body": "Uma frigideira larga favorece evaporação e douramento; uma panela alta reduz respingos e acomoda líquidos. O wok permite mover pequenas porções rapidamente, desde que o fogão entregue calor suficiente.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock13854062.webp",
+              "alt": "Corte bovino sendo selado em frigideira de ferro",
+              "caption": "Corte bovino sendo selado em frigideira de ferro"
+            }
+          ]
         },
         {
           "heading": "Misturar, retirar e coar",
-          "body": "O fouet dispersa ingredientes e pode incorporar ar. A espátula raspa superfícies e dobra misturas; a escumadeira retira sólidos de um líquido e a concha transfere líquidos. Uma peneira separa partículas."
+          "body": "O fouet dispersa ingredientes e pode incorporar ar. A espátula raspa superfícies e dobra misturas; a escumadeira retira sólidos de um líquido e a concha transfere líquidos. Uma peneira separa partículas.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock7966383.webp",
+              "alt": "Mistura de ingredientes com fouet, referência de técnica",
+              "caption": "Mistura de ingredientes com fouet, referência de técnica"
+            }
+          ]
         },
         {
           "heading": "Materiais",
@@ -427,7 +513,15 @@
         },
         {
           "heading": "Cortes clássicos",
-          "body": "Julienne é um bastão fino; brunoise é um cubo pequeno obtido cortando bastões transversalmente; chiffonade é feita em folhas enroladas e fatiadas. Macédoine usa cubos maiores. As dimensões variam conforme a escola."
+          "body": "Julienne é um bastão fino; brunoise é um cubo pequeno obtido cortando bastões transversalmente; chiffonade é feita em folhas enroladas e fatiadas. Macédoine usa cubos maiores. As dimensões variam conforme a escola.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock3560586.webp",
+              "alt": "Tomate e cebola sendo picados na tábua",
+              "caption": "Tomate e cebola sendo picados na tábua"
+            }
+          ]
         },
         {
           "heading": "Uniformidade e ergonomia",
@@ -486,11 +580,33 @@
       "lesson": [
         {
           "heading": "Calor seco",
-          "body": "Assar, grelhar e saltear favorecem evaporação e, quando a superfície aquece suficientemente, douramento. Saltear usa pouca gordura e contato rápido; fritar usa gordura como meio de transferência de calor."
+          "body": "Assar, grelhar e saltear favorecem evaporação e, quando a superfície aquece suficientemente, douramento. Saltear usa pouca gordura e contato rápido; fritar usa gordura como meio de transferência de calor.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock4661880.webp",
+              "alt": "Cogumelos fatiados sendo salteados na frigideira",
+              "caption": "Cogumelos fatiados sendo salteados na frigideira"
+            },
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock13854062.webp",
+              "alt": "Corte bovino sendo selado em frigideira de ferro",
+              "caption": "Corte bovino sendo selado em frigideira de ferro"
+            }
+          ]
         },
         {
           "heading": "Calor úmido",
-          "body": "Ferver, cozinhar a vapor e escalfar usam água ou vapor. A fervura vigorosa pode danificar ingredientes delicados; o escalfamento utiliza líquido aquecido sem ebulição intensa."
+          "body": "Ferver, cozinhar a vapor e escalfar usam água ou vapor. A fervura vigorosa pode danificar ingredientes delicados; o escalfamento utiliza líquido aquecido sem ebulição intensa.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock5907617.webp",
+              "alt": "Massa cozida sendo escorrida, referência de técnica",
+              "caption": "Massa cozida sendo escorrida, referência de técnica"
+            }
+          ]
         },
         {
           "heading": "Métodos combinados",
@@ -542,15 +658,40 @@
       "lesson": [
         {
           "heading": "O que é a reação de Maillard",
-          "body": "O escurecimento que cria aromas de carne grelhada, pão tostado e cogumelos dourados envolve reações entre aminoácidos e açúcares. Ela é favorecida pela combinação de calor e superfície com pouca umidade; não é a mesma coisa que a caramelização do açúcar."
+          "body": "O escurecimento que cria aromas de carne grelhada, pão tostado e cogumelos dourados envolve reações entre aminoácidos e açúcares. Ela é favorecida pela combinação de calor e superfície com pouca umidade; não é a mesma coisa que a caramelização do açúcar.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/iaa2.webp",
+              "alt": "Fatias de pão douradas e crocantes",
+              "caption": "Fatias de pão douradas e crocantes",
+              "kind": "generated"
+            }
+          ]
         },
         {
           "heading": "Como alcançar uma boa crosta",
-          "body": "Seque a superfície do alimento, use frigideira aquecida e deixe espaço entre as porções. Não mova a carne a cada segundo: dê tempo para formar crosta antes de virar. Ajuste a intensidade do fogo conforme a espessura e evite carbonizar temperos."
+          "body": "Seque a superfície do alimento, use frigideira aquecida e deixe espaço entre as porções. Não mova a carne a cada segundo: dê tempo para formar crosta antes de virar. Ajuste a intensidade do fogo conforme a espessura e evite carbonizar temperos.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock13854062.webp",
+              "alt": "Corte bovino sendo selado em frigideira de ferro",
+              "caption": "Corte bovino sendo selado em frigideira de ferro"
+            }
+          ]
         },
         {
           "heading": "Onde aparece",
-          "body": "Hambúrguer, prime rib e cogumelos para risoto são ótimos exercícios. Observe que a água acumulada na frigideira produz vapor e atrasa o dourado."
+          "body": "Hambúrguer, prime rib e cogumelos para risoto são ótimos exercícios. Observe que a água acumulada na frigideira produz vapor e atrasa o dourado.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock4661880.webp",
+              "alt": "Cogumelos fatiados sendo salteados na frigideira",
+              "caption": "Cogumelos fatiados sendo salteados na frigideira"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -587,11 +728,28 @@
         },
         {
           "heading": "Extração e corpo",
-          "body": "O calor transfere substâncias solúveis para a água; o colágeno dos tecidos conjuntivos pode se transformar em gelatina. Evite fervura turbulenta quando busca um líquido límpido e retire espuma conforme necessário."
+          "body": "O calor transfere substâncias solúveis para a água; o colágeno dos tecidos conjuntivos pode se transformar em gelatina. Evite fervura turbulenta quando busca um líquido límpido e retire espuma conforme necessário.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/nov2315.webp",
+              "alt": "Funghi hidratado e líquido reservado para o caldo",
+              "caption": "Funghi hidratado e líquido reservado para o caldo",
+              "kind": "generated"
+            }
+          ]
         },
         {
           "heading": "Fundo, caldo e redução",
-          "body": "O vocabulário varia, mas fundo costuma designar uma base pouco salgada, enquanto caldo pode estar pronto para servir. Reduzir concentra sabor e corpo; salgar antes de reduzir dificulta o ajuste posterior."
+          "body": "O vocabulário varia, mas fundo costuma designar uma base pouco salgada, enquanto caldo pode estar pronto para servir. Reduzir concentra sabor e corpo; salgar antes de reduzir dificulta o ajuste posterior.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock28703303.webp",
+              "alt": "Risoto sendo mexido durante a cocção",
+              "caption": "Risoto sendo mexido durante a cocção"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -641,11 +799,33 @@
       "lesson": [
         {
           "heading": "Redução",
-          "body": "A redução concentra um molho pela evaporação da água, intensificando sabores e também o sal. Funciona bem em molhos de tomate e fundos de carne; mexa quando necessário para evitar que grudem."
+          "body": "A redução concentra um molho pela evaporação da água, intensificando sabores e também o sal. Funciona bem em molhos de tomate e fundos de carne; mexa quando necessário para evitar que grudem.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock6287472.webp",
+              "alt": "Molho bolonhesa durante o preparo na panela",
+              "caption": "Molho bolonhesa durante o preparo na panela"
+            }
+          ]
         },
         {
           "heading": "Roux",
-          "body": "Roux é a combinação de farinha e gordura aquecidas em proporções próximas. Cozinhe a farinha com manteiga por alguns instantes e incorpore leite ou caldo gradualmente para criar molho branco sem grumos."
+          "body": "Roux é a combinação de farinha e gordura aquecidas em proporções próximas. Cozinhe a farinha com manteiga por alguns instantes e incorpore leite ou caldo gradualmente para criar molho branco sem grumos.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-roux.svg",
+              "alt": "Roux claro, louro e marrom",
+              "caption": "Roux claro, louro e marrom"
+            },
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock7696493.webp",
+              "alt": "Referência de textura de molho branco cremoso na panela",
+              "caption": "Referência de textura de molho branco cremoso na panela"
+            }
+          ]
         },
         {
           "heading": "Amido em suspensão",
@@ -698,7 +878,15 @@
         },
         {
           "heading": "Ajuste e recuperação",
-          "body": "Adicione líquido progressivamente enquanto mistura. Se surgirem grumos, retire do fogo, bata e, se necessário, passe por peneira. Um molho muito grosso pode ser diluído aos poucos com o líquido compatível."
+          "body": "Adicione líquido progressivamente enquanto mistura. Se surgirem grumos, retire do fogo, bata e, se necessário, passe por peneira. Um molho muito grosso pode ser diluído aos poucos com o líquido compatível.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock7696493.webp",
+              "alt": "Referência de textura de molho branco cremoso na panela",
+              "caption": "Referência de textura de molho branco cremoso na panela"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -752,11 +940,28 @@
         },
         {
           "heading": "Maionese e molhos",
-          "body": "Para maionese, adicione o óleo lentamente sobre a fase aquosa enquanto bate. Se a mistura separar, comece outra emulsão com pequena quantidade de água ou mostarda e incorpore aos poucos o molho quebrado. Para preparos sem cocção, utilize ovos pasteurizados."
+          "body": "Para maionese, adicione o óleo lentamente sobre a fase aquosa enquanto bate. Se a mistura separar, comece outra emulsão com pequena quantidade de água ou mostarda e incorpore aos poucos o molho quebrado. Para preparos sem cocção, utilize ovos pasteurizados.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/iac2.webp",
+              "alt": "Salada de batatas com maionese, picles e cebolinha",
+              "caption": "Salada de batatas com maionese, picles e cebolinha",
+              "kind": "generated"
+            }
+          ]
         },
         {
           "heading": "Emulsão da massa",
-          "body": "Em uma carbonara ou molho de manteiga, um pouco de água do cozimento da massa ajuda a ligar gordura e líquido. Ajuste o calor: excesso de temperatura pode separar o molho ou coagular o ovo."
+          "body": "Em uma carbonara ou molho de manteiga, um pouco de água do cozimento da massa ajuda a ligar gordura e líquido. Ajuste o calor: excesso de temperatura pode separar o molho ou coagular o ovo.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock5907617.webp",
+              "alt": "Massa cozida sendo escorrida, referência de técnica",
+              "caption": "Massa cozida sendo escorrida, referência de técnica"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -799,7 +1004,15 @@
         },
         {
           "heading": "Noisette não é clarificada",
-          "body": "Na noisette, os sólidos lácteos permanecem e douram; isso gera aroma de castanhas. Na clarificação, o objetivo é removê-los. Ghee geralmente envolve aquecimento adicional e sabor próprio."
+          "body": "Na noisette, os sólidos lácteos permanecem e douram; isso gera aroma de castanhas. Na clarificação, o objetivo é removê-los. Ghee geralmente envolve aquecimento adicional e sabor próprio.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-noisette.svg",
+              "alt": "Evolução da cor da manteiga: derretida, espumando e sólidos dourados",
+              "caption": "Evolução da cor da manteiga: derretida, espumando e sólidos dourados"
+            }
+          ]
         },
         {
           "heading": "Finalização e beurre blanc",
@@ -851,11 +1064,27 @@
       "lesson": [
         {
           "heading": "O que acontece na panela",
-          "body": "Ao aquecer manteiga, a água evapora, a espuma muda de aparência e os sólidos do leite começam a dourar no fundo. Esse processo produz aromas que lembram avelãs tostadas, especialmente úteis em cookies e molhos."
+          "body": "Ao aquecer manteiga, a água evapora, a espuma muda de aparência e os sólidos do leite começam a dourar no fundo. Esse processo produz aromas que lembram avelãs tostadas, especialmente úteis em cookies e molhos.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-manteiga.svg",
+              "alt": "Diferenças entre manteiga comum, clarificada e noisette",
+              "caption": "Diferenças entre manteiga comum, clarificada e noisette"
+            }
+          ]
         },
         {
           "heading": "Passo a passo seguro",
-          "body": "Use panela de fundo claro para enxergar a cor. Aqueça em fogo médio, mexendo ou girando a panela. Quando os sólidos passarem do amarelo para o dourado e o aroma ficar tostado, transfira imediatamente para recipiente resistente ao calor."
+          "body": "Use panela de fundo claro para enxergar a cor. Aqueça em fogo médio, mexendo ou girando a panela. Quando os sólidos passarem do amarelo para o dourado e o aroma ficar tostado, transfira imediatamente para recipiente resistente ao calor.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-noisette.svg",
+              "alt": "Evolução da cor da manteiga: derretida, espumando e sólidos dourados",
+              "caption": "Evolução da cor da manteiga: derretida, espumando e sólidos dourados"
+            }
+          ]
         },
         {
           "heading": "Como usar depois",
@@ -891,7 +1120,21 @@
       "lesson": [
         {
           "heading": "Béchamel e velouté",
-          "body": "Béchamel combina leite e roux claro; velouté usa fundo claro no lugar do leite, com roux claro ou louro. O primeiro tem perfil lácteo; o segundo herda o sabor do fundo."
+          "body": "Béchamel combina leite e roux claro; velouté usa fundo claro no lugar do leite, com roux claro ou louro. O primeiro tem perfil lácteo; o segundo herda o sabor do fundo.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-molhos-mae.svg",
+              "alt": "Os cinco molhos-mãe e suas bases",
+              "caption": "Os cinco molhos-mãe e suas bases"
+            },
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock7696493.webp",
+              "alt": "Referência de textura de molho branco cremoso na panela",
+              "caption": "Referência de textura de molho branco cremoso na panela"
+            }
+          ]
         },
         {
           "heading": "Espagnole e tomate",
@@ -950,7 +1193,15 @@
       "lesson": [
         {
           "heading": "Da família do béchamel e do velouté",
-          "body": "Mornay é um béchamel enriquecido com queijo, frequentemente gruyère e parmesão. Soubise incorpora cebola. Suprême parte de velouté de aves enriquecido com creme."
+          "body": "Mornay é um béchamel enriquecido com queijo, frequentemente gruyère e parmesão. Soubise incorpora cebola. Suprême parte de velouté de aves enriquecido com creme.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock806357.webp",
+              "alt": "Mac and cheese assado e servido",
+              "caption": "Mac and cheese assado e servido"
+            }
+          ]
         },
         {
           "heading": "Da família do holandês",
@@ -958,7 +1209,15 @@
         },
         {
           "heading": "Fundos escuros e tomate",
-          "body": "Na tradição clássica, demi-glace resulta de espagnole combinada com fundo escuro e reduzida. Versões modernas podem partir diretamente de fundos concentrados. Molhos de tomate também podem variar por aromáticos e ingredientes complementares."
+          "body": "Na tradição clássica, demi-glace resulta de espagnole combinada com fundo escuro e reduzida. Versões modernas podem partir diretamente de fundos concentrados. Molhos de tomate também podem variar por aromáticos e ingredientes complementares.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-molhos-derivados.svg",
+              "alt": "Famílias de molhos e seus derivados",
+              "caption": "Famílias de molhos e seus derivados"
+            }
+          ]
         }
       ],
       "mistakes": [
@@ -1077,11 +1336,33 @@
       "lesson": [
         {
           "heading": "O sal tem camadas",
-          "body": "O sal intensifica a percepção de sabores e deve ser pensado ao longo do preparo. Alguns ingredientes já contêm bastante sódio — queijos curados, bacon, caldo pronto, azeitonas e carne-seca — e mudam a necessidade de tempero."
+          "body": "O sal intensifica a percepção de sabores e deve ser pensado ao longo do preparo. Alguns ingredientes já contêm bastante sódio — queijos curados, bacon, caldo pronto, azeitonas e carne-seca — e mudam a necessidade de tempero.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock32443613.webp",
+              "alt": "Salada caprese pronta com tomate, muçarela e manjericão",
+              "caption": "Salada caprese pronta com tomate, muçarela e manjericão"
+            }
+          ]
         },
         {
           "heading": "Quando ajustar",
-          "body": "Em carnes, tempere segundo a técnica escolhida. Em molhos, experimente depois de reduzir, porque a evaporação concentra o sal. Para arroz e massa, siga uma proporção adequada, lembrando que o líquido de cozimento pode ser descartado."
+          "body": "Em carnes, tempere segundo a técnica escolhida. Em molhos, experimente depois de reduzir, porque a evaporação concentra o sal. Para arroz e massa, siga uma proporção adequada, lembrando que o líquido de cozimento pode ser descartado.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-sal-reducao.svg",
+              "alt": "Concentração de sal durante a evaporação do líquido",
+              "caption": "Concentração de sal durante a evaporação do líquido"
+            },
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/stock6287472.webp",
+              "alt": "Molho bolonhesa durante o preparo na panela",
+              "caption": "Molho bolonhesa durante o preparo na panela"
+            }
+          ]
         },
         {
           "heading": "Como corrigir",
@@ -1117,11 +1398,35 @@
       "lesson": [
         {
           "heading": "O que muda entre os dois",
-          "body": "Bicarbonato de sódio é uma base que reage com componentes ácidos, liberando gás carbônico. Já o fermento químico comercial costuma reunir bicarbonato e agentes ácidos, permitindo uma fermentação química mais previsível em bolos."
+          "body": "Bicarbonato de sódio é uma base que reage com componentes ácidos, liberando gás carbônico. Já o fermento químico comercial costuma reunir bicarbonato e agentes ácidos, permitindo uma fermentação química mais previsível em bolos.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-fermentos.svg",
+              "alt": "Liberação de gás e expansão química da massa",
+              "caption": "Liberação de gás e expansão química da massa"
+            }
+          ]
         },
         {
           "heading": "O efeito na textura",
-          "body": "Além da expansão, o bicarbonato pode alterar a cor e o espalhamento de cookies. O fermento químico tende a contribuir para uma textura mais aerada em massas de bolo. A quantidade deve seguir a proporção da receita."
+          "body": "Além da expansão, o bicarbonato pode alterar a cor e o espalhamento de cookies. O fermento químico tende a contribuir para uma textura mais aerada em massas de bolo. A quantidade deve seguir a proporção da receita.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/iad7.webp",
+              "alt": "Cookies assados sobre a assadeira, com bordas douradas",
+              "caption": "Cookies assados sobre a assadeira, com bordas douradas",
+              "kind": "generated"
+            },
+            {
+              "type": "image",
+              "src": "assets/recipe-photos/iab9.webp",
+              "alt": "Bolo de fubá dourado desenformado sobre grade",
+              "caption": "Bolo de fubá dourado desenformado sobre grade",
+              "kind": "generated"
+            }
+          ]
         },
         {
           "heading": "Como usar",
@@ -1162,11 +1467,27 @@
       "lesson": [
         {
           "heading": "Atenção à temperatura",
-          "body": "Frango cru pode conter microrganismos nocivos. Cozinhe até atingir 74 °C no centro da parte mais espessa, medindo com termômetro culinário. A cor branca da carne, isoladamente, não garante segurança."
+          "body": "Frango cru pode conter microrganismos nocivos. Cozinhe até atingir 74 °C no centro da parte mais espessa, medindo com termômetro culinário. A cor branca da carne, isoladamente, não garante segurança.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-frango-temperatura.svg",
+              "alt": "Verificação da temperatura interna na parte mais espessa do frango",
+              "caption": "Verificação da temperatura interna na parte mais espessa do frango"
+            }
+          ]
         },
         {
           "heading": "Evite contaminação cruzada",
-          "body": "Não lave frango cru: os respingos podem espalhar microrganismos. Higienize mãos e utensílios depois do contato. Separe tábuas e facas usadas para carne crua daquelas que manipulam verduras e alimentos prontos."
+          "body": "Não lave frango cru: os respingos podem espalhar microrganismos. Higienize mãos e utensílios depois do contato. Separe tábuas e facas usadas para carne crua daquelas que manipulam verduras e alimentos prontos.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-higiene-prevencao.svg",
+              "alt": "Higiene das mãos, utensílios e armazenamento separado",
+              "caption": "Higiene das mãos, utensílios e armazenamento separado"
+            }
+          ]
         },
         {
           "heading": "Armazenamento",
@@ -1198,7 +1519,15 @@
       "lesson": [
         {
           "heading": "O que significa",
-          "body": "Contaminação direta ocorre quando um agente biológico, químico ou físico chega diretamente ao alimento a partir da fonte, sem transferência por outro utensílio ou alimento. Exemplos: espirrar sobre uma salada, um inseto pousar na comida ou produto de limpeza respingar em uma preparação."
+          "body": "Contaminação direta ocorre quando um agente biológico, químico ou físico chega diretamente ao alimento a partir da fonte, sem transferência por outro utensílio ou alimento. Exemplos: espirrar sobre uma salada, um inseto pousar na comida ou produto de limpeza respingar em uma preparação.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-contaminacao-direta.svg",
+              "alt": "Transferência direta de contaminantes ao alimento",
+              "caption": "Transferência direta de contaminantes ao alimento"
+            }
+          ]
         },
         {
           "heading": "Principais riscos",
@@ -1206,7 +1535,15 @@
         },
         {
           "heading": "Como prevenir",
-          "body": "Lave as mãos com água e sabão, cubra ferimentos, não manipule alimentos expostos ao tossir ou espirrar, mantenha recipientes protegidos e guarde saneantes longe dos ingredientes."
+          "body": "Lave as mãos com água e sabão, cubra ferimentos, não manipule alimentos expostos ao tossir ou espirrar, mantenha recipientes protegidos e guarde saneantes longe dos ingredientes.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-higiene-prevencao.svg",
+              "alt": "Higiene das mãos, utensílios e armazenamento separado",
+              "caption": "Higiene das mãos, utensílios e armazenamento separado"
+            }
+          ]
         },
         {
           "heading": "O que fazer em caso de suspeita",
@@ -1250,11 +1587,27 @@
         },
         {
           "heading": "Cruzada indireta",
-          "body": "Acontece por intermédio de mãos, facas, tábuas, panos ou bancadas. Exemplo: cortar frango cru e depois tomate com a mesma faca sem higienização adequada."
+          "body": "Acontece por intermédio de mãos, facas, tábuas, panos ou bancadas. Exemplo: cortar frango cru e depois tomate com a mesma faca sem higienização adequada.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-contaminacao-cruzada.svg",
+              "alt": "Rotas direta e indireta de contaminação cruzada",
+              "caption": "Rotas direta e indireta de contaminação cruzada"
+            }
+          ]
         },
         {
           "heading": "Prevenção no dia a dia",
-          "body": "Separe alimentos crus dos prontos, use utensílios distintos ou higienize-os entre tarefas, lave as mãos com água e sabão e armazene carnes cruas em recipientes fechados nas prateleiras inferiores."
+          "body": "Separe alimentos crus dos prontos, use utensílios distintos ou higienize-os entre tarefas, lave as mãos com água e sabão e armazene carnes cruas em recipientes fechados nas prateleiras inferiores.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": "assets/school-higiene-prevencao.svg",
+              "alt": "Higiene das mãos, utensílios e armazenamento separado",
+              "caption": "Higiene das mãos, utensílios e armazenamento separado"
+            }
+          ]
         },
         {
           "heading": "Cozinhar resolve?",

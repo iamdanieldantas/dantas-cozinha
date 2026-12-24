@@ -11,6 +11,7 @@ export interface Block {
   alt?: string;
   caption?: string;
   credit?: string;
+  kind?: 'generated';
   items?: (string | Family)[];
 }
 export interface Lesson {
