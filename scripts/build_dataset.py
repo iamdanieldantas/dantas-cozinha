@@ -30,7 +30,7 @@ def assemble() -> dict:
 
 
 def render(data: dict) -> str:
-    return "window.DANTAS_DATA = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n"
+    return "window.DANTAS_DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"
 
 
 def main() -> int:
