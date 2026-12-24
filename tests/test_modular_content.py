@@ -21,6 +21,11 @@ class ModularContentTests(unittest.TestCase):
         self.assertTrue(generated.startswith("window.DANTAS_DATA = {"))
         self.assertTrue(generated.endswith(";\n"))
 
+    def test_generated_dataset_is_compact_and_current(self):
+        generated=render(assemble())
+        self.assertEqual(generated,(ROOT/"assets/data.js").read_text(encoding="utf-8"))
+        self.assertEqual(len(generated.splitlines()),1)
+
     def test_all_content_domains_are_present(self):
         data=assemble()
         for key in ("siteName","recipes","techniques","workshops","videos","curatedDiscoveries","curationPolicy"):
