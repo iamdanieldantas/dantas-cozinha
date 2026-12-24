@@ -34,6 +34,28 @@ class SchoolEditorialTests(unittest.TestCase):
                             for child in item["children"]:
                                 self.assertTrue(child.get("name") and child.get("detail"))
 
+    def test_all_lessons_have_distinct_local_images(self):
+        manifest=json.loads((ROOT/"content/recipe-photos.json").read_text(encoding="utf-8"))["assets"]
+        known={photo["src"]:photo for photo in manifest.values()}
+        for lesson in self.data["techniques"]:
+            with self.subTest(lesson=lesson["id"]):
+                sections=[b for section in lesson["lesson"] for b in section.get("blocks",[]) if b["type"]=="image"]
+                images=sections+[b for b in lesson.get("contentBlocks",[]) if b["type"]=="image"]
+                self.assertTrue(sections)
+                self.assertGreaterEqual(len({b["src"] for b in images}),2)
+                for b in images:
+                    self.assertTrue(b.get("alt") and b.get("caption"))
+                    src=b["src"]
+                    self.assertRegex(src,r"^(?:assets/school-[a-z-]+\.svg|assets/recipe-photos/[a-z0-9]+\.webp)$")
+                    self.assertTrue((ROOT/src).is_file(),src)
+                    if src.endswith(".webp"):
+                        self.assertIn(src,known)
+                        self.assertEqual(b.get("kind")=="generated",known[src].get("kind")=="generated")
+                        if known[src].get("kind")!="generated":
+                            self.assertIn(known[src]["license"],("Pexels","CC0 1.0","Domínio público"))
+                    else:
+                        self.assertLessEqual((ROOT/src).stat().st_size,100_000)
+
     def test_school_search_and_filter_controls_present(self):
         html=(ROOT/"index.html").read_text(encoding="utf-8")
         app=(ROOT/"assets/app.js").read_text(encoding="utf-8")

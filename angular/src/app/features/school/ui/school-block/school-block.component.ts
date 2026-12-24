@@ -18,7 +18,7 @@ export class SchoolBlock {
   }
   image(src?: string) {
     if (!src) return '';
-    return /^assets\/school-[a-z-]+\.svg$/.test(src)
+    return /^(?:assets\/school-[a-z-]+\.svg|assets\/recipe-photos\/[a-z0-9]+\.webp)$/.test(src)
       ? src
       : external(src) === '#'
         ? ''

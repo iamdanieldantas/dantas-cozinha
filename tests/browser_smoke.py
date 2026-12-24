@@ -143,7 +143,22 @@ def run(angular=False):
             # All lessons use the same hierarchy and sibling actions at both ends.
             for lesson in techniques:
                 go(desktop, base + "#aula/" + lesson["id"])
-                desktop.locator("#school-lesson-detail h1").wait_for()
+                expect(desktop.locator("#school-lesson-detail h1")).to_have_text(lesson["title"])
+                # Check the lesson's real image sequence and decode every local asset.
+                blocks=[b for s in lesson["lesson"] for b in s.get("blocks",[])] + lesson.get("contentBlocks",[])
+                expected_images=[b for b in blocks if b["type"]=="image"]
+                assert len({b["src"] for b in expected_images})>=2
+                images=desktop.locator("#school-lesson-detail .school-image img")
+                expect(images).to_have_count(len(expected_images))
+                for i, block in enumerate(expected_images):
+                    image=images.nth(i)
+                    expect(image).to_have_attribute("src",block["src"])
+                    expect(image).to_have_attribute("alt",block["alt"])
+                    expect(image).to_have_attribute("loading","lazy")
+                    image.evaluate("img => img.loading = 'eager'")
+                    image.evaluate("img => img.decode()")
+                    assert image.evaluate("img => img.naturalWidth")>0,block["src"]
+                    expect(image).to_be_visible()
                 top = desktop.locator('[data-school-nav="top"]')
                 bottom = desktop.locator('[data-school-nav="bottom"]')
                 assert top.count() == bottom.count() == 1
